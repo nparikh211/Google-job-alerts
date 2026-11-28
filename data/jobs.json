@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-11-28T05:03:19.237741+00:00",
-  "total_jobs": 14176,
+  "last_updated": "2026-11-28T16:25:49.628343+00:00",
+  "total_jobs": 14196,
   "stats": {
-    "total_companies": 6152,
+    "total_companies": 6163,
     "total_roles": 183,
     "regions": {
-      "India": 9260,
-      "Philippines": 3084,
-      "Remote": 1764,
+      "India": 9272,
+      "Philippines": 3086,
+      "Remote": 1770,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11069,
+      "Other": 11086,
       "Greenhouse": 714,
-      "Workday": 583,
-      "LinkedIn": 573,
-      "Ashby": 486,
+      "Workday": 584,
+      "LinkedIn": 574,
+      "Ashby": 487,
       "iCIMS": 179,
       "Breezy": 137,
       "Workable": 104,
@@ -31,10 +31,295 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     }
   },
   "jobs": [
+    {
+      "id": "e64fa10354fa",
+      "title": "Senior Data Engineer | NES Fircroft",
+      "company": "NES Fircroft",
+      "role": "Data Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.nesfircroft.com/job/senior-data-engineer-33672/",
+      "source": "Other",
+      "description": "Senior AWS Data Engineer \u2013 12 Months Contract \u2013 Paris, France Hybrid \u2013 3 days on site 2 days remote Must speak fluent French with a good command ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T15:35:43+00:00",
+      "fetched_at": "2026-11-28T16:25:49.414712+00:00"
+    },
+    {
+      "id": "f94758198739",
+      "title": "Healthcare Finance Direct LLC - Senior Software Engineer",
+      "company": "Healthcare Finance Direct LLC",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695477",
+      "source": "Other",
+      "description": "As a Senior Software Engineer , you'll own features and epics end to end. You'll take a business objective, like lifting approval-to-funding conversion ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T13:36:50+00:00",
+      "fetched_at": "2026-11-28T16:25:49.414883+00:00"
+    },
+    {
+      "id": "a5f768af89f0",
+      "title": "Oracle | Senior Platform Software Engineer | Offer Evaluation - Discuss - LeetCode",
+      "company": "Oracle",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://leetcode.com/discuss/post/8626811/oracle-senior-platform-software-engineer-5ux0/",
+      "source": "Other",
+      "description": "Oracle | Senior Platform Software Engineer | Offer Evaluation. Anonymous User. 618. a day ago. 20 hours ago. OracleCompensation. Education: Tier 2",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T13:14:41+00:00",
+      "fetched_at": "2026-11-28T16:25:49.415060+00:00"
+    },
+    {
+      "id": "e68aed6650f9",
+      "title": "Software Engineer - Gurugram, India | Aurora Energy Research Careers",
+      "company": "Gurugram, India | Aurora Energy Research Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.auroraer.com/postings/27a117f4-314d-4170-bfe1-d65ccea53e17",
+      "source": "Other",
+      "description": "Join Aurora Energy Research in Tech - Software Engineering, Gurugram, India as a Software Engineer .",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T13:10:29+00:00",
+      "fetched_at": "2026-11-28T16:25:49.415279+00:00"
+    },
+    {
+      "id": "eff504ade8fb",
+      "title": "[ Software Engineer - Robotics] [Bay Area, CA] 230k after 4 months unemployment after grad school",
+      "company": "Robotics] [Bay Area, CA] 230k after 4 months unemployment after grad school",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.reddit.com/r/Salary/comments/1y73pi9/software_engineer_robotics_bay_area_ca_230k_after/",
+      "source": "Other",
+      "description": "Is that intermediate full stack engineer salary? Or since position is ... [ Data Engineer ] [Bay Area] - $190,000 \u00b7 r/Salary - [ Data Engineer ] ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T11:44:55+00:00",
+      "fetched_at": "2026-11-28T16:25:49.415526+00:00"
+    },
+    {
+      "id": "3251cd734f30",
+      "title": "AI Engineer 5 | New York, NY, USA - eFinancialCareers",
+      "company": "New York, NY, USA - eFinancialCareers",
+      "role": "AI Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.efinancialcareers.com/jobs-United_States-NY-New_York-AI_Engineer_5.id25041242",
+      "source": "Other",
+      "description": "See job details and apply here for this ai engineer 5 job in New York, NY, USA with Capital One on eFinancialCareers US.",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T11:36:23+00:00",
+      "fetched_at": "2026-11-28T16:25:49.562290+00:00"
+    },
+    {
+      "id": "34c18ad3ed89",
+      "title": "Fullstack Software Engineer III - Java/Spring/React (Multiple Positions) - JPMorgan Chase",
+      "company": "Java/Spring/React (Multiple Positions) - JPMorgan Chase",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812608",
+      "source": "Other",
+      "description": "We have an exciting and rewarding opportunity for you to take your software engineering career to the next level. As a Software Engineer III at ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T11:12:07+00:00",
+      "fetched_at": "2026-11-28T16:25:49.562473+00:00"
+    },
+    {
+      "id": "f3ad6c32f67e",
+      "title": "Senior Frontend Software Engineer in undefined | Atlassian",
+      "company": "Atlassian",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://join.atlassian.com/jobs/25698?lang=en-us",
+      "source": "Other",
+      "description": "Atlassian Talent Community (MAIN) is hiring a Senior Frontend Software Engineer in undefined. Review all of the job details and apply today!",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T10:57:19+00:00",
+      "fetched_at": "2026-11-28T16:25:49.415790+00:00"
+    },
+    {
+      "id": "93a339088695",
+      "title": "Sr. Data Engineer , WW Pricing Data and Insights - Job ID: 10615974 | Amazon.jobs",
+      "company": "Job ID: 10615974 | Amazon.jobs",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.amazon.jobs/en/jobs/10615974/sr-data-engineer-ww-pricing-data-and-insights",
+      "source": "Other",
+      "description": "As a Senior Data Engineer , you will be a technical lead on the team, leading designs and mentoring engineerings on the team. you will create data ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T10:16:55+00:00",
+      "fetched_at": "2026-11-28T16:25:49.415987+00:00"
+    },
+    {
+      "id": "07ed77ab5e46",
+      "title": "Senior AI Engineer - Avenga",
+      "company": "Avenga",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://career.avenga.com/jobs/8804988-senior-ai-engineer",
+      "source": "Other",
+      "description": "Senior AI Engineer . Apply now. Avenga is an international engineering firm helping businesses operate with AI at the core. With 6,000+ experts ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T09:02:14+00:00",
+      "fetched_at": "2026-11-28T16:25:49.416156+00:00"
+    },
+    {
+      "id": "68dd0512464e",
+      "title": "Senior Full Stack Software Engineer - DevAltus | Built In",
+      "company": "DevAltus | Built In",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://builtin.com/job/senior-full-stack-software-engineer/12592060",
+      "source": "Other",
+      "description": "Software Engineer . Mobile \u2022 Financial Services. Remote. USA. 510 Employees. 188K-221K Annually. Hagerty Logo Hagerty \u00b7 Senior Software Engineer .",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T08:55:36+00:00",
+      "fetched_at": "2026-11-28T16:25:49.416339+00:00"
+    },
+    {
+      "id": "b4b0b5405f3e",
+      "title": "Senior Software Engineer (Full Stack) @ Walrus - Jobs",
+      "company": "Walrusfi",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://jobs.ashbyhq.com/walrusfi/aa6fd41d-bdbd-4e88-bf32-73af8aa3a662",
+      "source": "Ashby",
+      "description": "... full stack engineer to help build the product they rely on, from ... Senior Software Engineer (Full Stack). Location. Remote (US). Employment ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T07:57:19+00:00",
+      "fetched_at": "2026-11-28T16:25:49.416440+00:00"
+    },
+    {
+      "id": "989ca8c968ec",
+      "title": "Software Engineer - AI at Barclays",
+      "company": "Barclays",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/103869020752",
+      "source": "Other",
+      "description": "Akshat, Senior Software Engineer , reveals the key factors behind his decision to join Barclays. ... Shweta Desale, a Cloud and DevOps Engineer ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T06:25:40+00:00",
+      "fetched_at": "2026-11-28T16:25:49.416566+00:00"
+    },
+    {
+      "id": "d7df78d5345b",
+      "title": "Senior Software Engineer - Careers - Myworkdayjobs.com",
+      "company": "Globusmedical",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://globusmedical.wd5.myworkdayjobs.com/en-US/GMED_Careers/job/Senior-Software-Engineer_JR107590",
+      "source": "Workday",
+      "description": "The Senior Software Engineer position requires a specialty in PC-based and development and experience in iOS development.",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T06:25:09+00:00",
+      "fetched_at": "2026-11-28T16:25:49.416649+00:00"
+    },
+    {
+      "id": "8ffcbe24ab49",
+      "title": "Senior Software Engineer , Backend - DoorDash",
+      "company": "DoorDash",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careersatdoordash.com/jobs/senior-software-engineer-backend/8325375",
+      "source": "Other",
+      "description": "Senior Software Engineer , Backend. Apply To Job. Job ID: 3525361. DoorDash, Inc. Pune, India. About the Team. Come help us build the world's most ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T04:13:04+00:00",
+      "fetched_at": "2026-11-28T16:25:49.416797+00:00"
+    },
+    {
+      "id": "e29b608c425a",
+      "title": "Senior Full Stack Engineer , (1099 Contractor) Remote / Telecommute Jobs - ClearanceJobs",
+      "company": "ClearanceJobs",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.clearancejobs.com/jobs/9350653/senior-full-stack-engineer-1099-contractor",
+      "source": "Other",
+      "description": "Senior Full Stack Engineer , (1099 Contractor) requiring an active security clearance. Find other Fearless defense and intelligence career ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T04:05:22+00:00",
+      "fetched_at": "2026-11-28T16:25:49.416963+00:00"
+    },
+    {
+      "id": "5fb479e686e6",
+      "title": "Senior Data Engineer in Remote, Nationwide | Technology and Digital Analytics at Humana",
+      "company": "Humana",
+      "role": "Data Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.humana.com/us/en/job/R-430583/Senior-Data-Engineer",
+      "source": "Other",
+      "description": "Senior Data Engineer . Description. Become a part of our caring ... Senior Platform Engineer - NBA. Location: Remote, Nationwide. Remote Job ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T02:57:29+00:00",
+      "fetched_at": "2026-11-28T16:25:49.417105+00:00"
+    },
+    {
+      "id": "b4f02e9280d6",
+      "title": "Senior Software Engineer , AI Agents - AI, Content & Translation Job | Mappa",
+      "company": "AI, Content & Translation Job | Mappa",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://app.mappa.ai/jobs/3466-senior-software-engineer-ai-agents",
+      "source": "Other",
+      "description": "Senior Software Engineer , AI Agents. AI, Content & Translation; Remote ... We're looking for a senior full-stack engineer who has shipped real ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T02:33:59+00:00",
+      "fetched_at": "2026-11-28T16:25:49.417284+00:00"
+    },
+    {
+      "id": "b0560c11cff6",
+      "title": "Senior Frontend Engineer in Warszawa, Masovian Voivodeship, Poland - HelloFresh Careers",
+      "company": "HelloFresh Careers",
+      "role": "Frontend Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.hellofresh.com/global/en/job/8402204?gh_jid=8402204",
+      "source": "Other",
+      "description": "Senior Frontend Engineer . Apply Now. At HelloFresh, our mission is ... Platform Engineer , Intelligent Platforms. Location Warszawa, Masovian ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T01:30:04+00:00",
+      "fetched_at": "2026-11-28T16:25:49.417586+00:00"
+    },
     {
       "id": "7a0bc25fce60",
       "title": "Job Application for Software Engineer (Platform Team) at SpaceX - Greenhouse",
@@ -64,6 +349,21 @@
       "date": "2026-11-27",
       "timestamp": "2026-11-27T23:41:30+00:00",
       "fetched_at": "2026-11-28T05:03:19.175706+00:00"
+    },
+    {
+      "id": "cfa50c10cd60",
+      "title": "Software Engineer II, Backend - Platform Team at Rippling \u2014 New York, NY | LinkedIn Jobs",
+      "company": "Rippling \u2014 New York, NY",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.linkedin.com/jobs/view/software-engineer-ii-backend-platform-team-at-rippling-4495881952?refId=v5WJ%2BcCPe3yeFY2JFlvyMw%3D%3D&trackingId=GGcyHCkK8CVEGEZbPcrKeQ%3D%3D",
+      "source": "LinkedIn",
+      "description": "2+ years of professional experience as a backend engineer ... Senior Software Engineer jobs. LinkedIn \u00a9 2026; About \u00b7 Accessibility \u00b7 User ...",
+      "date": "2026-11-27",
+      "timestamp": "2026-11-27T23:33:26+00:00",
+      "fetched_at": "2026-11-28T16:25:49.417983+00:00"
     },
     {
       "id": "7be55ab8fda0",
