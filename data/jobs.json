@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-11-29T12:42:29.517640+00:00",
-  "total_jobs": 14227,
+  "last_updated": "2026-11-29T22:17:30.710663+00:00",
+  "total_jobs": 14252,
   "stats": {
-    "total_companies": 6182,
+    "total_companies": 6194,
     "total_roles": 184,
     "regions": {
-      "India": 9292,
-      "Philippines": 3093,
-      "Remote": 1775,
+      "India": 9310,
+      "Philippines": 3097,
+      "Remote": 1778,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11109,
+      "Other": 11130,
       "Greenhouse": 715,
-      "Workday": 585,
+      "Workday": 587,
       "LinkedIn": 575,
       "Ashby": 487,
       "iCIMS": 179,
       "Breezy": 137,
       "Workable": 104,
-      "Lever": 101,
+      "Lever": 102,
       "SmartRecruiters": 99,
-      "Indeed": 60,
+      "Indeed": 61,
       "WeWorkRemotely": 19,
       "Recruitee": 19,
       "BrassRing": 12,
@@ -35,6 +35,381 @@
     }
   },
   "jobs": [
+    {
+      "id": "bd6e5673e33c",
+      "title": "I just got laid off as a Senior Software Engineer / Frontend Team Lead. Looking for my next ... - Reddit",
+      "company": "Reddit",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.reddit.com/r/ExperiencedDevs/comments/1y8o06t/i_just_got_laid_off_as_a_senior_software_engineer/",
+      "source": "Other",
+      "description": "Senior Software Engineer roles. Senior or Lead Frontend Engineer roles. Full-Stack Engineer roles. Engineering leadership opportunities. Full-time ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T21:36:04+00:00",
+      "fetched_at": "2026-11-29T22:17:30.653232+00:00"
+    },
+    {
+      "id": "b61d467d1646",
+      "title": "Lenny Rachitsky on X: \"Simon Willison (@simonw) has been a software engineer for 27 ...",
+      "company": "Unknown Company",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://x.com/lennysan/status/2127139254367338638",
+      "source": "Other",
+      "description": "Simon Willison (@simonw) has been a software engineer for 27 years. In the last 6 months, 98% of his code was written by AI.",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T21:29:09+00:00",
+      "fetched_at": "2026-11-29T22:17:30.417088+00:00"
+    },
+    {
+      "id": "3cf9f525f90b",
+      "title": "Data Engineer - GWS GIANTS - Sportspeople",
+      "company": "GWS GIANTS - Sportspeople",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.sportspeople.com.au/jobs/90112-data-engineer-gws-giants",
+      "source": "Other",
+      "description": "The Data Engineer will be responsible for designing, building and maintaining scalable data infrastructure and processes at the GIANTS.",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T21:20:22+00:00",
+      "fetched_at": "2026-11-29T22:17:30.417300+00:00"
+    },
+    {
+      "id": "e59a1816877b",
+      "title": "Senior AI/ ML Engineer - Washington, DC - OneZero Solutions Jobs",
+      "company": "Washington, DC - OneZero Solutions Jobs",
+      "role": "ML Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://onezerollc.applicantpro.com/jobs/4289516",
+      "source": "Other",
+      "description": "Overview. OneZero Solutions, LLC is seeking a Senior Artificial Intelligence/Machine Learning (AI/ ML) Engineer to support the U.S. Coast Guard.",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T21:00:08+00:00",
+      "fetched_at": "2026-11-29T22:17:30.417422+00:00"
+    },
+    {
+      "id": "619bce96f2a8",
+      "title": "Software Engineer in Physics Simulation (IT-CE-PSE-2026-167-GRAP) - UN Talent",
+      "company": "CE-PSE-2026-167-GRAP) - UN Talent",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://untalent.org/jobs/software-engineer-in-physics-simulation-it-ce-pse-2026-167-grap-2",
+      "source": "Other",
+      "description": "Job at European Organization for Nuclear Research - Contract: Entry - Imported on Sunday 29 Nov 2026 - Full title: Software Engineer in Physics ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T19:40:36+00:00",
+      "fetched_at": "2026-11-29T22:17:30.417611+00:00"
+    },
+    {
+      "id": "b2617b56aeab",
+      "title": "Senior Software Engineer at GreenFlux in Amsterdam | Visa Sponsorship - Relocue",
+      "company": "GreenFlux in Amsterdam",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://relocue.com/jobs/greenflux-senior-software-engineer-amsterdam/",
+      "source": "Other",
+      "description": "Senior Software Engineer . Join GreenFlux in the Netherlands with visa sponsorship and relocation compensation. Experienced engineers from any object- ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T18:46:34+00:00",
+      "fetched_at": "2026-11-29T22:17:30.417802+00:00"
+    },
+    {
+      "id": "b956cac1de51",
+      "title": "Algorized, Inc. - Senior Software Engineer , Sensing Platform - Lever",
+      "company": "Algorized",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.lever.co/algorized/8bd75e3a-63ac-45ba-a95c-584527de79cb",
+      "source": "Lever",
+      "description": "As we continue to scale, we are looking for a Senior Software Engineer who is passionate about building reliable, real-time software that takes ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T18:09:21+00:00",
+      "fetched_at": "2026-11-29T22:17:30.417869+00:00"
+    },
+    {
+      "id": "314638298107",
+      "title": "Senior Machine Learning Engineer - Responsible AI in Bengaluru, India | Atlassian",
+      "company": "Responsible AI in Bengaluru, India | Atlassian",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://join.atlassian.com/atlassian-talent-community/jobs/27643?lang=en-us",
+      "source": "Other",
+      "description": "Atlassian Talent Community (MAIN) is hiring a Senior Machine Learning Engineer - Responsible AI in Bengaluru, India. Review all of the job details ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T17:41:28+00:00",
+      "fetched_at": "2026-11-29T22:17:30.654132+00:00"
+    },
+    {
+      "id": "4aa50ec7cd8d",
+      "title": "Senior Software Engineer - Space Applications - Sign-on Bonus - BAE Systems",
+      "company": "Space Applications - Sign-on Bonus - BAE Systems",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.baesystems.com/global/en/job/133188BR/Senior-Software-Engineer-Space-Applications-Sign-on-Bonus",
+      "source": "Other",
+      "description": "Apply for Senior Software Engineer - Space Applications - Sign-on Bonus job with BAE Systems in Merrimack, New Hampshire, United States.",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T17:07:02+00:00",
+      "fetched_at": "2026-11-29T22:17:30.654331+00:00"
+    },
+    {
+      "id": "471c582a47b0",
+      "title": "Senior Software Engineer Remote / Telecommute Jobs - ClearanceJobs",
+      "company": "ClearanceJobs",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.clearancejobs.com/jobs/9351062/senior-software-engineer",
+      "source": "Other",
+      "description": "Senior Software Engineer requiring an active security clearance. Find other Virtru Corporation defense and intelligence career opportunities on ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T17:05:23+00:00",
+      "fetched_at": "2026-11-29T22:17:30.417973+00:00"
+    },
+    {
+      "id": "21fe08da8556",
+      "title": "Senior Cloud Engineer Benchmark for AI Agents - DEV Community",
+      "company": "DEV Community",
+      "role": "Cloud Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://dev.to/aws-builders/senior-cloud-engineer-benchmark-for-ai-agents-26in",
+      "source": "Other",
+      "description": "But, shouldn't the agent tell you before about all those quirks before even creating a Git commit? In my opinion, that's how a senior cloud engineer ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T16:41:09+00:00",
+      "fetched_at": "2026-11-29T22:17:30.418115+00:00"
+    },
+    {
+      "id": "4cafa720f55d",
+      "title": "Senior Platform Engineer | Attio Careers",
+      "company": "Attio Careers",
+      "role": "Platform Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://attio.com/careers/senior-platform-engineer-united-kingdom-remote/?utm_source=bigremotejob.com",
+      "source": "Other",
+      "description": "Senior Platform Engineer . Build, operate, and continuously enhance the internal technology platform. Location. London-Remote, United Kingdom [Remote] ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T16:40:43+00:00",
+      "fetched_at": "2026-11-29T22:17:30.654719+00:00"
+    },
+    {
+      "id": "791a0dd9f94a",
+      "title": "Senior Platform Engineer , Kafka and Streaming Data | Newport, KY, USA",
+      "company": "Newport, KY, USA",
+      "role": "Platform Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.efinancialcareers.com/jobs-United_States-KY-Newport-Senior_Platform_Engineer_Kafka_and_Streaming_Data.id25040006",
+      "source": "Other",
+      "description": "See job details and apply here for this senior platform engineer , kafka and streaming data job in Newport, KY, USA with Global Payments, ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T16:29:54+00:00",
+      "fetched_at": "2026-11-29T22:17:30.418350+00:00"
+    },
+    {
+      "id": "a18b2238becf",
+      "title": "Gitlab offer evaluation: Senior Software Engineer . : r/developersIndia - Reddit",
+      "company": "Reddit",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.reddit.com/r/developersIndia/comments/1y8g0cz/gitlab_offer_evaluation_senior_software_engineer/",
+      "source": "Other",
+      "description": "64 votes, 28 comments. Hi, I recently got an offer from Gitlab for Senior Software Engineer role.. Base: 62L RSU: 33K over 3 years Variable: 10%\u2026",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T16:24:09+00:00",
+      "fetched_at": "2026-11-29T22:17:30.418506+00:00"
+    },
+    {
+      "id": "815aafa30462",
+      "title": "Senior Software Engineer jobs in Federal Way, WA - Indeed",
+      "company": "Indeed",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.indeed.com/q-senior-software-engineer-l-federal-way,-wa-jobs.html",
+      "source": "Indeed",
+      "description": "Senior software engineer jobs in Federal Way, WA. Senior Software ... Full Stack Engineer (Frontend) - Time Products. Rippling. Hybrid remote in ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T15:39:39+00:00",
+      "fetched_at": "2026-11-29T22:17:30.418620+00:00"
+    },
+    {
+      "id": "9355e6071299",
+      "title": "Senior ML Engineer at Google in Zurich. AMA on the European/Zurich ML job market and ... - Reddit",
+      "company": "Google in Zurich. AMA on the European/Zurich ML job market and ...",
+      "role": "ML Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.reddit.com/r/cscareerquestionsEU/comments/1y8drl7/senior_ml_engineer_at_google_in_zurich_ama_on_the/",
+      "source": "Other",
+      "description": "15 votes, 57 comments. Hey everyone!! I'm a Senior ML Engineer at Google in Zurich. I work on large-scale recommendation and ads systems, ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T14:57:15+00:00",
+      "fetched_at": "2026-11-29T22:17:30.418782+00:00"
+    },
+    {
+      "id": "e712584f7c5b",
+      "title": "Senior Software Engineer / Full stack developer - Myworkdayjobs.com",
+      "company": "Zeissgroup",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://zeissgroup.wd3.myworkdayjobs.com/de-DE/External/job/Bangalore/Senior-Software-Engineer--Full-stack-developer_JR_1055552/apply",
+      "source": "Workday",
+      "description": "Senior Software Engineer / Full stack developer. Automatisch ausf\u00fcllen mit Lebenslauf \u00b7 Manuell bewerben \u00b7 Meine letzte Bewerbung verwenden. Folgen Sie ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T14:37:53+00:00",
+      "fetched_at": "2026-11-29T22:17:30.655347+00:00"
+    },
+    {
+      "id": "80d1e3d5fe76",
+      "title": "IT Analyst Applications (AWS Cloud Engineer ) - Caterpillar Careers",
+      "company": "Caterpillar Careers",
+      "role": "Cloud Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.caterpillar.com/en/jobs/r0000404862/it-analyst-applications-aws-cloud-engineer/",
+      "source": "Other",
+      "description": "Caterpillar IT is seeking a Cloud Engineer to join our AWS Cloud team. In this role, you will work alongside both peer engineers and cloud architects ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T13:36:11+00:00",
+      "fetched_at": "2026-11-29T22:17:30.418914+00:00"
+    },
+    {
+      "id": "4fdd005aa836",
+      "title": "IT Analyst Applications (AWS Cloud Engineer ) - Caterpillar Careers",
+      "company": "Caterpillar Careers",
+      "role": "Cloud Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.caterpillar.com/en/jobs/r0000406375/it-analyst-applications-aws-cloud-engineer/",
+      "source": "Other",
+      "description": "Caterpillar IT is seeking a Cloud Engineer to join our AWS Cloud team. In this role, you will work alongside both peer engineers and cloud architects ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T13:36:11+00:00",
+      "fetched_at": "2026-11-29T22:17:30.655639+00:00"
+    },
+    {
+      "id": "25c08c947021",
+      "title": "IT Software Engineer - RDT Engineering Excellence & Experience - Roche careers",
+      "company": "IT Software Engineer",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.roche.com/de/de/job/202611-129294/IT-Software-Engineer-RDT-Engineering-Excellence-Experience",
+      "source": "Other",
+      "description": "Apply for IT Software Engineer - RDT Engineering Excellence & Experience job with Roche in Warsaw, Masowien, Polen.",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T13:18:02+00:00",
+      "fetched_at": "2026-11-29T22:17:30.655792+00:00"
+    },
+    {
+      "id": "527e722105a0",
+      "title": "CADDi Software Engineer Salary in Japan | \u00a57.99M-\u00a59.45M+ | Levels.fyi",
+      "company": "\u00a57.99M-\u00a59.45M+ | Levels.fyi",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.levels.fyi/companies/caddi/salaries/software-engineer/locations/japan",
+      "source": "Other",
+      "description": "DevOps Engineer (Clearance Required)Kroll \u2022 Washington, DC; Staff AI/ ML Engineer General Motors \u2022 Sunnyvale, CA; Sr. Data Engineer , WW Pricing Data ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T13:17:13+00:00",
+      "fetched_at": "2026-11-29T22:17:30.419034+00:00"
+    },
+    {
+      "id": "f838ef31219d",
+      "title": "Junior Software Engineer at riverside.fm - Comeet",
+      "company": "riverside.fm",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.comeet.com/jobs/riverside-fm/66.009/junior-software-engineer/9E.571",
+      "source": "Other",
+      "description": "Junior Software Engineer . Engineering; Israel; Junior; Full-time. Description. We built an agentic platform that helps content creators, podcasters ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T12:50:46+00:00",
+      "fetched_at": "2026-11-29T22:17:30.419123+00:00"
+    },
+    {
+      "id": "e14e081b8958",
+      "title": "Cloud DevOps Engineer in Amersfoort, 3812 BH | Software at Thales Group",
+      "company": "Thales Group",
+      "role": "DevOps Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.thalesgroup.com/global/en/job/R0326162/Cloud-DevOps-Engineer",
+      "source": "Other",
+      "description": "Apply for Cloud DevOps Engineer job with Thales Group in Amersfoort, 3812 BH. Software at Thales Group.",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T12:27:23+00:00",
+      "fetched_at": "2026-11-29T22:17:30.419206+00:00"
+    },
+    {
+      "id": "91c05ec3eeab",
+      "title": "Software Engineer in Bangalore, India | Product and Engineering at Cisco - Cisco Careers",
+      "company": "Cisco",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2029326EXTERNALENGLOBAL/Software-Engineer",
+      "source": "Other",
+      "description": "Ideal for candidates with technical expertise and experience in secure coding practices. Apply Now \u00b7 Software Engineer .",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T12:25:54+00:00",
+      "fetched_at": "2026-11-29T22:17:30.419332+00:00"
+    },
+    {
+      "id": "82b151d319aa",
+      "title": "Senior Software Engineer I - Myworkdayjobs.com",
+      "company": "Thomsonreuters",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Senior-Software-Engineer-I_JREQ204786-1",
+      "source": "Workday",
+      "description": "Job Description: We are seeking a Senior Software Engineer specializing in Generative AI to build and deliver scalable AI-powered applications.",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T12:14:43+00:00",
+      "fetched_at": "2026-11-29T22:17:30.419393+00:00"
+    },
     {
       "id": "b29b024f8752",
       "title": "Senior Software Engineer - Jobs at Volvo Group",
