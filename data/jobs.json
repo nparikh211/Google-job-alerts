@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-11-29T00:50:47.972792+00:00",
-  "total_jobs": 14214,
+  "last_updated": "2026-11-29T12:42:29.517640+00:00",
+  "total_jobs": 14227,
   "stats": {
-    "total_companies": 6174,
+    "total_companies": 6182,
     "total_roles": 184,
     "regions": {
-      "India": 9284,
-      "Philippines": 3089,
-      "Remote": 1774,
+      "India": 9292,
+      "Philippines": 3093,
+      "Remote": 1775,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11098,
+      "Other": 11109,
       "Greenhouse": 715,
       "Workday": 585,
-      "LinkedIn": 574,
+      "LinkedIn": 575,
       "Ashby": 487,
       "iCIMS": 179,
       "Breezy": 137,
@@ -22,8 +22,8 @@
       "Lever": 101,
       "SmartRecruiters": 99,
       "Indeed": 60,
+      "WeWorkRemotely": 19,
       "Recruitee": 19,
-      "WeWorkRemotely": 18,
       "BrassRing": 12,
       "Jobvite": 12,
       "Taleo": 9,
@@ -31,10 +31,115 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-11-28"
+      "latest": "2026-11-29"
     }
   },
   "jobs": [
+    {
+      "id": "b29b024f8752",
+      "title": "Senior Software Engineer - Jobs at Volvo Group",
+      "company": "Volvo Group",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.volvogroup.com/job/G%C3%B6teborg-Senior-Software-Engineer-417-55/1378854755/?feedId=361555",
+      "source": "Other",
+      "description": "Senior Software Engineer . Location: G\u00f6teborg, SE, 417 55. Position Type: Professional. Permanent/Temporary: Permanent. Transport is at the core of ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T02:58:42+00:00",
+      "fetched_at": "2026-11-29T12:42:29.459540+00:00"
+    },
+    {
+      "id": "9439c3c2c855",
+      "title": "DEVOPS ENGINEER (SWE3) - Wyetech - Annapolis Junction, MD | Ladders",
+      "company": "Wyetech - Annapolis Junction, MD | Ladders",
+      "role": "DevOps Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.theladders.com/job/devops-engineer-swe3-wyetech-annapolis-junction-md_90088861/",
+      "source": "Other",
+      "description": "DevOps Engineer - Software Engineer Level 3 (SWE3) Job Description Wyetech ... Senior Software Engineer . $180K \u2014 $260K *. Peterson Technologies.",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T02:48:43+00:00",
+      "fetched_at": "2026-11-29T12:42:29.459752+00:00"
+    },
+    {
+      "id": "4ee4a4a4caa4",
+      "title": "Software Engineer 2 - Wyetech - Annapolis Junction, MD | Ladders",
+      "company": "Wyetech - Annapolis Junction, MD | Ladders",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.theladders.com/job/software-engineer-2-wyetech-annapolis-junction-md_90088384",
+      "source": "Other",
+      "description": "Cloud Engineer Jobs \u00b7 Product Manager Jobs \u00b7 Property Manager Jobs \u00b7 Business ... Software Engineer 2. Wyetech \u2022 $141K \u2014 $192K *. Annapolis Junction ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T02:04:34+00:00",
+      "fetched_at": "2026-11-29T12:42:29.397444+00:00"
+    },
+    {
+      "id": "e0615ce588c8",
+      "title": "Senior Platform Engineer Job Details - DSV",
+      "company": "DSV",
+      "role": "Platform Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.dsv.com/job/Noida-Senior-Platform-Engineer-UP-201301/1460896233/",
+      "source": "Other",
+      "description": "The Platform Engineer , Container Platforms designs, implements and ... Google Professional Cloud DevOps Engineer or Professional Cloud Architect ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T01:35:59+00:00",
+      "fetched_at": "2026-11-29T12:42:29.397614+00:00"
+    },
+    {
+      "id": "e601f9f3c1ce",
+      "title": "Senior Full-Stack Engineer \u2013 E-commerce (Shopify) at Corsair \u2014 Milpitas, CA - LinkedIn",
+      "company": "Corsair \u2014 Milpitas, CA",
+      "role": "Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.linkedin.com/jobs/view/senior-full-stack-engineer-%E2%80%93-e-commerce-shopify-at-corsair-4488031355?refId=SHPrgcUobzmeO4G%2BdCW5UA%3D%3D&trackingId=w5JkWEeAo82X0zikxCtNMQ%3D%3D",
+      "source": "LinkedIn",
+      "description": "Lead Platform Engineer . ALO. San Ramon, CA 1 day ago. Senior ... Senior, Software Engineer (Front End). Walmart Global Tech. Sunnyvale, CA ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T01:00:04+00:00",
+      "fetched_at": "2026-11-29T12:42:29.398168+00:00"
+    },
+    {
+      "id": "6498ba778c1d",
+      "title": "Senior Software Engineer \u2013 Copilot Agent Automations in United States - GitHub Careers",
+      "company": "GitHub Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.github.careers/careers-home/jobs/8362?lang=en-us",
+      "source": "Other",
+      "description": "GitHub Careers Home is hiring a Senior Software Engineer \u2013 Copilot Agent Automations in United States. Review all of the job details and apply ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T00:11:06+00:00",
+      "fetched_at": "2026-11-29T12:42:29.398372+00:00"
+    },
+    {
+      "id": "f662d568f362",
+      "title": "Senior Software Engineer - Nemetschek Group - Pasadena, CA - Ladders",
+      "company": "Nemetschek Group - Pasadena, CA - Ladders",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.theladders.com/job/senior-software-engineer-nemetschek-group-pasadena-ca_90087780",
+      "source": "Other",
+      "description": "Nemetschek Group is hiring a Senior Software Engineer , with an estimated salary of $130000 - $155000 ... Cloud Engineer Jobs \u00b7 Product Manager ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T00:02:11+00:00",
+      "fetched_at": "2026-11-29T12:42:29.398577+00:00"
+    },
     {
       "id": "d02e871adb23",
       "title": "Planning CFA Level I in May and Level II in November 2027 at 32 \u2013 Is This Realistic? : r/CFA - Reddit",
@@ -81,6 +186,51 @@
       "fetched_at": "2026-11-29T00:50:47.685313+00:00"
     },
     {
+      "id": "8b85b6ef8ecc",
+      "title": "Data Engineer -Data Integration - 146212 - IBM",
+      "company": "Data Integration - 146212 - IBM",
+      "role": "Data Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146212&source=WEB_Search_NA&utm_source=QueerTech+job+board&utm_medium=getro.com&gh_src=QueerTech+job+board",
+      "source": "Other",
+      "description": "As a Data Engineer specializing in Data Integration, you will design and build solutions to transfer data from operational and external environments ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T21:13:35+00:00",
+      "fetched_at": "2026-11-29T12:42:29.461278+00:00"
+    },
+    {
+      "id": "feb597c4d3c7",
+      "title": "If I Had to Become a $300000 Software Engineer in 2027, This Is Everything I Would Study",
+      "company": "Unknown Company",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://medium.com/@webdeveloper45/if-i-had-to-become-a-300-000-software-engineer-in-2027-this-is-everything-i-would-study-c3009c77b846",
+      "source": "Other",
+      "description": "Senior Backend Engineer Starter Kit \u2014 system design, production debugging, and career development. ... Senior Software Engineer Resume OS \u2014 one hundred ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T21:04:51+00:00",
+      "fetched_at": "2026-11-29T12:42:29.461590+00:00"
+    },
+    {
+      "id": "e5aa22e87d1d",
+      "title": "Remote Software Engineer Intern 2027 (USA) at Pinterest",
+      "company": "Pinterest",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://weworkremotely.com/remote-jobs/pinterest-software-engineer-intern-2027-usa",
+      "source": "WeWorkRemotely",
+      "description": "Pinterest is hiring a remote Software Engineer Intern 2027 (USA) to join their remote Back-End Programming team ... Senior Applied AI Engineer , Document ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T20:58:02+00:00",
+      "fetched_at": "2026-11-29T12:42:29.399162+00:00"
+    },
+    {
       "id": "fe9a4b8fdc6f",
       "title": "Software Engineer , GPU Firmware and GPU System Software \u2014 CSP Engagements - Indeed",
       "company": "Indeed",
@@ -111,6 +261,21 @@
       "fetched_at": "2026-11-29T00:50:47.686378+00:00"
     },
     {
+      "id": "07ca9f648917",
+      "title": "Principal Software/ Platform Engineer - Pune, \u00cdndia - 21139 - MetLife careers",
+      "company": "Pune, \u00cdndia - 21139 - MetLife careers",
+      "role": "Platform Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.metlifecareers.com/pt_BR/ml/JobDetail/Principal-Software-Platform-Engineer/21139",
+      "source": "Other",
+      "description": "The Opportunity. The Principal Software/ Platform Engineer (Embedded Insurance) is responsible for architecting, designing, and delivering secure, ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T18:56:44+00:00",
+      "fetched_at": "2026-11-29T12:42:29.399716+00:00"
+    },
+    {
       "id": "3ac92784184a",
       "title": "Senior Software Engineer (Reliability) - Roblox - CDI \u00e0 San Mateo, CA",
       "company": "Roblox - CDI \u00e0 San Mateo, CA",
@@ -126,6 +291,21 @@
       "fetched_at": "2026-11-29T00:50:47.686653+00:00"
     },
     {
+      "id": "28edba809228",
+      "title": "Software Engineer (ROS Open Platform & AI Enablement) - Roblox - CDI \u00e0 San Mateo, CA",
+      "company": "Roblox - CDI \u00e0 San Mateo, CA",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.welcometothejungle.com/fr/companies/roblox/jobs/software-engineer-ros-open-platform-ai-enablement_san-mateo-ca_so4kpw2e",
+      "source": "Other",
+      "description": "Roblox recrute un(e) Software Engineer (ROS Open Platform & AI Enablement) \u00e0 San Mateo, CA !",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T18:47:55+00:00",
+      "fetched_at": "2026-11-29T12:42:29.462525+00:00"
+    },
+    {
       "id": "4fa340b129ab",
       "title": "Software Engineer in Lenexa, KS - Brinks Careers",
       "company": "Brinks Careers",
@@ -139,6 +319,21 @@
       "date": "2026-11-28",
       "timestamp": "2026-11-28T18:38:30+00:00",
       "fetched_at": "2026-11-29T00:50:47.686808+00:00"
+    },
+    {
+      "id": "023c14835315",
+      "title": "Senior Software Engineer - Java - BOLD",
+      "company": "Java - BOLD",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.bold.com/job-description/senior-software-engineer-java/",
+      "source": "Other",
+      "description": "Senior Software Engineer - Java. map marker icon Noida, Uttar Pradesh, India. Engineering & Development. Pay range: ABOUT THIS TEAM. BOLD Platform ...",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T18:35:07+00:00",
+      "fetched_at": "2026-11-29T12:42:29.400088+00:00"
     },
     {
       "id": "9d7d9c57cb77",
