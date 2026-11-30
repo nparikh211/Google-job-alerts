@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-11-29T22:17:30.710663+00:00",
-  "total_jobs": 14252,
+  "last_updated": "2026-11-30T04:35:29.087324+00:00",
+  "total_jobs": 14269,
   "stats": {
-    "total_companies": 6194,
+    "total_companies": 6204,
     "total_roles": 184,
     "regions": {
-      "India": 9310,
-      "Philippines": 3097,
-      "Remote": 1778,
+      "India": 9324,
+      "Philippines": 3099,
+      "Remote": 1779,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11130,
+      "Other": 11144,
       "Greenhouse": 715,
       "Workday": 587,
-      "LinkedIn": 575,
-      "Ashby": 487,
+      "LinkedIn": 576,
+      "Ashby": 488,
       "iCIMS": 179,
       "Breezy": 137,
       "Workable": 104,
       "Lever": 102,
       "SmartRecruiters": 99,
       "Indeed": 61,
-      "WeWorkRemotely": 19,
+      "WeWorkRemotely": 20,
       "Recruitee": 19,
       "BrassRing": 12,
       "Jobvite": 12,
@@ -31,10 +31,175 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-11-29"
+      "latest": "2026-11-30"
     }
   },
   "jobs": [
+    {
+      "id": "43e074b6c047",
+      "title": "DevOps Engineer , Production @ Cyera | Accel Job Board",
+      "company": "Cyera",
+      "role": "DevOps Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.accel.com/companies/cyera-2-5f138ae4-3d15-429e-b95d-080ef873f498/jobs/100977184-devops-engineer-production",
+      "source": "Other",
+      "description": "DevOps Engineer , Production. R&D; Tel Aviv; Senior; Full-time. Description. Come join the company building the security operating model for the age of ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T02:52:12+00:00",
+      "fetched_at": "2026-11-30T04:35:28.913108+00:00"
+    },
+    {
+      "id": "f6eeeb7155f4",
+      "title": "Senior Platform Engineer (m/f/d) 1 - BASF Jobs",
+      "company": "BASF Jobs",
+      "role": "Platform Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://basf.jobs/dark_blue_EMEA/job/Madrid-Senior-Platform-Engineer-%28mfd%29-1/1459697133/",
+      "source": "Other",
+      "description": "We are looking for an experienced Senior Database Platform Engineer / Architect to strengthen our global database platform team in Madrid. In this ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T02:20:35+00:00",
+      "fetched_at": "2026-11-30T04:35:28.913777+00:00"
+    },
+    {
+      "id": "4d117c8280e8",
+      "title": "Data Engineer I, SPIV Data Engineering - Job ID: 10616076 - Amazon Careers",
+      "company": "Job ID: 10616076 - Amazon Careers",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://amazon.jobs/jobs/10616076",
+      "source": "Other",
+      "description": "We are seeking a skilled Data Engineer to join our team and help us build and manage the Data for the business domains within the Selling Partner ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T01:49:25+00:00",
+      "fetched_at": "2026-11-30T04:35:28.913954+00:00"
+    },
+    {
+      "id": "27daa12247ab",
+      "title": "Software Engineer , Backend - GPTZero (Toronto) @ Coda | Khosla Ventures Job Board",
+      "company": "Coda",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.khoslaventures.com/companies/coda-io/jobs/100969500-software-engineer-backend-gptzero-toronto",
+      "source": "Other",
+      "description": "Software Engineer , Backend - GPTZero (Toronto). Coda. Software ... As a Backend Engineer , you will: Design, build, and scale backend ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T01:25:41+00:00",
+      "fetched_at": "2026-11-30T04:35:29.011656+00:00"
+    },
+    {
+      "id": "fc525bc3d24f",
+      "title": "Backend Engineer at SciPlay - GameJobs.co",
+      "company": "SciPlay",
+      "role": "Backend Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://gamejobs.co/Backend-Engineer-at-SciPlay-553",
+      "source": "Other",
+      "description": "Backend Engineer at SciPlay - We're looking for a skilled Seinor Backend Engineer ... As a software engineer in Sciplay, you will take a role in ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T01:06:51+00:00",
+      "fetched_at": "2026-11-30T04:35:28.914104+00:00"
+    },
+    {
+      "id": "702cf7b5ac45",
+      "title": "Senior Full Stack Engineer at UnitedHealth Group",
+      "company": "UnitedHealth Group",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.unitedhealthgroup.com/job/bengaluru/senior-full-stack-engineer/34088/103973035056",
+      "source": "Other",
+      "description": "Senior Full Stack Engineer . Requisition number: 2394974 Job category: Technology Primary location: Bengaluru, India Date posted: 11/29/ ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T00:43:54+00:00",
+      "fetched_at": "2026-11-30T04:35:28.914259+00:00"
+    },
+    {
+      "id": "245465e6aab4",
+      "title": "Software Engineer | ASSA ABLOY",
+      "company": "ASSA ABLOY",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.assaabloy.com/career/en/open-positions/job.53079",
+      "source": "Other",
+      "description": "Software Engineer \u00b7 Develop and maintain backend services supporting ABLOY Cumulus and the Aperio Installer Tool. \u00b7 Build and operate cloud-based ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T00:42:17+00:00",
+      "fetched_at": "2026-11-30T04:35:28.914398+00:00"
+    },
+    {
+      "id": "37fc1fdc20e4",
+      "title": "Software Engineer (all levels) @ Clarity | Jobright.ai",
+      "company": "Clarity",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobright.ai/jobs/info/6b0c8668a30f88bec139eb02",
+      "source": "Other",
+      "description": "Apply to Software Engineer (all levels) at Clarity on Jobright: Elevate Your Search with an AI Copiloted Experience.",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T00:19:34+00:00",
+      "fetched_at": "2026-11-30T04:35:28.914516+00:00"
+    },
+    {
+      "id": "d44e0a6335df",
+      "title": "Asset & Wealth Management- Data Engineer -Associate-Richardson<!-- --> | Goldman Sachs",
+      "company": "Asset & Wealth Management",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://higher.gs.com/roles/189476",
+      "source": "Other",
+      "description": "Asset & Wealth Management- Data Engineer -Associate-Richardsonlocation_onRichardson, TX, United States. Asset & Wealth Management- Data Engineer - ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T00:06:19+00:00",
+      "fetched_at": "2026-11-30T04:35:28.914652+00:00"
+    },
+    {
+      "id": "360967406271",
+      "title": "Sr. Staff Software Engineer , Platform @ Blooming Health - Jobs",
+      "company": "Blooming Health",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/blooming-health/a3ef9ed6-bfe0-4974-b1a7-2462a0769d64",
+      "source": "Ashby",
+      "description": "We're looking for a deeply technical, ownership-minded Sr. Staff Software Engineer to join our Platform team and report directly to the VP of ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T23:26:44+00:00",
+      "fetched_at": "2026-11-30T04:35:28.914761+00:00"
+    },
+    {
+      "id": "7102cbae33fa",
+      "title": "My Senior Software Engineer Interview Is in 7 Days. Here's What I'd Actually Study - Medium",
+      "company": "I'd Actually Study",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://medium.com/@webdeveloper45/my-senior-software-engineer-interview-is-in-7-days-heres-what-i-d-actually-study-86c1646b187f",
+      "source": "Other",
+      "description": "My Senior Software Engineer Interview Is in 7 Days. Here's What I'd ... The Senior Backend Engineer Starter Kit provides a more focused ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T22:24:59+00:00",
+      "fetched_at": "2026-11-30T04:35:28.915142+00:00"
+    },
     {
       "id": "bd6e5673e33c",
       "title": "I just got laid off as a Senior Software Engineer / Frontend Team Lead. Looking for my next ... - Reddit",
@@ -49,6 +214,36 @@
       "date": "2026-11-29",
       "timestamp": "2026-11-29T21:36:04+00:00",
       "fetched_at": "2026-11-29T22:17:30.653232+00:00"
+    },
+    {
+      "id": "f0205ed55273",
+      "title": "Software Engineer II - in Hudson, New Hampshire, United States - BAE Systems",
+      "company": "in Hudson, New Hampshire, United States - BAE Systems",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.baesystems.com/global/en/job/133192BR/Software-Engineer-II",
+      "source": "Other",
+      "description": "... New Hampshire, United States. Senior Software Engineer . Available in 2 locations. Principal Software Engineer . Location Totowa, New Jersey, United ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T21:30:46+00:00",
+      "fetched_at": "2026-11-30T04:35:28.915533+00:00"
+    },
+    {
+      "id": "f994bc7b38d4",
+      "title": "AI.Engineer (@aiDotEngineer) on X",
+      "company": "Unknown Company",
+      "role": "AI.Engineer (@aiDotEngineer) on X",
+      "regions": [
+        "India"
+      ],
+      "link": "https://x.com/aiDotEngineer/status/2127039881863979515",
+      "source": "Other",
+      "description": "AI.Engineer \u00b7 @aiDotEngineer. The tool call is valid. The action isn't ... Frank Coyle at AI Engineer Code Summit, with UC Berkeley branding and slides ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T21:29:21+00:00",
+      "fetched_at": "2026-11-30T04:35:28.915945+00:00"
     },
     {
       "id": "b61d467d1646",
@@ -81,6 +276,21 @@
       "fetched_at": "2026-11-29T22:17:30.417300+00:00"
     },
     {
+      "id": "7b41e7113672",
+      "title": "Remote Principal Software Engineer at NielsenIQ",
+      "company": "NielsenIQ",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://weworkremotely.com/remote-jobs/nielseniq-principal-software-engineer",
+      "source": "WeWorkRemotely",
+      "description": "NielsenIQ is hiring a remote Principal Software Engineer to join their remote DevOps and Sysadmin team. Company DescriptionNIQ is the world's ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T21:03:39+00:00",
+      "fetched_at": "2026-11-30T04:35:28.916395+00:00"
+    },
+    {
       "id": "e59a1816877b",
       "title": "Senior AI/ ML Engineer - Washington, DC - OneZero Solutions Jobs",
       "company": "Washington, DC - OneZero Solutions Jobs",
@@ -94,6 +304,51 @@
       "date": "2026-11-29",
       "timestamp": "2026-11-29T21:00:08+00:00",
       "fetched_at": "2026-11-29T22:17:30.417422+00:00"
+    },
+    {
+      "id": "08e865012934",
+      "title": "Software Engineer 3, Kubernetes Platform at MongoDB - LinkedIn",
+      "company": "MongoDB",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.linkedin.com/jobs/view/4488408723",
+      "source": "LinkedIn",
+      "description": "Senior Software Engineer , Platform. Astronomer. Dublin, County Dublin ... Platform Engineer - Infra & Cloud Delivery (d/f/m). Personio. Dublin ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T20:41:53+00:00",
+      "fetched_at": "2026-11-30T04:35:28.916644+00:00"
+    },
+    {
+      "id": "cdad4aa8f52d",
+      "title": "AI Engineer - Senior Jobs - ClearanceJobs",
+      "company": "Senior Jobs - ClearanceJobs",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.clearancejobs.com/jobs/9351118/ai-engineer-senior?source=job_search",
+      "source": "Other",
+      "description": "AI Engineer - Senior requiring an active security clearance. Find ... We are seeking an experienced AI/ ML Engineer to design, develop, and ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T20:38:28+00:00",
+      "fetched_at": "2026-11-30T04:35:28.916810+00:00"
+    },
+    {
+      "id": "a7a83fc7e9d1",
+      "title": "Software Engineer 2 - Mid Market at Intuit",
+      "company": "Intuit",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.intuit.com/job/new-york/software-engineer-2-mid-market/27595/103941323296",
+      "source": "Other",
+      "description": "Job Overview. Come join the Intuit Enterprise Builders team as a Senior Software Engineer . As Intuit expands its footprint in the ...",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T20:14:59+00:00",
+      "fetched_at": "2026-11-30T04:35:29.013479+00:00"
     },
     {
       "id": "619bce96f2a8",
