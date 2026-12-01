@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-11-30T20:32:32.569015+00:00",
-  "total_jobs": 14292,
+  "last_updated": "2026-12-01T12:24:57.976284+00:00",
+  "total_jobs": 14317,
   "stats": {
-    "total_companies": 6213,
-    "total_roles": 184,
+    "total_companies": 6221,
+    "total_roles": 185,
     "regions": {
-      "India": 9339,
-      "Philippines": 3104,
-      "Remote": 1782,
+      "India": 9353,
+      "Philippines": 3111,
+      "Remote": 1786,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11164,
-      "Greenhouse": 715,
+      "Other": 11185,
+      "Greenhouse": 716,
       "Workday": 589,
       "LinkedIn": 576,
-      "Ashby": 488,
+      "Ashby": 489,
       "iCIMS": 179,
       "Breezy": 137,
       "Workable": 104,
-      "Lever": 102,
+      "Lever": 103,
       "SmartRecruiters": 99,
-      "Indeed": 62,
+      "Indeed": 63,
       "WeWorkRemotely": 20,
       "Recruitee": 19,
       "BrassRing": 12,
@@ -31,10 +31,385 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-11-30"
+      "latest": "2026-12-01"
     }
   },
   "jobs": [
+    {
+      "id": "22de40877df8",
+      "title": "Full Stack Engineer , Data Platform @ Helius - Jobs",
+      "company": "Helius",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://jobs.ashbyhq.com/helius/b021b28c-916f-4cbd-b95c-7944a95484f5",
+      "source": "Ashby",
+      "description": "Full Stack Engineer , Data Platform. Location. North America. Employment Type. Full time. Location Type. Remote. Department. Engineering. Overview ...",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T09:39:54+00:00",
+      "fetched_at": "2026-12-01T12:24:57.908997+00:00"
+    },
+    {
+      "id": "366832836db6",
+      "title": "Lead Software Engineer - Full Stack (java) - JPMC Candidate Experience page Careers",
+      "company": "Full Stack (java) - JPMC Candidate Experience page Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803451",
+      "source": "Other",
+      "description": "Job Description. As a Lead Software Engineer at JPMorganChase within the Corporate Sector's Global Real Estate Technology team, you are an integral ...",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T07:53:40+00:00",
+      "fetched_at": "2026-12-01T12:24:57.909372+00:00"
+    },
+    {
+      "id": "c86acb5c37fe",
+      "title": "Commence - Senior Full-Stack Software Engineer - Paylocity",
+      "company": "Commence",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697254",
+      "source": "Other",
+      "description": "Commence. Apply. Senior Full-Stack Software Engineer . Remote, VA ... As a Senior Full-Stack Engineer at Commence, you will play a key role ...",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T05:36:53+00:00",
+      "fetched_at": "2026-12-01T12:24:57.909497+00:00"
+    },
+    {
+      "id": "5f7da657dd57",
+      "title": "Sr Staff Machine Learning Engineer \u2013 (AI-Assisted Vulnerability Research) at Palo Alto Networks",
+      "company": "Palo Alto Networks",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-machine-learning-engineer-ai-assisted-vulnerability-research/47263/100419672832",
+      "source": "Other",
+      "description": "Learn more about applying for Sr Staff Machine Learning Engineer ... Principal Software Engineer (Cortex Platform) Santa Clara, California, United ...",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T05:32:59+00:00",
+      "fetched_at": "2026-12-01T12:24:57.909770+00:00"
+    },
+    {
+      "id": "0a242026ddcb",
+      "title": "Full Stack Engineer at k-ID | Andreessen Horowitz - a16z Jobs",
+      "company": "ID | Andreessen Horowitz - a16z Jobs",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.a16z.com/jobs/k-id/61b14dc0-d61a-4cc2-9727-d8446ba38e7a--full-stack-engineer",
+      "source": "Other",
+      "description": "Explore the Full Stack Engineer role at k-ID. Seattle \u00b7 Seattle, United States View the job description and apply.",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T04:43:42+00:00",
+      "fetched_at": "2026-12-01T12:24:57.839658+00:00"
+    },
+    {
+      "id": "3a1b49dc09e3",
+      "title": "Jobs - SpaceX",
+      "company": "Unknown Company",
+      "role": "Jobs - SpaceX",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.spacex.com/careers/jobs?programs=SpaceXSI",
+      "source": "Other",
+      "description": "Lead Software Engineer , X Chat. Palo Alto, CA. Principal Software ... Backend Engineer , Enterprise. Japan. Sr. Mobile Android Engineer. New York ...",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T04:16:27+00:00",
+      "fetched_at": "2026-12-01T12:24:57.910408+00:00"
+    },
+    {
+      "id": "25ff942722b8",
+      "title": "Machine Learning Engineer , Palo Alto, United States | SAP Careers",
+      "company": "SAP Careers",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.sap.com/en/jobs/744000164462118/machine-learning-engineer/",
+      "source": "Other",
+      "description": "Similar Roles. Senior Machine Learning Engineer . Teams:Accounting/Auditing; Locations:Palo Alto, United States; Display Date:Today. Work Pattern ...",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T03:38:55+00:00",
+      "fetched_at": "2026-12-01T12:24:57.910573+00:00"
+    },
+    {
+      "id": "88347308ac23",
+      "title": "Job Application for Sr. Data Engineer at LTK USA - Greenhouse",
+      "company": "Shopltk",
+      "role": "Data Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://job-boards.greenhouse.io/shopltk/jobs/8208797003",
+      "source": "Greenhouse",
+      "description": "As a Senior Data Engineer II, you will lead the design and delivery of complex data engineering work that supports LTK's products, analytics, ...",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T03:38:29+00:00",
+      "fetched_at": "2026-12-01T12:24:57.910671+00:00"
+    },
+    {
+      "id": "0d37e162c842",
+      "title": "Senior AI Engineer \u2013 Intelligent Automation in Bengaluru, Karn\u0101taka, India, 560066",
+      "company": "Unknown Company",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.gehealthcare.com/global/en/job/R4050248/Senior-AI-Engineer-Intelligent-Automation",
+      "source": "Other",
+      "description": "... DevOps Engineer . GE Healthcare Category Digital Technology / IT ... Seeking a Senior Software Engineer \u2013 Reltio to lead the development and ...",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T03:00:57+00:00",
+      "fetched_at": "2026-12-01T12:24:57.840091+00:00"
+    },
+    {
+      "id": "0211a181b2e8",
+      "title": "Senior Software Engineer | Okta",
+      "company": "Okta",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.okta.com/company/careers/rd/senior-software-engineer-8359949/",
+      "source": "Other",
+      "description": "Senior Software Engineer \u00b7 Define the Technical Strategy for our Platform: \u00b7 Architect End-to-End Deployment and Infrastructure Automation: \u00b7 Design, ...",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T02:09:16+00:00",
+      "fetched_at": "2026-12-01T12:24:57.840263+00:00"
+    },
+    {
+      "id": "8d46ee9b5957",
+      "title": "Full Stack Software Engineer , AWS Data Center Engineering - Job ID - Amazon Careers",
+      "company": "Job ID - Amazon Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.amazon.jobs/en/jobs/10610609/full-stack-software-engineer-aws-data-center-engineering",
+      "source": "Other",
+      "description": "As a Full Stack software engineer , you will: \u2022 Design full stack software solutions to enable new features or improve software. * Work with business ...",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T01:25:27+00:00",
+      "fetched_at": "2026-12-01T12:24:57.840584+00:00"
+    },
+    {
+      "id": "9cbca88dd6ca",
+      "title": "DevOps Engineer - 67311 - MANTECH Careers",
+      "company": "67311 - MANTECH Careers",
+      "role": "DevOps Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.mantech.com/en_US/careers/JobDetail/DevOps-Engineer/67311",
+      "source": "Other",
+      "description": "MANTECH seeks a motivated, career and customer-oriented DevOps Engineer to join our team. This is a remote position, requiring a one-time trip to ...",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T00:14:34+00:00",
+      "fetched_at": "2026-12-01T12:24:57.840738+00:00"
+    },
+    {
+      "id": "619a09f7a054",
+      "title": "Data Engineer (Software Developer 2) - Stanford Careers",
+      "company": "Stanford Careers",
+      "role": "Data Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201854",
+      "source": "Other",
+      "description": "Data Engineer (Software Developer 2). Stanford, CA, United States (On-site). Apply Now. Job Description. About Enigma Enigma is building the ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T23:45:22+00:00",
+      "fetched_at": "2026-12-01T12:24:57.911577+00:00"
+    },
+    {
+      "id": "92f7cea21003",
+      "title": "Full stack engineer jobs in Quantico, VA - Indeed",
+      "company": "Indeed",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.indeed.com/q-full-stack-engineer-l-quantico,-va-jobs.html",
+      "source": "Indeed",
+      "description": "... Cloud Engineer - Software Engineering - Top Secret Clearance. Deloitte ... Senior Software Engineer jobsHigh-paying HR jobs in McLean, VAAll ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T23:21:09+00:00",
+      "fetched_at": "2026-12-01T12:24:57.911719+00:00"
+    },
+    {
+      "id": "46e4773e0622",
+      "title": "Backend Engineer - AI Platform and Cloud Native Services - - 81636 - Jobs at Lenovo",
+      "company": "Lenovo",
+      "role": "Backend Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.lenovo.com/en_US/careers/JobDetail/Backend-Engineer-AI-Platform-and-Cloud-Native-Services/81636",
+      "source": "Other",
+      "description": "Backend Engineer - AI Platform and Cloud Native Services. General Information. Req #. WD00105314. Career area: Software Engineering. Country/Region ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T23:16:28+00:00",
+      "fetched_at": "2026-12-01T12:24:57.841044+00:00"
+    },
+    {
+      "id": "ad2181014e9a",
+      "title": "Senior Data Engineer - FanDuel Careers",
+      "company": "FanDuel Careers",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.fanduel.careers/jobs/fanduel/senior-data-engineer/?gh_jid=8346939",
+      "source": "Other",
+      "description": "Senior Data Engineer . Atlanta, Georgia, United States Data Engineering. THE POSITION. Our roster has an opening with your name on it. Our competitive ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T23:16:19+00:00",
+      "fetched_at": "2026-12-01T12:24:57.841371+00:00"
+    },
+    {
+      "id": "b377899a8517",
+      "title": "Senior Full Stack Software Engineer at UnitedHealth Group",
+      "company": "UnitedHealth Group",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-full-stack-software-engineer/34088/104011510704",
+      "source": "Other",
+      "description": "Growing together. Position Summary. Optum Insight Engineering is seeking a Senior Software Engineer to join our AI Platform and Registry team.",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T23:11:11+00:00",
+      "fetched_at": "2026-12-01T12:24:57.841544+00:00"
+    },
+    {
+      "id": "b929dff5a732",
+      "title": "AI ML Engineer - Enterprise Engineering - Hybrid in Philadelphia, PA, US | Dice.com",
+      "company": "AI ML Engineer",
+      "role": "ML Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.dice.com/job-detail/e5de7e06-68f8-4728-8dc4-257f87cb5226",
+      "source": "Other",
+      "description": "AI ML Engineer . Hybrid in Philadelphia, PA, US \u2022 Posted 7 hours ago ... As an AI Engineer , you'll work alongside architects, data scientists ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T22:42:09+00:00",
+      "fetched_at": "2026-12-01T12:24:57.841717+00:00"
+    },
+    {
+      "id": "d7720bd55818",
+      "title": "Senior AI- ML Engineer at Mayo Clinic",
+      "company": "Mayo Clinic",
+      "role": "ML Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://jobs.mayoclinic.org/job/rochester/senior-ai-ml-engineer/33647/104010722240",
+      "source": "Other",
+      "description": "Senior AI- ML Engineer . Job ID 396625 Date posted 11/30/2026 Job Expiration Date 12/18/2026. Rochester, MN; Full Time; Remote: Yes. Apply Now Save Job ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T22:34:56+00:00",
+      "fetched_at": "2026-12-01T12:24:57.841855+00:00"
+    },
+    {
+      "id": "8fd718cb4677",
+      "title": "Principal AI & Agentic Software Engineer Jobs and Careers in Dallas at AT&T",
+      "company": "AT&T",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.att.jobs/job/dallas/principal-ai-and-agentic-software-engineer/117/104009113616",
+      "source": "Other",
+      "description": "Build a more connected world in a telecommunications career at AT&T. Learn more and apply for our Principal AI & Agentic Software Engineer in ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T22:26:02+00:00",
+      "fetched_at": "2026-12-01T12:24:57.842018+00:00"
+    },
+    {
+      "id": "be3a2b91e60a",
+      "title": "Senior IT Software Engineer (Fedramp) at Palo Alto Networks",
+      "company": "Palo Alto Networks",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-it-software-engineer-fedramp/47263/101671426688",
+      "source": "Other",
+      "description": "Senior IT Software Engineer (Fedramp). Santa Clara, California, United States of America IT Ref ID: JR-021843. Apply",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T21:39:18+00:00",
+      "fetched_at": "2026-12-01T12:24:57.842397+00:00"
+    },
+    {
+      "id": "2578d52f4c8a",
+      "title": "Senior Staff Machine Learning Engineer - Intuit Careers",
+      "company": "Intuit Careers",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.intuit.com/job/san-diego/senior-staff-machine-learning-engineer/27595/104006454560?cid=directBookmarked_directBookmarked",
+      "source": "Other",
+      "description": "Senior Staff Machine Learning Engineer . Category Software ... Alex Pollock Senior Software Engineer . Software Engineering at ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T21:20:38+00:00",
+      "fetched_at": "2026-12-01T12:24:57.842616+00:00"
+    },
+    {
+      "id": "93a20cb9c1ef",
+      "title": "Senior Software Engineer , Galway | Fidelity Investments Ireland",
+      "company": "Fidelity Investments Ireland",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.fidelity.com/ie/jobs/2138072/senior-software-engineer/",
+      "source": "Other",
+      "description": "Senior Software Engineer . Published: Nov 30. ID: 2138072. Fidelity is ... We are seeking a Senior Fullstack Engineer to join our Contact Center Core ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T21:17:57+00:00",
+      "fetched_at": "2026-12-01T12:24:57.842762+00:00"
+    },
+    {
+      "id": "e37eb3dd7a8e",
+      "title": "(USA) Senior, Software Engineer - Walmart Careers",
+      "company": "Walmart Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.walmart.com/us/en/jobs/R-2673132",
+      "source": "Other",
+      "description": "We are seeking a Kubernetes Platform Engineer with a passion for ... (USA) Senior, Software Engineer . 55 Madison St Denver, CO 80206-5419. R ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T21:10:58+00:00",
+      "fetched_at": "2026-12-01T12:24:57.842886+00:00"
+    },
+    {
+      "id": "25755c4a25a0",
+      "title": "Energy Vault - Senior Software Engineer , Applied AI - Lever",
+      "company": "Energyvault",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.lever.co/EnergyVault/647cb8de-b4be-4432-858f-bd078a660834",
+      "source": "Lever",
+      "description": "Senior Software Engineer , Applied AI ... Welcome to Energy Vault\u00ae (NYSE:NRGV), a global energy storage and power infrastructure company focused on ...",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T20:56:23+00:00",
+      "fetched_at": "2026-12-01T12:24:57.842982+00:00"
+    },
     {
       "id": "459faa262460",
       "title": "GIS Engineer - Software Engineer II - - 376738 - Deloitte USI Careers",
