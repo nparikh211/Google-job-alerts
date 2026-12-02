@@ -1,40 +1,415 @@
 {
-  "last_updated": "2026-12-01T12:24:57.976284+00:00",
-  "total_jobs": 14317,
+  "last_updated": "2026-12-02T13:17:48.807405+00:00",
+  "total_jobs": 14342,
   "stats": {
-    "total_companies": 6221,
+    "total_companies": 6229,
     "total_roles": 185,
     "regions": {
-      "India": 9353,
-      "Philippines": 3111,
-      "Remote": 1786,
+      "India": 9372,
+      "Philippines": 3114,
+      "Remote": 1789,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11185,
+      "Other": 11204,
       "Greenhouse": 716,
       "Workday": 589,
-      "LinkedIn": 576,
-      "Ashby": 489,
+      "LinkedIn": 577,
+      "Ashby": 491,
       "iCIMS": 179,
       "Breezy": 137,
+      "Lever": 104,
       "Workable": 104,
-      "Lever": 103,
       "SmartRecruiters": 99,
-      "Indeed": 63,
+      "Indeed": 64,
       "WeWorkRemotely": 20,
       "Recruitee": 19,
       "BrassRing": 12,
       "Jobvite": 12,
       "Taleo": 9,
-      "ADP": 5
+      "ADP": 6
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-01"
+      "latest": "2026-12-02"
     }
   },
   "jobs": [
+    {
+      "id": "6932939d7934",
+      "title": "Senior Software Engineer - Full Stack (Java/.NET) + AI/GenAI/Agentic AI - Wells Fargo",
+      "company": "Full Stack (Java/.NET) + AI/GenAI/Agentic AI - Wells Fargo",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.wellsfargojobs.com/en/jobs/r-589928/senior-software-engineer-full-stack-java-net-ai-genai-agentic-ai/",
+      "source": "Other",
+      "description": "About this role: Wells Fargo is seeking a Senior Software Engineer . In this role, you will: Lead moderately complex initiatives and deliverables ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T12:00:10+00:00",
+      "fetched_at": "2026-12-02T13:17:48.634469+00:00"
+    },
+    {
+      "id": "ff394c6b32ef",
+      "title": "Confluent - Senior Software Engineer - Kafka - 132718 - IBM",
+      "company": "Confluent",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.ibm.com/en_US/careers/JobDetail/Confluent-Senior-Software-Engineer-Kafka/132718",
+      "source": "Other",
+      "description": "Confluent - Senior Software Engineer - Kafka. POUGHKEEPSIE, LOWELL, ROCHESTER, TUCSON, RESEARCH TRIANGLE PARK, Armonk, Boston, Bellevue, Atlanta ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T11:57:28+00:00",
+      "fetched_at": "2026-12-02T13:17:48.634640+00:00"
+    },
+    {
+      "id": "34143c59fea1",
+      "title": "Sumit Gupta 's Post - LinkedIn",
+      "company": "Unknown Company",
+      "role": "Sumit Gupta 's Post - LinkedIn",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.linkedin.com/posts/sumonigupta_one-data-engineer-builds-pipelines-another-activity-7533810097777709056-8DQP",
+      "source": "LinkedIn",
+      "description": "One data engineer builds pipelines. Another manages cloud platforms. Another prepares data for ML. Same title, completely different work.",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T10:34:40+00:00",
+      "fetched_at": "2026-12-02T13:17:48.635069+00:00"
+    },
+    {
+      "id": "0441ccdd6fd0",
+      "title": "Software Engineer at Ford Motor Company",
+      "company": "Ford Motor Company",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.careers.ford.com/en/job/chennai/software-engineer/48560/104068965744",
+      "source": "Other",
+      "description": "Software Engineer \u00b7 Engineer production-quality code to deploy these solutions in a serverless, microservices architecture \u00b7 Enhance testing platforms, ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T08:50:11+00:00",
+      "fetched_at": "2026-12-02T13:17:48.635254+00:00"
+    },
+    {
+      "id": "01f64b84e6ba",
+      "title": "Software Engineer at Ford Motor Company",
+      "company": "Ford Motor Company",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.careers.ford.com/en/job/india/software-engineer/48560/104068965760",
+      "source": "Other",
+      "description": "Software Engineer \u00b7 Engineer production-quality code to deploy these solutions in a serverless, microservices architecture \u00b7 Enhance testing platforms, ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T08:50:11+00:00",
+      "fetched_at": "2026-12-02T13:17:48.751762+00:00"
+    },
+    {
+      "id": "735ef6758726",
+      "title": "Senior Software Engineer , AI/ML GenAI, Google Workspace",
+      "company": "Unknown Company",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.google.com/about/careers/applications/jobs/results/103043843149963974-senior-software-engineer-aiml-genai-google-workspace",
+      "source": "Other",
+      "description": "Staff Machine Learning Engineer , YouTube Live Discovery. Mountain View ... Senior Software Engineer , AI/ML GenAI, Google Workspace. share. Share ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T08:36:27+00:00",
+      "fetched_at": "2026-12-02T13:17:48.635491+00:00"
+    },
+    {
+      "id": "5d5638a6d913",
+      "title": "AI Engineer - ADP MyJobs",
+      "company": "ADP MyJobs",
+      "role": "AI Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://myjobs.adp.com/granitecareers/cx/job-details?reqId=5001241009406",
+      "source": "ADP",
+      "description": "General Summary of Position: Granite seeking a talented and motivated AI Engineer to join our team. The AI Engineer will be responsible for ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T07:31:29+00:00",
+      "fetched_at": "2026-12-02T13:17:48.752064+00:00"
+    },
+    {
+      "id": "2a9af4cf2012",
+      "title": "Software Engineer , Embedded - Snap Careers",
+      "company": "Snap Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.snap.com/job?id=R0047628",
+      "source": "Other",
+      "description": "... Software Engineer to join the CoreOS Media team at Specs Inc. You'll help develop and integrate media software for Specs, working with graphics ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T07:15:00+00:00",
+      "fetched_at": "2026-12-02T13:17:48.635687+00:00"
+    },
+    {
+      "id": "479c7a537498",
+      "title": "Software Engineer II - Data Engineering | Rocket Lab",
+      "company": "Software Engineer II",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://rocketlabcorp.com/careers/positions/software-engineer-ii-data-engineering-auckland-nz-8218206003/",
+      "source": "Other",
+      "description": "We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us. SOFTWARE ENGINEER II - DATA ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T06:18:57+00:00",
+      "fetched_at": "2026-12-02T13:17:48.635855+00:00"
+    },
+    {
+      "id": "9a7139afa63c",
+      "title": "Senior Software Engineer \u2013 AI - Intuit Careers",
+      "company": "Intuit Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.intuit.com/job/mountain-view/senior-software-engineer-ai/27595/104056837760",
+      "source": "Other",
+      "description": "Job Overview. We are looking for a Senior Software Engineer ( AI Engineer ) to join our Document Comprehension team.",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T06:15:11+00:00",
+      "fetched_at": "2026-12-02T13:17:48.635983+00:00"
+    },
+    {
+      "id": "3421113ffd30",
+      "title": "Senior Enterprise Software Engineer - Redondo Beach | Impulse Space Careers",
+      "company": "Redondo Beach | Impulse Space Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://impulsespace.pinpointhq.com/en/postings/5c6c4c48-f4db-4f00-850c-60bf64969d74",
+      "source": "Other",
+      "description": "Impulse Space is seeking a Senior Enterprise Software Engineer to lead the architecture, development, and scaling of our internal systems and data ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T05:54:23+00:00",
+      "fetched_at": "2026-12-02T13:17:48.636123+00:00"
+    },
+    {
+      "id": "6b295467b12e",
+      "title": "DevOps Engineer - Salesforce job | jobs at DHL Group",
+      "company": "DHL Group",
+      "role": "DevOps Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV394199ENGLOBALEXTERNAL/DevOps-Engineer-Salesforce",
+      "source": "Other",
+      "description": "DevOps Engineer - Salesforce. Copy job link. Open in a new tab. Share ... Senior Software Engineer \u00b7 Apply Now Senior Software Engineer \u00b7 DevOps ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T05:34:08+00:00",
+      "fetched_at": "2026-12-02T13:17:48.636249+00:00"
+    },
+    {
+      "id": "9f98ac35bba9",
+      "title": "AI Engineer Job Details - Careers - NRG",
+      "company": "Careers - NRG",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.nrgenergy.com/nrg/job/Houston-AI-Engineer-TX-77010/1454742000/",
+      "source": "Other",
+      "description": "We are seeking a Generation AI Engineer who combines hands-on agentic AI development with real power plant experience to design, build and deploy AI ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T05:13:25+00:00",
+      "fetched_at": "2026-12-02T13:17:48.636368+00:00"
+    },
+    {
+      "id": "bda9b6d2444e",
+      "title": "Software Engineer - Intern (CIS) - 2027 Start - ByteDance Careers",
+      "company": "Intern (CIS) - 2027 Start - ByteDance Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://joinbytedance.com/search/7713877957139810613",
+      "source": "Other",
+      "description": "View our opening for Software Engineer - Intern (CIS) - 2027 Start and learn more about what it's like to work at ByteDance!",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T05:01:39+00:00",
+      "fetched_at": "2026-12-02T13:17:48.636489+00:00"
+    },
+    {
+      "id": "32c0e7921c0d",
+      "title": "Senior Software Engineer - Cloud AI - 220639 - Teradata Careers",
+      "company": "Cloud AI - 220639 - Teradata Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.teradata.com/jobs/220639/senior-software-engineer-cloud-ai?j_idx=11",
+      "source": "Other",
+      "description": "Senior Software Engineer - Cloud AI - 220639 \u00b7 You will join a team of engineers to build cloud services that bring Teradata's analytics capabilities ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T04:50:25+00:00",
+      "fetched_at": "2026-12-02T13:17:48.752807+00:00"
+    },
+    {
+      "id": "4287ca0794d3",
+      "title": "Senior Software Engineer - Web/Mobile - Kraken Pro - Jobs",
+      "company": "Kraken",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/kraken.com/6a623c6c-e0e2-4d67-b0cc-24506cc7464f",
+      "source": "Ashby",
+      "description": "Senior Software Engineer - Web/Mobile - Kraken Pro. Location. United Kingdom; Argentina; Brazil; Bulgaria; Canada; Chile; Colombia; Cyprus; Czech ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T04:49:56+00:00",
+      "fetched_at": "2026-12-02T13:17:48.636555+00:00"
+    },
+    {
+      "id": "5c021fa4ea6f",
+      "title": "LTG - Software Engineer II - Lennar Careers",
+      "company": "LTG",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.lennar.com/job/2208/ltg_software_engineer_ii?change_lang=en",
+      "source": "Other",
+      "description": "Job Description. LTG Software Engineer II \u2013 Full Stack. We are Lennar. Lennar is one of the nation's leading homebuilders, dedicated to making an ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T04:39:37+00:00",
+      "fetched_at": "2026-12-02T13:17:48.636669+00:00"
+    },
+    {
+      "id": "030bc44e3887",
+      "title": "Array Labs - Senior Software Engineer - Cloud Infrastructure - Lever",
+      "company": "Arraylabs",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.lever.co/arraylabs.io/fccbab4b-02b9-4631-8e08-3ba199b2223a",
+      "source": "Lever",
+      "description": "Basic Qualifications \u00b7 5+ years building and operating production cloud infrastructure as a software engineer or platform engineer \u00b7 Deep AWS experience ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T04:16:22+00:00",
+      "fetched_at": "2026-12-02T13:17:48.636737+00:00"
+    },
+    {
+      "id": "ce400f221fa2",
+      "title": "Software Engineer - AI & Agentic workflows - Macquarie Group",
+      "company": "AI & Agentic workflows - Macquarie Group",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://recruitment.macquarie.com/en_US/careers/JobDetail/Software-Engineer-AI-Agentic-workflows/22831",
+      "source": "Other",
+      "description": "As an AI Software Engineer , you'll help make AI-assisted engineering a standard part of our delivery lifecycle. You'll apply AI tools to automated ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T04:12:38+00:00",
+      "fetched_at": "2026-12-02T13:17:48.753187+00:00"
+    },
+    {
+      "id": "4c623a9e1093",
+      "title": "Now Hiring: 100 Data Engineer Jobs in North River, ND | Indeed",
+      "company": "Indeed",
+      "role": "Data Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.indeed.com/q-data-engineer-l-north-river,-nd-jobs.html",
+      "source": "Indeed",
+      "description": "DevOps Engineer - AI Trainer. Easily apply. DataAnnotation. Remote in ... Machine Learning Engineer - AI Trainer. Easily apply. DataAnnotation.",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T04:00:24+00:00",
+      "fetched_at": "2026-12-02T13:17:48.753297+00:00"
+    },
+    {
+      "id": "1880957cfb00",
+      "title": "Senior Software Engineer at Possible Finance - The Impact Job",
+      "company": "Possible Finance",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.theimpactjob.com/jobs/844734105-senior-software-engineer",
+      "source": "Other",
+      "description": "Senior Software Engineer . Possible Finance \u2022 Full-time \u2022 Remote (Seattle ... Senior Machine Learning Engineer \u00b7 Possible Finance \u2022 Full-time ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T03:54:08+00:00",
+      "fetched_at": "2026-12-02T13:17:48.636837+00:00"
+    },
+    {
+      "id": "9d36142db3f2",
+      "title": "Sr Software Engineer , AI in Multiple Locations | Constellation Energy Generation, LLC.",
+      "company": "Constellation Energy Generation, LLC.",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.constellationenergy.com/careers-home/jobs/143614?lang=en-us",
+      "source": "Other",
+      "description": "The Senior Software Engineer also promotes the effective and responsible use of AI-assisted engineering tools to accelerate design, development, ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T03:01:39+00:00",
+      "fetched_at": "2026-12-02T13:17:48.636952+00:00"
+    },
+    {
+      "id": "4409a533c32e",
+      "title": "Senior Data Engineer - Job detail | Careers Portal - TotalEnergies",
+      "company": "Job detail | Careers Portal - TotalEnergies",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.totalenergies.com/en_US/careers/JobDetail/Senior-Data-Engineer/86862",
+      "source": "Other",
+      "description": "Senior Data Engineer . Country: United States / US. City: HOUSTON. Area Texas. Workplace location: HOUSTON-LOUISIANA STREET(USA). Employer company ...",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T02:59:49+00:00",
+      "fetched_at": "2026-12-02T13:17:48.637080+00:00"
+    },
+    {
+      "id": "a115f508040a",
+      "title": "OpenRouter - Software Engineer , Provider Ecosystem - Jobs",
+      "company": "Openrouter",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://jobs.ashbyhq.com/openrouter/13d6e707-57b9-4381-a716-0cdd9d26b4a0",
+      "source": "Ashby",
+      "description": "Software Engineer , Provider Ecosystem. Location. Remote (US). Employment Type. Full time. Location Type. Remote. Department. Engineering. Compensation.",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T02:51:15+00:00",
+      "fetched_at": "2026-12-02T13:17:48.753696+00:00"
+    },
+    {
+      "id": "c0eebc263f7f",
+      "title": "Senior Software Engineer in Seattle, Washington - Expedia Group | Careers",
+      "company": "Expedia Group | Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.expediagroup.com/job/senior-software-engineer/seattle-wa/R-111344/",
+      "source": "Other",
+      "description": "Senior Software Engineer . United States - Washington - Seattle \u00b7 Technology. Full-Time Regular. 12/01/2026. ID # R-111344. Share this position.",
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T02:14:38+00:00",
+      "fetched_at": "2026-12-02T13:17:48.637189+00:00"
+    },
     {
       "id": "22de40877df8",
       "title": "Full Stack Engineer , Data Platform @ Helius - Jobs",
