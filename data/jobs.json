@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-12-05T02:07:50.745701+00:00",
-  "total_jobs": 14449,
+  "last_updated": "2026-12-05T12:42:14.253467+00:00",
+  "total_jobs": 14467,
   "stats": {
-    "total_companies": 6258,
+    "total_companies": 6264,
     "total_roles": 185,
     "regions": {
-      "India": 9436,
-      "Philippines": 3141,
+      "India": 9449,
+      "Philippines": 3146,
       "Remote": 1806,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11294,
-      "Greenhouse": 720,
-      "Workday": 591,
+      "Other": 11306,
+      "Greenhouse": 721,
+      "Workday": 592,
       "LinkedIn": 579,
-      "Ashby": 494,
+      "Ashby": 495,
       "iCIMS": 181,
       "Breezy": 139,
       "Lever": 104,
       "Workable": 104,
       "SmartRecruiters": 99,
-      "Indeed": 66,
+      "Indeed": 69,
       "WeWorkRemotely": 20,
       "Recruitee": 19,
       "BrassRing": 12,
@@ -31,10 +31,265 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-04"
+      "latest": "2026-12-05"
     }
   },
   "jobs": [
+    {
+      "id": "20ef10740007",
+      "title": "Job Application for Senior Software Engineer at Poppulo - Greenhouse",
+      "company": "Poppulo",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://job-boards.greenhouse.io/poppulo/jobs/8392645",
+      "source": "Greenhouse",
+      "description": "Senior Software Engineer . Cork, Ireland. Apply. Introduction: Are you searching for an opportunity to play a key role in driving the dramatic growth ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T10:14:37+00:00",
+      "fetched_at": "2026-12-05T12:42:14.185460+00:00"
+    },
+    {
+      "id": "c4add2c79bf6",
+      "title": "Senior Software Engineer , Embedded Systems, Silicon \u2014 Google Careers",
+      "company": "Unknown Company",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.google.com/about/careers/applications/jobs/results/138425062179906246-senior-software-engineer-embedded-systems-silicon",
+      "source": "Other",
+      "description": "... Senior Software Engineer , you will work closely with chip architects to ... Staff Machine Learning Engineer , YouTube Live Discovery. Mountain ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T09:45:57+00:00",
+      "fetched_at": "2026-12-05T12:42:14.119518+00:00"
+    },
+    {
+      "id": "f2a94efe8192",
+      "title": "Senior Full-Stack Engineer - Gem",
+      "company": "Senior Full",
+      "role": "Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.gem.com/skillbench-com/am9icG9zdDpZhAca24vIBCBsoh-bLChi",
+      "source": "Other",
+      "description": "... Full-Stack Engineer to own major parts of the SkillBench platform end to end. That includes the front end user experience and the APIs and data ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T08:17:20+00:00",
+      "fetched_at": "2026-12-05T12:42:14.120004+00:00"
+    },
+    {
+      "id": "b7b8bdf2f1e6",
+      "title": "Senior Software Engineer , Desktop, Redwood City - Box",
+      "company": "Box",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.box.com/en/jobs/8412501/senior-software-engineer-desktop/",
+      "source": "Other",
+      "description": "R03573. Senior Software Engineer , Desktop. Redwood City, California, United States \u00b7 Engineering \u00b7 Apply now. Save Saved. Open sharing options.",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T08:17:03+00:00",
+      "fetched_at": "2026-12-05T12:42:14.185795+00:00"
+    },
+    {
+      "id": "7460df2f13b9",
+      "title": "Senior Software Engineer - Academy - HigherEdJobs",
+      "company": "Academy - HigherEdJobs",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.higheredjobs.com/admin/details.cfm?JobCode=179633293",
+      "source": "Other",
+      "description": "Senior Software Engineer - Academy \u00b7 Bachelor's degree in Computer Science, Software Engineering, Information Technology, or a related field, or ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T06:11:58+00:00",
+      "fetched_at": "2026-12-05T12:42:14.185950+00:00"
+    },
+    {
+      "id": "1c1ec7441e3b",
+      "title": "Systems Software Engineer , Vision Products Team - Jobs - Careers at Apple",
+      "company": "Apple",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.apple.com/en-us/details/200698017-3956/systems-software-engineer-vision-products-team",
+      "source": "Other",
+      "description": "Apply for a Systems Software Engineer , Vision Products Team job at Apple. Read about the role and find out if it's right for you.",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T05:20:25+00:00",
+      "fetched_at": "2026-12-05T12:42:14.120199+00:00"
+    },
+    {
+      "id": "738f5569da91",
+      "title": "Agentic AI Full Stack Software Engineer - GDIT",
+      "company": "GDIT",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.gdit.com/careers/job/bd0296401/agentic-ai-full-stack-software-engineer/",
+      "source": "Other",
+      "description": "GDIT is seeking a Agentic AI Full Stack Software Engineer to support our AI team in Fayetteville, NC. This role will design, deploy, and sustain ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T04:59:48+00:00",
+      "fetched_at": "2026-12-05T12:42:14.120396+00:00"
+    },
+    {
+      "id": "ddfffea1df6a",
+      "title": "Senior Software engineer - Python - Wells Fargo",
+      "company": "Python - Wells Fargo",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.wellsfargojobs.com/en/jobs/r-590370/senior-software-engineer-python/",
+      "source": "Other",
+      "description": "Senior Software Engineer - Senior AI Engineer . Save Saved. HYDERABAD, Telang\u0101na; Technology. Lead Automation Software Engineer . Save Saved. CONCORD ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T04:52:43+00:00",
+      "fetched_at": "2026-12-05T12:42:14.186284+00:00"
+    },
+    {
+      "id": "783af668457a",
+      "title": "Now Hiring: 300 Azure Devops Engineer Jobs in Houston, TX | Indeed",
+      "company": "Indeed",
+      "role": "DevOps Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.indeed.com/q-azure-devops-engineer-l-houston,-tx-jobs.html",
+      "source": "Indeed",
+      "description": "Lead Site Reliability Engineer . JPMorganChase ... People also searched: cloud engineer \u00b7 usa \u00b7 azure cloud engineer \u00b7 data engineer \u00b7 aws devops ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T04:43:23+00:00",
+      "fetched_at": "2026-12-05T12:42:14.186461+00:00"
+    },
+    {
+      "id": "aeb915e60ca7",
+      "title": "Software Engineer - Myworkdayjobs.com",
+      "company": "Integritymarketing",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://integritymarketing.wd1.myworkdayjobs.com/en-US/Integrity/job/Software-Engineer_JR5129",
+      "source": "Workday",
+      "description": "About the Role CSG Actuarial, an Integrity organization, is looking for a Software Engineer to join our growing engineering team.",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T04:16:20+00:00",
+      "fetched_at": "2026-12-05T12:42:14.120494+00:00"
+    },
+    {
+      "id": "b84331e59051",
+      "title": "Apply For Senior Data Engineer - Stryker Careers",
+      "company": "Stryker Careers",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.stryker.com/senior-data-engineer/job/C4A47AC4E1CE3969C92ADBA8B7304A85",
+      "source": "Other",
+      "description": "Senior Data Engineer . Return to Search. Apply Now. Gurugram, 122001, IN. Job details. Work flexibility: Hybrid Req ID: R567565 Employee type: Full ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T02:45:41+00:00",
+      "fetched_at": "2026-12-05T12:42:14.186708+00:00"
+    },
+    {
+      "id": "949088883ce4",
+      "title": "Software Engineer III Jobs in USA | TD Bank",
+      "company": "TD Bank",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://tdbank.jobs/locations/usa/job-titles/software-engineer-iii/jobs/?vs=1624&utm_source=Beyond.com+DirectEmployers-DE&utm_medium=Job+Aggregator&utm_campaign=Beyond.com+DirectEmployers",
+      "source": "Other",
+      "description": "Software Engineer III Jobs in USA, updated and verified daily by DirectEmployers Association.",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T01:52:08+00:00",
+      "fetched_at": "2026-12-05T12:42:14.120835+00:00"
+    },
+    {
+      "id": "149343e6d53e",
+      "title": "Now Hiring: 300 Senior Data Engineer Jobs in Durham, NC | Indeed",
+      "company": "Indeed",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/q-senior-data-engineer-l-durham,-nc-jobs.html",
+      "source": "Indeed",
+      "description": "Senior Cloud Engineer , Hybrid in RTP, North Carolina. Cisco Systems. Hybrid ... Senior Software Engineer \u2013 HR Technology (C#/Java/Python, AI) ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T01:36:39+00:00",
+      "fetched_at": "2026-12-05T12:42:14.121011+00:00"
+    },
+    {
+      "id": "0c381c737704",
+      "title": "Now Hiring: 50 Senior Software Engineer Jobs in Parker City, IN | Indeed",
+      "company": "Indeed",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/q-senior-software-engineer-l-parker-city,-in-jobs.html",
+      "source": "Indeed",
+      "description": "Browse 66 Senior Software Engineer jobs in Parker City, IN. New jobs posted today. Apply now and find your next opportunity on Indeed.com.",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T00:19:37+00:00",
+      "fetched_at": "2026-12-05T12:42:14.121190+00:00"
+    },
+    {
+      "id": "ddbbf4b033f0",
+      "title": "Sr Software Engineer , New York City, United States",
+      "company": "Unknown Company",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.uber.com/en/jobs/305036/",
+      "source": "Other",
+      "description": "Sr Software Engineer . Job removed. Location: New York City, New York; Team ... Sr Machine Learning Engineer - Delivery Marketplace. Job removed.",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T00:08:40+00:00",
+      "fetched_at": "2026-12-05T12:42:14.121305+00:00"
+    },
+    {
+      "id": "99ba57d64b8a",
+      "title": "Senior Camera Software Engineer (C++/Python) - Trackman Careers",
+      "company": "Trackman Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.trackman.com/o/senior-camera-software-engineer-cpython",
+      "source": "Other",
+      "description": "We are looking for an experienced Software Engineer with expertise in camera pipelines and real-time vision systems to strengthen our Range and Golf ...",
+      "date": "2026-12-04",
+      "timestamp": "2026-12-04T23:44:32+00:00",
+      "fetched_at": "2026-12-05T12:42:14.187121+00:00"
+    },
+    {
+      "id": "f74f0495b3dc",
+      "title": "Full-Stack Engineer - UnitedHealth Group Jobs",
+      "company": "Full",
+      "role": "Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.unitedhealthgroup.com/job/eden-prairie/full-stack-engineer/34088/104190952320",
+      "source": "Other",
+      "description": "Position Summary: As a Full-Stack Engineer within Optum 5 Technology, you will design, develop, and support full-stack applications, intelligent ...",
+      "date": "2026-12-04",
+      "timestamp": "2026-12-04T23:20:47+00:00",
+      "fetched_at": "2026-12-05T12:42:14.121498+00:00"
+    },
     {
       "id": "74bbbb72dc53",
       "title": "Software Engineer at Ford Motor Company - Ford Careers",
@@ -49,6 +304,21 @@
       "date": "2026-12-04",
       "timestamp": "2026-12-04T22:59:29+00:00",
       "fetched_at": "2026-12-05T02:07:50.502479+00:00"
+    },
+    {
+      "id": "8955b8fbaac4",
+      "title": "Software Engineer (NYC) @ Sailor Health - Jobs",
+      "company": "Sailorhealth",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/sailorhealth/71a50c43-c986-4e66-9a38-c4072750abe8",
+      "source": "Ashby",
+      "description": "Software Engineer (NYC). Location. New York City (Soho) ... Sailor is hiring a Full Stack Engineer to join as an early member of our team.",
+      "date": "2026-12-04",
+      "timestamp": "2026-12-04T22:53:39+00:00",
+      "fetched_at": "2026-12-05T12:42:14.121748+00:00"
     },
     {
       "id": "7b34518aa442",
