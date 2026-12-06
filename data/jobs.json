@@ -1,26 +1,26 @@
 {
-  "last_updated": "2026-12-05T22:29:48.698638+00:00",
-  "total_jobs": 14489,
+  "last_updated": "2026-12-06T04:22:14.339006+00:00",
+  "total_jobs": 14501,
   "stats": {
-    "total_companies": 6273,
+    "total_companies": 6280,
     "total_roles": 185,
     "regions": {
-      "India": 9467,
-      "Philippines": 3148,
-      "Remote": 1808,
+      "India": 9474,
+      "Philippines": 3152,
+      "Remote": 1809,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11322,
-      "Greenhouse": 721,
+      "Other": 11331,
+      "Greenhouse": 722,
       "Workday": 593,
-      "LinkedIn": 581,
+      "LinkedIn": 582,
       "Ashby": 496,
       "iCIMS": 181,
       "Breezy": 139,
       "Lever": 104,
       "Workable": 104,
-      "SmartRecruiters": 99,
+      "SmartRecruiters": 100,
       "Indeed": 71,
       "WeWorkRemotely": 20,
       "Recruitee": 19,
@@ -36,6 +36,66 @@
   },
   "jobs": [
     {
+      "id": "51c4e0bbb4d9",
+      "title": "Reg Reporting Software Engineer - Citadel Securities",
+      "company": "Citadel Securities",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.citadelsecurities.com/careers/details/reg-reporting-software-engineer/",
+      "source": "Other",
+      "description": "Reg Reporting Software Engineer . Hong Kong, Singapore. Job Description. Role Overview: The Regulatory Reporting Engineering team builds the scalable ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T22:45:46+00:00",
+      "fetched_at": "2026-12-06T04:22:14.288696+00:00"
+    },
+    {
+      "id": "72fd2c21098a",
+      "title": "Backend Software Engineer , Applied AI at Meta \u2014 New York, NY | LinkedIn Jobs",
+      "company": "Meta \u2014 New York, NY",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.linkedin.com/jobs/view/backend-software-engineer-applied-ai-at-meta-4498850952",
+      "source": "LinkedIn",
+      "description": "Founding Backend Engineer \u2013 AI & Data. Clipbook. New York, NY 8 months ago ... Senior Software Engineer jobs \u00b7 StepStone Group jobs \u00b7 Chief Privacy ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T22:12:40+00:00",
+      "fetched_at": "2026-12-06T04:22:14.225869+00:00"
+    },
+    {
+      "id": "5c9aa4a46efa",
+      "title": "Software Engineer , Toast Delivery Services - Remote, United States",
+      "company": "Remote, United States",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.toasttab.com/jobs/software-engineer-toast-delivery-services-remote-united-states",
+      "source": "Other",
+      "description": "Software Engineer , Toast Delivery Services \u00b7 Ready for what's next? \u00b7 Other recommended rolls* \u00b7 Senior Software Engineer \u00b7 Senior Software Engineer , ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T21:47:06+00:00",
+      "fetched_at": "2026-12-06T04:22:14.226041+00:00"
+    },
+    {
+      "id": "6642d107b27c",
+      "title": "Senior Data Engineer , AWS Analytics Engineering - Job ID: 10620332 | Amazon.jobs",
+      "company": "Job ID: 10620332 | Amazon.jobs",
+      "role": "Data Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.amazon.jobs/en/jobs/10620332/senior-data-engineer-aws-analytics-engineering",
+      "source": "Other",
+      "description": "We are seeking a Senior Data Engineer to join our team. This individual will own 3-5 data domains end-to-end, operate hundreds of pipelines, and drive ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T20:51:01+00:00",
+      "fetched_at": "2026-12-06T04:22:14.289061+00:00"
+    },
+    {
       "id": "ef3f6bdb5372",
       "title": "Senior Full-Stack Software Engineer , Specialty Pharmacy - Myworkdayjobs.com",
       "company": "Cvshealth",
@@ -49,6 +109,66 @@
       "date": "2026-12-05",
       "timestamp": "2026-12-05T20:12:08+00:00",
       "fetched_at": "2026-12-05T22:29:48.535540+00:00"
+    },
+    {
+      "id": "a3731639492e",
+      "title": "AI Platform Engineer - Frontdoor.jobs",
+      "company": "Frontdoor.jobs",
+      "role": "Platform Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://frontdoor.jobs/virtual-usa/ai-platform-engineer/A92C30B2EDF94FE4AF3654421E7D33C1/job/",
+      "source": "Other",
+      "description": "AI Platform Engineer . Virtual, USA. ID:2026-4542; Category ... Sr. AI Software Engineer . Virtual, USA \u00b7 Software Engineer L3. Virtual, USA.",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T19:50:20+00:00",
+      "fetched_at": "2026-12-06T04:22:14.226457+00:00"
+    },
+    {
+      "id": "95123ec4ef96",
+      "title": "AI Platform Engineer - Frontdoor.jobs",
+      "company": "Frontdoor.jobs",
+      "role": "Platform Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://frontdoor.jobs/virtual-usa/ai-platform-engineer/B6683D7379D34CD18A0718559358A323/job/",
+      "source": "Other",
+      "description": "AI Platform Engineer . Virtual, USA. ID:2026-4541; Category: Engineering. Overview. Frontdoor is reimagining how homeowners maintain and repair their ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T19:42:20+00:00",
+      "fetched_at": "2026-12-06T04:22:14.289263+00:00"
+    },
+    {
+      "id": "9bfca32f6875",
+      "title": "Job Application for Site Reliability Engineer (Silicon Engineering) at SpaceX - Greenhouse",
+      "company": "Spacex",
+      "role": "Site Reliability Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://job-boards.greenhouse.io/spacex/jobs/8973113002?gh_jid=8973113002",
+      "source": "Greenhouse",
+      "description": "Site Reliability Engineer (Silicon Engineering). Redmond, WA. Apply. SpaceX was founded under the belief that a future where humanity is out ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T19:41:27+00:00",
+      "fetched_at": "2026-12-06T04:22:14.226625+00:00"
+    },
+    {
+      "id": "5b50c47fd03a",
+      "title": "London: Front-office bank vs hedge fund as a senior frontend engineer ? - Reddit",
+      "company": "London: Front",
+      "role": "Frontend Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.reddit.com/r/HENRYUK/comments/1ydfimk/london_frontoffice_bank_vs_hedge_fund_as_a_senior/",
+      "source": "Other",
+      "description": "I'm a senior software engineer primarily in frontend development currently considering two opportunities in London: ... frontend engineer ? I'm ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T19:39:16+00:00",
+      "fetched_at": "2026-12-06T04:22:14.226770+00:00"
     },
     {
       "id": "772d95d0b224",
@@ -81,6 +201,36 @@
       "fetched_at": "2026-12-05T22:29:48.536451+00:00"
     },
     {
+      "id": "b8da67259189",
+      "title": "Deployment Software Engineer \u00b7 Careers - Luminous Robotics",
+      "company": "Luminous Robotics",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://luminousrobotics.com/careers/deployment-software-engineer",
+      "source": "Other",
+      "description": "Deployment Software Engineer , South Boston, MA. Join Luminous Robotics and build the robots that build solar.",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T19:04:22+00:00",
+      "fetched_at": "2026-12-06T04:22:14.227059+00:00"
+    },
+    {
+      "id": "e599a4d82512",
+      "title": "Principal Software Engineer - Specialty Pharmacy in Work at Home, Massachusetts, United States",
+      "company": "Home, Massachusetts, United States",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.cvshealth.com/us/en/job/R1111532",
+      "source": "Other",
+      "description": "Apply for Principal Software Engineer - Specialty Pharmacy job with CVS Health in Work at Home, Massachusetts, United States.",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T19:00:42+00:00",
+      "fetched_at": "2026-12-06T04:22:14.227150+00:00"
+    },
+    {
       "id": "6882c0c7db24",
       "title": "Senior Site Reliability Engineer | Atlanta, GA, USA - eFinancialCareers",
       "company": "Atlanta, GA, USA - eFinancialCareers",
@@ -109,6 +259,36 @@
       "date": "2026-12-05",
       "timestamp": "2026-12-05T18:15:02+00:00",
       "fetched_at": "2026-12-05T22:29:48.536913+00:00"
+    },
+    {
+      "id": "23cc16337e4f",
+      "title": "Software Engineer - Enterprise Data Services (Open to hiring at the Senior Level)",
+      "company": "Wellmarkinc",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.smartrecruiters.com/WellmarkInc/744000165096389-software-engineer-enterprise-data-services-open-to-hiring-at-the-senior-level-",
+      "source": "SmartRecruiters",
+      "description": "Job Level Note: This position can be filled at the Software Engineer or Senior Software Engineer level. Please apply if you meet the minimum ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T17:58:35+00:00",
+      "fetched_at": "2026-12-06T04:22:14.290081+00:00"
+    },
+    {
+      "id": "9cd038a32668",
+      "title": "Senior Software Engineer job | jobs at DHL Group",
+      "company": "DHL Group",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.dhl.com/amer/es/job/DPDHGLOBALAV394800ESAMEREXTERNAL/Senior-Software-Engineer",
+      "source": "Other",
+      "description": "Apply for Senior Software Engineer job with DHL Group in Chennai, Tamil N\u0101du, India ... We are looking for an experienced Senior Data Engineer to join ...",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T17:29:11+00:00",
+      "fetched_at": "2026-12-06T04:22:14.227713+00:00"
     },
     {
       "id": "a93a20f020bf",
