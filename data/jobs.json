@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-06T04:22:14.339006+00:00",
-  "total_jobs": 14501,
+  "last_updated": "2026-12-06T16:37:54.705642+00:00",
+  "total_jobs": 14524,
   "stats": {
-    "total_companies": 6280,
-    "total_roles": 185,
+    "total_companies": 6290,
+    "total_roles": 186,
     "regions": {
-      "India": 9474,
-      "Philippines": 3152,
-      "Remote": 1809,
+      "India": 9492,
+      "Philippines": 3155,
+      "Remote": 1811,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11331,
-      "Greenhouse": 722,
-      "Workday": 593,
-      "LinkedIn": 582,
-      "Ashby": 496,
+      "Other": 11350,
+      "Greenhouse": 723,
+      "Workday": 594,
+      "LinkedIn": 583,
+      "Ashby": 497,
       "iCIMS": 181,
       "Breezy": 139,
       "Lever": 104,
@@ -31,10 +31,355 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-05"
+      "latest": "2026-12-06"
     }
   },
   "jobs": [
+    {
+      "id": "29bf4ef50384",
+      "title": "Information Technology Jobs | 7-Eleven Careers",
+      "company": "Unknown Company",
+      "role": "Information Technology Jobs | 7-Eleven Careers",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.7-eleven.com/category/information-technology/jobs",
+      "source": "Other",
+      "description": "Current Job Openings \u00b7 Senior Cloud Engineer - AWS. 3200 Hackberry Road, Irving TX 75063, United States \u00b7 Machine Learning Engineer II.",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T14:51:33+00:00",
+      "fetched_at": "2026-12-06T16:37:54.584963+00:00"
+    },
+    {
+      "id": "fbf35c9aa9aa",
+      "title": "AI Engineer Principal | Hybrid in Minneapolis, Minnesota, United States, 55416 - Allianz careers",
+      "company": "Hybrid in Minneapolis, Minnesota, United States, 55416 - Allianz careers",
+      "role": "AI Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.allianz.com/br/pt/job/111292/AI-Engineer-Principal-Hybrid",
+      "source": "Other",
+      "description": "Apply for AI Engineer Principal | Hybrid job with Allianz in Minneapolis, Minnesota, United States, 55416. Dados & IA at Allianz.",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T14:45:55+00:00",
+      "fetched_at": "2026-12-06T16:37:54.648371+00:00"
+    },
+    {
+      "id": "1ced29ef06d4",
+      "title": "Software Engineer II in Multiple Locations | Intercontinental Exchange Holdings, Inc.",
+      "company": "Intercontinental Exchange Holdings, Inc.",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.ice.com/jobs/13700?lang=en-us",
+      "source": "Other",
+      "description": "As a key contributor within ICE's innovative servicing technology division, the Software Engineer II plays a pivotal role in designing, building, and ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T11:18:56+00:00",
+      "fetched_at": "2026-12-06T16:37:54.585275+00:00"
+    },
+    {
+      "id": "0453ed3ece75",
+      "title": "Software Engineer - Full Stack - Myworkdayjobs.com",
+      "company": "Dtn",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://dtn.wd1.myworkdayjobs.com/en-US/dtn_careers/job/Dallas-TX/Software-Engineer---Full-Stack_R-003216",
+      "source": "Workday",
+      "description": "Job Description: We are looking for a Software Engineer who brings intellectual curiosity, an AI-first mindset, and a thoughtful approach to ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T10:24:10+00:00",
+      "fetched_at": "2026-12-06T16:37:54.648554+00:00"
+    },
+    {
+      "id": "9eeac33e0556",
+      "title": "Senior Software Engineer in Chennai, Tamil N\u0101du, India | at DHL Group",
+      "company": "DHL Group",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.dhl.com/eu/de/job/DPDHGLOBALAV395718DEEUEXTERNAL/Senior-Software-Engineer",
+      "source": "Other",
+      "description": "Senior Software Engineer . With a global team of 5600+ IT professionals ... DevOps Engineer . Verf\u00fcgbar in 4 Standorten Kategorie. Your IT Future ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T10:09:33+00:00",
+      "fetched_at": "2026-12-06T16:37:54.648675+00:00"
+    },
+    {
+      "id": "97082f676452",
+      "title": "Advisor Software Engineer in Hyderabad, Telang\u0101na, India | Information Technology at Lilly",
+      "company": "Lilly",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.lilly.com/us/en/job/R-116740/Advisor-Software-Engineer",
+      "source": "Other",
+      "description": "Apply for Advisor Software Engineer job with Lilly in Hyderabad, Telang\u0101na, India ... Principal Platform Engineer - Research Data Platform. Location ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T09:00:07+00:00",
+      "fetched_at": "2026-12-06T16:37:54.585408+00:00"
+    },
+    {
+      "id": "34856888b167",
+      "title": "Software Engineer in Galway, Ireland | Product and Engineering at Cisco - Cisco Careers",
+      "company": "Cisco",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.cisco.com/global/en/job/2032080/Software-Engineer",
+      "source": "Other",
+      "description": "We're looking for a backend engineer who cares about the experience ... We are recruiting a Senior Software Engineer - Webex to lead the ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T08:10:49+00:00",
+      "fetched_at": "2026-12-06T16:37:54.585511+00:00"
+    },
+    {
+      "id": "766acb07f680",
+      "title": "Job Application for Senior Software Engineer at Redwood Software - Greenhouse",
+      "company": "Redwoodsoftware",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://job-boards.greenhouse.io/redwoodsoftware/jobs/4405789009",
+      "source": "Greenhouse",
+      "description": "Senior Software Engineer . Redwood Software Nederland B.V. Waterveste 3 3992 DB Houten The Netherlands. Apply. OUR MISSION At Redwood, we empower our ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T06:32:18+00:00",
+      "fetched_at": "2026-12-06T16:37:54.585626+00:00"
+    },
+    {
+      "id": "c02c36642d63",
+      "title": "Machine Learning Engineer at Opendoor | Andreessen Horowitz - a16z Jobs",
+      "company": "Opendoor",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.a16z.com/jobs/opendoor/3cddc6d3-1839-402c-b51b-31b6f7333e8b--machine-learning-engineer",
+      "source": "Other",
+      "description": "Explore the Machine Learning Engineer role at Opendoor. Toronto, Canada View the job description and apply.",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T05:56:55+00:00",
+      "fetched_at": "2026-12-06T16:37:54.585791+00:00"
+    },
+    {
+      "id": "c8b2b3c7f1e9",
+      "title": "Senior Software Engineer - Data Link Application (ONSITE) in cedar rapids, Iowa, United ...",
+      "company": "Data Link Application (ONSITE) in cedar rapids, Iowa, United ...",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.rtx.com/global/en/job/01893154/Senior-Software-Engineer-Data-Link-Application-ONSITE",
+      "source": "Other",
+      "description": "Apply for Senior Software Engineer - Data Link Application (ONSITE) job with Raytheon in cedar rapids, Iowa, United States of America.",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T05:43:36+00:00",
+      "fetched_at": "2026-12-06T16:37:54.585988+00:00"
+    },
+    {
+      "id": "a2ff01b7c901",
+      "title": "Senior Full Stack Engineer (Backend & Data focus) at Marcura - LinkedIn",
+      "company": "Marcura",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.linkedin.com/jobs/view/4497580200/",
+      "source": "LinkedIn",
+      "description": "Senior Backend & Platform Engineer . Udrive. Dubai, Dubai, United Arab ... Senior Software Engineer - Digital Workplace. Canonical. Dubai, Dubai ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T05:27:03+00:00",
+      "fetched_at": "2026-12-06T16:37:54.586181+00:00"
+    },
+    {
+      "id": "98a1dd874426",
+      "title": "Software Engineer - Technical Team Lead Jobs in Jessup, MD | CACI International",
+      "company": "Software Engineer",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.caci.jobs/locations/jessup-md/job-titles/software-engineer-technical-team-lead/jobs/",
+      "source": "Other",
+      "description": "Software Engineer - Technical Team Lead Jobs in Jessup, MD, updated and verified daily by DirectEmployers Association.",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T05:15:21+00:00",
+      "fetched_at": "2026-12-06T16:37:54.586302+00:00"
+    },
+    {
+      "id": "c9cbe32beba6",
+      "title": "AI Full Stack Engineer (Angular) - Allianz careers",
+      "company": "Allianz careers",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.allianz.com/si/sl/job/107620/AI-Full-Stack-Engineer-Angular",
+      "source": "Other",
+      "description": "Full Stack AI Engineer (m/f/d). About the Job. As an Expert AI Full Stack Engineer at Allianz Technology, you will be responsible for designing ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T04:39:16+00:00",
+      "fetched_at": "2026-12-06T16:37:54.649632+00:00"
+    },
+    {
+      "id": "e2f0c53101cc",
+      "title": "Senior software engineer , SF : r/Salary - Reddit",
+      "company": "Reddit",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.reddit.com/r/Salary/comments/1ye03k2/senior_software_engineer_sf/",
+      "source": "Other",
+      "description": "[ Senior Software Engineer ] [Boston, MA] - $174k + bonus \u00b7 r/Salary ... [Senior Data Engineer ] [Remote, US] - $182k \u00b7 r/Salary - [Senior Data ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T04:36:27+00:00",
+      "fetched_at": "2026-12-06T16:37:54.586409+00:00"
+    },
+    {
+      "id": "86305cbb5732",
+      "title": "AI & Distributed Systems Fullstack Engineer - Senior - Consulting - Location OPEN - Jobs",
+      "company": "Senior - Consulting - Location OPEN - Jobs",
+      "role": "Fullstack Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://ey.jobs/locations/phoenix-az/job-titles/ai-distributed-systems-fullstack-engineer-senior-consulting-location-open/jobs/?vs=1527",
+      "source": "Other",
+      "description": "AI & Distributed Systems Fullstack Engineer - Senior - Consulting - Location OPEN Job in Phoenix, AZ, updated and verified daily by ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T03:22:02+00:00",
+      "fetched_at": "2026-12-06T16:37:54.649870+00:00"
+    },
+    {
+      "id": "ab1547da55b2",
+      "title": "Senior Data Engineer Jobs - ClearanceJobs",
+      "company": "ClearanceJobs",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.clearancejobs.com/jobs/9366530/senior-data-engineer",
+      "source": "Other",
+      "description": "Senior Data Engineer requiring an active security clearance. Find other Zachary Piper Solutions, LLC defense and intelligence career opportunities ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T03:08:52+00:00",
+      "fetched_at": "2026-12-06T16:37:54.586503+00:00"
+    },
+    {
+      "id": "6522f08f61e5",
+      "title": "Senior Software Engineer in Irving, Texas - Publicis Groupe Holdings B.V Careers",
+      "company": "Publicis Groupe Holdings B.V Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.publicisgroupe.com/jobs/192611?lang=en-us",
+      "source": "Other",
+      "description": "Publicis Groupe is hiring a Senior Software Engineer in Irving, Texas. Review all of the job details and apply today!",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T03:07:14+00:00",
+      "fetched_at": "2026-12-06T16:37:54.586607+00:00"
+    },
+    {
+      "id": "18428d41809e",
+      "title": "Senior Software Engineer , Data Platform (CDP) - Generac Careers",
+      "company": "Generac Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.generac.com/en/jobs/jr18525/senior-software-engineer-data-platform-cdp/",
+      "source": "Other",
+      "description": "Senior Software Engineer , Data Platform (CDP) \u00b7 Toronto, ON, Canada / Vancouver, BC, Canada \u00b7 Full time \u00b7 ecobee.",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T02:34:24+00:00",
+      "fetched_at": "2026-12-06T16:37:54.586732+00:00"
+    },
+    {
+      "id": "e63537369753",
+      "title": "Software Engineer II in College Park, Maryland - PNNL Careers",
+      "company": "PNNL Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.pnnl.gov/jobs/15068?lang=en-us",
+      "source": "Other",
+      "description": "PNNL is hiring a Software Engineer II in College Park, Maryland. Review all of the job details and apply today!",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T02:17:49+00:00",
+      "fetched_at": "2026-12-06T16:37:54.586813+00:00"
+    },
+    {
+      "id": "3c0e3081ba62",
+      "title": "Cloud DevOps Engineer - - 134186 - Booz | Allen | Hamilton \u00ae",
+      "company": "- 134186 - Booz | Allen | Hamilton \u00ae",
+      "role": "DevOps Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.boozallen.com/jobs/JobDetail/Winchester-Cloud-DevOps-Engineer-R0254730/134186",
+      "source": "Other",
+      "description": "The Opportunity: As a DevOps engineer , you know how to set up cloud environments and provision computer networking, storage, and virtual networks and ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T01:45:48+00:00",
+      "fetched_at": "2026-12-06T16:37:54.587001+00:00"
+    },
+    {
+      "id": "8dcfc8518365",
+      "title": "Senior Software Engineer - Frontend @ Dominion Dynamics - Jobs",
+      "company": "Dominion",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/Dominion%20Dynamics/4209a458-a71c-44f8-9823-a3973a58b637",
+      "source": "Ashby",
+      "description": "Senior Software Engineer - Frontend. Location. Ottawa; Toronto. Employment Type. Full time. Location Type. On-site. Department. Software Engineering.",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T01:23:06+00:00",
+      "fetched_at": "2026-12-06T16:37:54.587071+00:00"
+    },
+    {
+      "id": "afa799cfc593",
+      "title": "Data Engineer and Data Architect - - 134254 - Booz | Allen | Hamilton \u00ae - Careers",
+      "company": "- 134254 - Booz | Allen | Hamilton \u00ae - Careers",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.boozallen.com/locations/JobDetail?jobId=134254",
+      "source": "Other",
+      "description": "Effective data management can enable more efficient operations, yielding more growth. As a Data Engineer and Architect, you know how to apply your ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T00:40:37+00:00",
+      "fetched_at": "2026-12-06T16:37:54.587227+00:00"
+    },
+    {
+      "id": "94c8655915be",
+      "title": "Principal Forward-Deployed AI Engineer in Multiple Locations | careers-home",
+      "company": "Principal Forward",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.docusign.com/careers-home/jobs/31584?lang=en-us",
+      "source": "Other",
+      "description": "careers-home is hiring a Principal Forward-Deployed AI Engineer in Multiple Locations. Review all of the job details and apply today!",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T00:26:32+00:00",
+      "fetched_at": "2026-12-06T16:37:54.587315+00:00"
+    },
     {
       "id": "51c4e0bbb4d9",
       "title": "Reg Reporting Software Engineer - Citadel Securities",
