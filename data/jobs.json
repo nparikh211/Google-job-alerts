@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-12-06T16:37:54.705642+00:00",
-  "total_jobs": 14524,
+  "last_updated": "2026-12-07T01:30:15.278926+00:00",
+  "total_jobs": 14546,
   "stats": {
-    "total_companies": 6290,
+    "total_companies": 6299,
     "total_roles": 186,
     "regions": {
-      "India": 9492,
-      "Philippines": 3155,
-      "Remote": 1811,
+      "India": 9507,
+      "Philippines": 3159,
+      "Remote": 1814,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11350,
+      "Other": 11369,
       "Greenhouse": 723,
-      "Workday": 594,
+      "Workday": 595,
       "LinkedIn": 583,
-      "Ashby": 497,
+      "Ashby": 498,
       "iCIMS": 181,
       "Breezy": 139,
       "Lever": 104,
       "Workable": 104,
       "SmartRecruiters": 100,
-      "Indeed": 71,
+      "Indeed": 72,
       "WeWorkRemotely": 20,
       "Recruitee": 19,
       "BrassRing": 12,
@@ -31,10 +31,295 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-06"
+      "latest": "2026-12-07"
     }
   },
   "jobs": [
+    {
+      "id": "4852b4ec1dc3",
+      "title": "Senior Software Engineer job | jobs at DHL",
+      "company": "DHL",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.dhl.com/global/he/job/DPDHGLOBALAV395720HEGLOBALEXTERNAL/Senior-Software-Engineer",
+      "source": "Other",
+      "description": "As a Senior Software Engineer , you should have solid experience with Java, React, REST APIs, Spring Boot, and secure cloud-native application ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T00:18:31+00:00",
+      "fetched_at": "2026-12-07T01:30:15.042692+00:00"
+    },
+    {
+      "id": "3af8b9fe13e8",
+      "title": "[ Software Engineer ] [NY] - 180k base + 120k from RSUs and bonus : r/Salary - Reddit",
+      "company": "180k base + 120k from RSUs and bonus : r/Salary - Reddit",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.reddit.com/r/Salary/comments/1yehprc/software_engineer_ny_180k_base_120k_from_rsus_and/",
+      "source": "Other",
+      "description": "[Senior Data Engineer ] [Remote, US] - $182k \u00b7 r/Salary - [Senior Data ... [ Senior Software Engineer ] [Boston, MA] - $174k + bonus \u00b7 r/Salary ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T22:56:18+00:00",
+      "fetched_at": "2026-12-07T01:30:15.043263+00:00"
+    },
+    {
+      "id": "a6b3055acee6",
+      "title": "C++ Sr. Software Engineer - Comcast - Built In NYC",
+      "company": "Comcast - Built In NYC",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.builtinnyc.com/job/c-sr-software-engineer/12922677",
+      "source": "Other",
+      "description": "Comcast is hiring for a C++ Sr. Software Engineer in New York, NY, USA. Find more details about the job and how to apply at Built In NYC.",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T22:29:06+00:00",
+      "fetched_at": "2026-12-07T01:30:15.043584+00:00"
+    },
+    {
+      "id": "1750a4b5d316",
+      "title": "Backend Software Engineer II Job Opening in North Chicago, Illinois",
+      "company": "Unknown Company",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.chicagobusiness.com/job/backend-software-engineer-ii/87302762/",
+      "source": "Other",
+      "description": "A new Backend Software Engineer II job is available in North Chicago, Illinois. Check it out on Chicago Business.",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T21:22:58+00:00",
+      "fetched_at": "2026-12-07T01:30:15.043728+00:00"
+    },
+    {
+      "id": "865f48cc9339",
+      "title": "Senior Data Engineer (Chicago) Job Opening in Chicago, Illinois",
+      "company": "Unknown Company",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.chicagobusiness.com/job/senior-data-engineer-chicago/87300864/",
+      "source": "Other",
+      "description": "A new Senior Data Engineer (Chicago) job is available in Chicago, Illinois. Check it out on Chicago Business.",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T21:11:05+00:00",
+      "fetched_at": "2026-12-07T01:30:15.043865+00:00"
+    },
+    {
+      "id": "a4b5701edc1d",
+      "title": "Senior Software Engineer job | jobs at DHL",
+      "company": "DHL",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.dhl.com/eu/sv/job/DPDHGLOBALAV395716SVEUEXTERNAL/Senior-Software-Engineer",
+      "source": "Other",
+      "description": "Senior Software Engineer . With a global team of 5600+ IT professionals ... Senior DevOps Engineer . Kategori Posted Date 11/09/2026. Job ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T20:44:58+00:00",
+      "fetched_at": "2026-12-07T01:30:15.044010+00:00"
+    },
+    {
+      "id": "bef3d165452a",
+      "title": "Senior Full-Stack Software Engineer \u2013 AfterQuery | YO AI Labs",
+      "company": "Senior Full",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://yoailabs.com/roles/senior-full-stack-software-engineer-afterquery-jobs/",
+      "source": "Other",
+      "description": "Senior Full-Stack Software Engineer on AfterQuery: remote contractor role. AfterQuery confirms the rate when you apply. Free to apply.",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T20:35:53+00:00",
+      "fetched_at": "2026-12-07T01:30:15.207204+00:00"
+    },
+    {
+      "id": "76469022da00",
+      "title": "Data Engineer 5, Global Payment Network - Capital One Careers",
+      "company": "Capital One Careers",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.capitalonecareers.com/job/mclean/data-engineer-5-global-payment-network/1732/104263661872",
+      "source": "Other",
+      "description": "Data Engineer 5, Global Payment Network \u00b7 Overview \u00b7 How We Hire \u00b7 Full-stack Engineer 4 - CORE Technology (Python, DynamoDB) \u00b7 Cloud Engineer (Multi- ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T19:49:25+00:00",
+      "fetched_at": "2026-12-07T01:30:15.044199+00:00"
+    },
+    {
+      "id": "143ea06213a9",
+      "title": "Senior Software Engineer Jobs \u2013 Remote, 5 Platforms | YO AI Labs",
+      "company": "YO AI Labs",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://yoailabs.com/roles/senior-software-engineer-jobs/",
+      "source": "Other",
+      "description": "Senior Software Engineer roles on five AI platforms, $50 - $300/hour. Judge software code against engineering standards. Free to apply.",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T18:50:48+00:00",
+      "fetched_at": "2026-12-07T01:30:15.044344+00:00"
+    },
+    {
+      "id": "ccbdddb13225",
+      "title": "Software Engineer Internship - Full-time (Jan - June 2027) - eFinancialCareers",
+      "company": "Full-time (Jan - June 2027) - eFinancialCareers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.efinancialcareers.com/jobs-United_States-MA-Quincy-Software_Engineer_Internship_-_Full-time_Jan_-_June_2027.id25047541",
+      "source": "Other",
+      "description": "See job details and apply here for this software engineer internship - full-time (jan - june 2027) job in Quincy, MA, USA with State Street ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T18:28:04+00:00",
+      "fetched_at": "2026-12-07T01:30:15.207894+00:00"
+    },
+    {
+      "id": "62aea681f5ac",
+      "title": "Senior Staff Software Engineer , FE - Rewards | New York, NY, USA - eFinancialCareers",
+      "company": "Rewards | New York, NY, USA - eFinancialCareers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.efinancialcareers.com/jobs-United_States-NY-New_York-Senior_Staff_Software_Engineer_FE_-_Rewards.id25055113",
+      "source": "Other",
+      "description": "Senior Software Engineer - Frontend. BILL. New York, United States. 1 day ago Full time Competitive. BILL. Senior AI Platform Engineer . BILL. New York ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T17:56:49+00:00",
+      "fetched_at": "2026-12-07T01:30:15.044780+00:00"
+    },
+    {
+      "id": "fce6fb808f47",
+      "title": "Senior Cloud Engineer (m/f/d) in Bucharest, Bucuresti, Romania, ROU - Allianz careers",
+      "company": "Allianz careers",
+      "role": "Cloud Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.allianz.com/de/de/job/92806/Senior-Cloud-Engineer-m-f-d",
+      "source": "Other",
+      "description": "Proven experience as a Cloud Engineer or similar role, with a strong focus on AWS or Azure Cloud infrastructure automation, DevOps practices, and ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T17:20:04+00:00",
+      "fetched_at": "2026-12-07T01:30:15.044919+00:00"
+    },
+    {
+      "id": "e6da5ee626f3",
+      "title": "Senior Software Engineer job | jobs at DHL Group",
+      "company": "DHL Group",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.dhl.com/eu/es/job/DPDHGLOBALAV395716ESEUEXTERNAL/Senior-Software-Engineer",
+      "source": "Other",
+      "description": "Senior Software Engineer . Ubicaci\u00f3n Chennai, Tamil N\u0101du, India Categor\u00eda ... DevOps Engineer . Available in 4 locations. Categor\u00eda Posted Date 11/16/2026.",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T16:46:13+00:00",
+      "fetched_at": "2026-12-07T01:30:15.045061+00:00"
+    },
+    {
+      "id": "ce339910da05",
+      "title": "Staff ML Platform Engineer @ REGENT - Jobs",
+      "company": "Regent",
+      "role": "Platform Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/regent/63ccc46a-4b4a-4543-88ac-1e2a75c7ba5a",
+      "source": "Ashby",
+      "description": "... Platform Engineer to build the machine learning platform behind our perception system. You'll set the architecture, stand up the infrastructure ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T16:42:47+00:00",
+      "fetched_at": "2026-12-07T01:30:15.045153+00:00"
+    },
+    {
+      "id": "eb15d13f8995",
+      "title": "Customer Agentic AI Engineer - Fort Lauderdale, FL - Indeed.com",
+      "company": "Fort Lauderdale, FL - Indeed.com",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/viewjob?jk=db36ad84569e7847&from=vjs&tk=1k963hecb2es5000&viewtype=embedded&xkcb=SoDT67M2bmPKCmwH3Z0AbzkdCdPP&continueUrl=%2Fjobs%3Fq%3Ddeloitte%26l%3Dboca%2Braton%252C%2Bfl",
+      "source": "Indeed",
+      "description": "Customer Agentic AI Engineer . Deloitte. \u00b7. 3.9. Job details ... Jobs with similar titles. Machine Learning Engineer Jobs In Fort Lauderdale, FL jobs ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T16:39:11+00:00",
+      "fetched_at": "2026-12-07T01:30:15.045632+00:00"
+    },
+    {
+      "id": "fc2dc908115d",
+      "title": "Senior Full Stack Software Engineer (React/Angular) - Halliburton Jobs",
+      "company": "Halliburton Jobs",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.halliburton.com/job/Bengaluru-Senior-Full-Stack-Software-Engineer-%28ReactAngular%29-KA-560103/1399787300/",
+      "source": "Other",
+      "description": "... Senior Software Engineer . Halliburton is an Equal Opportunity Employer. Employment decisions are made without regard to race, color, religion ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T16:17:02+00:00",
+      "fetched_at": "2026-12-07T01:30:15.045837+00:00"
+    },
+    {
+      "id": "f2cb7a545c3e",
+      "title": "Executive - DevOps Data Engineer - - 25002 - Macquarie Group",
+      "company": "Executive",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://recruitment.macquarie.com/en_US/careers/JobDetail/Executive-DevOps-Data-Engineer/25002",
+      "source": "Other",
+      "description": "Executive - DevOps Data Engineer ... Join our Group Technology and Security team and help build a new engineering capability creating trusted data ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T16:09:48+00:00",
+      "fetched_at": "2026-12-07T01:30:15.046012+00:00"
+    },
+    {
+      "id": "638deb7040b8",
+      "title": "Staff Software Engineer - AECOM Jobs",
+      "company": "AECOM Jobs",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://aecom.jobs/los-angeles-ca/staff-software-engineer/82020D7857314A208124B858D14DAADC/job/",
+      "source": "Other",
+      "description": "Staff Software Engineer . Los Angeles, CA. Reqid:J10165347; Career Area:Information Technology; Business Line:Corporate; Business Group:Corporate.",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T15:41:24+00:00",
+      "fetched_at": "2026-12-07T01:30:15.208991+00:00"
+    },
+    {
+      "id": "8d4b6adbdbea",
+      "title": "Senior BI, Data Visualization & AI Engineer in MEYRIN,SWITZERLAND - Orange Jobs",
+      "company": "Orange Jobs",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://orange.jobs/gb/en/job/TOB-8844264/Senior-BI-Data-Visualization-AI-Engineer",
+      "source": "Other",
+      "description": "Similar jobs ; Data Engineer Consultant \u00b7 MEYRIN,SWITZERLAND \u00b7 8570486 ; Python Cloud DevOps Engineer - Consultant \u00b7 EVERE,BELGIUM \u00b7 8779346 ; Cloud Data ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T15:20:26+00:00",
+      "fetched_at": "2026-12-07T01:30:15.046253+00:00"
+    },
     {
       "id": "29bf4ef50384",
       "title": "Information Technology Jobs | 7-Eleven Careers",
@@ -64,6 +349,51 @@
       "date": "2026-12-06",
       "timestamp": "2026-12-06T14:45:55+00:00",
       "fetched_at": "2026-12-06T16:37:54.648371+00:00"
+    },
+    {
+      "id": "c9fe16596b9b",
+      "title": "Machine Learning Engineer III in Boston, Massachusetts, United States of America - Roche Careers",
+      "company": "Roche Careers",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.roche.com/global/en/job/ROCHGLOBAL202612131353EXTERNALENGLOBAL/Machine-Learning-Engineer-III?utm_source=biopharma-careers&utm_medium=job-board",
+      "source": "Other",
+      "description": "Apply for Machine Learning Engineer III job with Roche in Boston, Massachusetts, United States of America. Engineering at Roche.",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T14:36:34+00:00",
+      "fetched_at": "2026-12-07T01:30:15.210235+00:00"
+    },
+    {
+      "id": "d460adaa5ec7",
+      "title": "Senior Software Engineer I - Myworkdayjobs.com",
+      "company": "Relx",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://relx.wd3.myworkdayjobs.com/de-DE/RiskSolutions/job/Chennai/Senior-Software-Engineer-I_R121202/apply/useMyLastApplication",
+      "source": "Workday",
+      "description": "Senior Software Engineer I Are you excited to build scalable data platforms and transform complex data into actionable insights?",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T13:07:47+00:00",
+      "fetched_at": "2026-12-07T01:30:15.210306+00:00"
+    },
+    {
+      "id": "8ae67fee7d15",
+      "title": "Senior Software Engineer - jobs at DHL",
+      "company": "DHL",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.dhl.com/amer/fr/job/DPDHGLOBALAV395719FRAMEREXTERNAL/Senior-Software-Engineer",
+      "source": "Other",
+      "description": "Senior Software Engineer . With a global team of 5600+ IT professionals ... Senior DevOps Engineer . Cat\u00e9gorie Posted Date 11/16/2026. Job ...",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T12:43:33+00:00",
+      "fetched_at": "2026-12-07T01:30:15.210449+00:00"
     },
     {
       "id": "1ced29ef06d4",
