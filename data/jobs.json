@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-12-07T14:18:38.039506+00:00",
-  "total_jobs": 14572,
+  "last_updated": "2026-12-08T04:40:23.409280+00:00",
+  "total_jobs": 14598,
   "stats": {
-    "total_companies": 6309,
+    "total_companies": 6317,
     "total_roles": 186,
     "regions": {
-      "India": 9524,
-      "Philippines": 3166,
-      "Remote": 1816,
+      "India": 9538,
+      "Philippines": 3172,
+      "Remote": 1823,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11390,
-      "Greenhouse": 724,
+      "Other": 11411,
+      "Greenhouse": 726,
       "Workday": 595,
       "LinkedIn": 584,
-      "Ashby": 498,
+      "Ashby": 499,
       "iCIMS": 181,
       "Breezy": 140,
+      "Lever": 106,
       "Workable": 105,
-      "Lever": 105,
       "SmartRecruiters": 100,
-      "Indeed": 72,
+      "Indeed": 73,
       "WeWorkRemotely": 20,
       "Recruitee": 19,
       "BrassRing": 12,
@@ -31,10 +31,401 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-07"
+      "latest": "2026-12-08"
     }
   },
   "jobs": [
+    {
+      "id": "2e7894854411",
+      "title": "Job Application for Senior Software Engineer at Mercer Advisors - Greenhouse",
+      "company": "Merceradvisors",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://job-boards.greenhouse.io/merceradvisors/jobs/5501709008",
+      "source": "Greenhouse",
+      "description": "Senior Software Engineer . Remote, USA. Apply. Why Work at Mercer Advisors? For more than 40 years, Mercer Advisors has been helping families amplify ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T02:56:36+00:00",
+      "fetched_at": "2026-12-08T04:40:23.289450+00:00"
+    },
+    {
+      "id": "4b9a54af6aa3",
+      "title": "Sr. Software Engineer - BlackLine - Nike Careers",
+      "company": "BlackLine - Nike Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.nike.com/sr-software-engineer-blackline/job/R-98569",
+      "source": "Other",
+      "description": "We are looking for an experienced Senior Software Engineer with strong hands-on expertise in BlackLine configuration, implementation, and integration.",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T01:20:10+00:00",
+      "fetched_at": "2026-12-08T04:40:23.289628+00:00"
+    },
+    {
+      "id": "61f38db919c4",
+      "title": "Senior Software Engineer , GenAI-Prism - Bluesight - Lever",
+      "company": "Bluesight",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://jobs.lever.co/bluesight/cc03ca75-7dc8-4e4a-ae63-b4c802eb9423/apply",
+      "source": "Lever",
+      "description": "Senior Software Engineer , GenAI-Prism. United States - Remote. Engineering \u2013 Software Engineering /. Full Time - Remote - In-person meeting ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T00:09:25+00:00",
+      "fetched_at": "2026-12-08T04:40:23.289745+00:00"
+    },
+    {
+      "id": "d2b21883d46c",
+      "title": "Senior Staff Full-stack Engineer - McLean - Capital One Careers",
+      "company": "Senior Staff Full",
+      "role": "stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.capitalonecareers.com/job/mclean/senior-staff-full-stack-engineer/1732/104307396672",
+      "source": "Other",
+      "description": "Overview. Senior Staff Full-stack Engineer . As a Senior Staff Engineer at Capital One, you will be part of a community of technical experts ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T23:44:33+00:00",
+      "fetched_at": "2026-12-08T04:40:23.290192+00:00"
+    },
+    {
+      "id": "3daa1a2f20cb",
+      "title": "AI/ ML Engineer - University of South Carolina",
+      "company": "University of South Carolina",
+      "role": "ML Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://uscjobs.sc.edu/postings/217612",
+      "source": "Other",
+      "description": "AI/ ML Engineer . Bookmark this Posting Print Preview | Apply for this Job. Please see Special Instructions for more details. Please state state your ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T23:34:49+00:00",
+      "fetched_at": "2026-12-08T04:40:23.290337+00:00"
+    },
+    {
+      "id": "8e4022fdb218",
+      "title": "Senior Software Engineer , Finance Automation - Remote, United States - Toast careers",
+      "company": "Remote, United States - Toast careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.toasttab.com/jobs/senior-software-engineer-finance-automation-remote-united-states",
+      "source": "Other",
+      "description": "Backend-Focused with Pragmatic Full-Stack Reach: Proven track record as a Senior Software Engineer with strong expertise in distributed backend ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T22:50:13+00:00",
+      "fetched_at": "2026-12-08T04:40:23.290582+00:00"
+    },
+    {
+      "id": "60e14c9a0e7a",
+      "title": "AI Engineer 4 (AI Foundations, Agentic Systems and Personalization) - Capital One Careers",
+      "company": "Capital One Careers",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.capitalonecareers.com/job/new-york/ai-engineer-4-ai-foundations-agentic-systems-and-personalization/1732/104316915616",
+      "source": "Other",
+      "description": "Learn more about applying for AI Engineer 4 (AI Foundations, Agentic Systems and Personalization) at Capital One. ... Full-stack Engineer 4 (Manager IC).",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T22:48:34+00:00",
+      "fetched_at": "2026-12-08T04:40:23.290854+00:00"
+    },
+    {
+      "id": "c775859814ba",
+      "title": "Software Engineer , Infrastructure Security @ Notion - Jobs",
+      "company": "Notion",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d",
+      "source": "Ashby",
+      "description": "Software Engineer , Infrastructure Security. Location. San Francisco, California; New York, New York. Employment Type. Full time. Location Type. Hybrid ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T22:29:49+00:00",
+      "fetched_at": "2026-12-08T04:40:23.290959+00:00"
+    },
+    {
+      "id": "10c3a3de5fbc",
+      "title": "Senior Software Engineer , Applied Machine Learning at Current - a16z Jobs",
+      "company": "Current",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.a16z.com/jobs/current/8457954--senior-software-engineer-applied-machine-learning",
+      "source": "Other",
+      "description": "Explore the Senior Software Engineer , Applied Machine Learning role at Current ... The ideal candidate is a strong backend engineer with hands ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T22:10:59+00:00",
+      "fetched_at": "2026-12-08T04:40:23.291146+00:00"
+    },
+    {
+      "id": "be0d090a27f7",
+      "title": "Now Hiring: 500 Senior Software Engineer Jobs in Humble, TX | Indeed",
+      "company": "Indeed",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/q-senior-software-engineer-l-humble,-tx-jobs.html",
+      "source": "Indeed",
+      "description": "... senior software engineer . humble, tx. 35 mi. Easily apply on Indeed ... Lead Software Engineer - Data Engineer . JPMorganChase. Houston, TX 77002.",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T22:01:22+00:00",
+      "fetched_at": "2026-12-08T04:40:23.291293+00:00"
+    },
+    {
+      "id": "8119ad464678",
+      "title": "Platform Engineer in Remote Work, District of Columbia, United States - SAIC Careers",
+      "company": "SAIC Careers",
+      "role": "Platform Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://jobs.saic.com/jobs/18551452-platform-engineer",
+      "source": "Other",
+      "description": "Job Description. Description. SAIC is seeking a Platform Engineer to support an initiative focused on modernizing how data is integrated, governed, ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T21:28:53+00:00",
+      "fetched_at": "2026-12-08T04:40:23.291577+00:00"
+    },
+    {
+      "id": "2ad7752ba2d2",
+      "title": "Senior Full Stack Software Engineer (Node.js / React) | Everforth Apex",
+      "company": "Everforth Apex",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.apexsystems.com/job/3061276_usa/senior-full-stack-software-engineer-nodejs--react",
+      "source": "Other",
+      "description": "Senior Full Stack Software Engineer (Node.js / React). Apply. Job ... Senior Software Engineer \u00b7 Sr Full Stack Software Engineer \u00b7 Full Stack Engineer ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T21:24:52+00:00",
+      "fetched_at": "2026-12-08T04:40:23.291764+00:00"
+    },
+    {
+      "id": "2986348b0137",
+      "title": "Senior Software Engineer - MongoDB",
+      "company": "MongoDB",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.mongodb.com/careers/jobs/8429878",
+      "source": "Other",
+      "description": "MongoDB is seeking a Senior Software Engineer to help build and launch MongoDB Analytics Engine, a new analytics offering for the MongoDB ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T21:04:49+00:00",
+      "fetched_at": "2026-12-08T04:40:23.291903+00:00"
+    },
+    {
+      "id": "32db80fc362c",
+      "title": "Principal Software Engineer (Full Stack- Prisma Browser) at Palo Alto Networks",
+      "company": "Palo Alto Networks",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-full-stack-prisma-browser/47263/104308167872",
+      "source": "Other",
+      "description": "Principal Software Engineer (Full Stack- Prisma Browser). Santa Clara, California, United States of America Product Engineering Ref ID: JR-025436.",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T20:55:35+00:00",
+      "fetched_at": "2026-12-08T04:40:23.292099+00:00"
+    },
+    {
+      "id": "14c64b28038d",
+      "title": "Software Engineer 2 (Full Stack) - Prometheum - Career Page",
+      "company": "Prometheum - Career Page",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://prometheum.applytojob.com/apply/TtMhioQzdw/Software-Engineer-2-Full-Stack",
+      "source": "Other",
+      "description": "Remote Software Engineer II, Full Stack Developer, TypeScript, JavaScript, Node.js, React, SQL, AWS, Docker, Microservices, AI Coding Tools, ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T20:52:13+00:00",
+      "fetched_at": "2026-12-08T04:40:23.292264+00:00"
+    },
+    {
+      "id": "57b70d90e31c",
+      "title": "Job Application for Senior Software Engineer at Brainlabs - Greenhouse",
+      "company": "Brainlabs",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://job-boards.eu.greenhouse.io/brainlabs/jobs/5058445101",
+      "source": "Greenhouse",
+      "description": "Senior Software Engineer . United States. Apply now. Brainlabs is the independent, founder-led agency building the future of media. We have over 1000 ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T20:39:22+00:00",
+      "fetched_at": "2026-12-08T04:40:23.292375+00:00"
+    },
+    {
+      "id": "056855eea78f",
+      "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
+      "company": "2027 Summer Intern, MS/PhD, Waymo Planner Technology",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.withwaymo.com/jobs/2027-summer-intern-ms-phd-waymo-planner-technology-machine-learning-engineer-mountain-view-california-united-states",
+      "source": "Other",
+      "description": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer ... If you're a software engineer or researcher who's curious and ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T20:34:02+00:00",
+      "fetched_at": "2026-12-08T04:40:23.292819+00:00"
+    },
+    {
+      "id": "7345aec2bf2b",
+      "title": "Sr Software Engineer , Bengaluru, Karnataka - Deltek Careers",
+      "company": "Deltek Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India",
+        "Remote"
+      ],
+      "link": "https://careers.deltek.com/job/24291726/sr-software-engineer-remote/",
+      "source": "Other",
+      "description": "Sr Software Engineer . Job ID: 11366BR; Location: India-Bangalore (Remote); Work Setup: Remote; Job Category: Engineering; Posting Date: December 7 ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T19:56:48+00:00",
+      "fetched_at": "2026-12-08T04:40:23.342199+00:00"
+    },
+    {
+      "id": "8e936fa8118f",
+      "title": "Senior Software Engineer job | jobs at DHL",
+      "company": "DHL",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.dhl.com/apac/en/job/DPDHGLOBALAV395716ENAPACEXTERNAL/Senior-Software-Engineer",
+      "source": "Other",
+      "description": "Your IT Future, Delivered \u00b7 Senior Software Engineer \u00b7 connects people \u00b7 Digitalization. \u00b7 Grow together \u00b7 Ready to embark on the journey? \u00b7 Java, React, ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T19:39:31+00:00",
+      "fetched_at": "2026-12-08T04:40:23.292985+00:00"
+    },
+    {
+      "id": "3a6aaa448e04",
+      "title": ".Net Angular Fullstack Engineer | Schwab Jobs",
+      "company": "Schwab Jobs",
+      "role": "Fullstack Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.schwabjobs.com/job/austin/net-angular-fullstack-engineer/33727/104307952304",
+      "source": "Other",
+      "description": ".Net Angular Fullstack Engineer . Austin, TX. Requisition ID 2026-133512 Category Engineering & Software Development Pay range USD $36.73 - $75.10 ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T19:19:22+00:00",
+      "fetched_at": "2026-12-08T04:40:23.342357+00:00"
+    },
+    {
+      "id": "ff85eb1051bb",
+      "title": "Sr Software Engineer , EPM - Lennar Careers",
+      "company": "Lennar Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.lennar.com/job/2251/sr_software_engineer_epm?change_lang=en",
+      "source": "Other",
+      "description": "The Sr. Software Engineer will be responsible for the implementation, development, and support of Oracle EPM module technology solutions within Lennar ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T19:05:33+00:00",
+      "fetched_at": "2026-12-08T04:40:23.342699+00:00"
+    },
+    {
+      "id": "15267065bfd5",
+      "title": "Principal Software Engineer , Sunnyvale, CA, United States - Intuitive Surgical Careers",
+      "company": "Intuitive Surgical Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.intuitive.com/en/jobs/744000165758809/JOB222992/principal-software-engineer/",
+      "source": "Other",
+      "description": "Senior Software Engineer ... We have been made aware of fraudulent emails and job offers being sent to candidates by individuals posing as ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T19:05:31+00:00",
+      "fetched_at": "2026-12-08T04:40:23.342889+00:00"
+    },
+    {
+      "id": "4e0fcd75d44c",
+      "title": "Software Engineer , Milford, Michigan | General Motors Careers",
+      "company": "General Motors Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://search-careers.gm.com/en/jobs/jr-202625346/software-engineer/",
+      "source": "Other",
+      "description": "Software Engineer . Location. Milford, Michigan. (+) Show all locations (-) Hide all locations. Job Type Full time; Posted Dec 07 2026; Job Requisition ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T19:03:39+00:00",
+      "fetched_at": "2026-12-08T04:40:23.343032+00:00"
+    },
+    {
+      "id": "6a12721fb1c3",
+      "title": "ML Engineer | Everforth Apex",
+      "company": "Everforth Apex",
+      "role": "ML Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.apexsystems.com/job/3061312_usa/ml-engineer",
+      "source": "Other",
+      "description": "ML Engineer . Apply. Job#: 3061312. Job Description: ML Engineer . Location ... Software Engineer . Connect with our experts. Looking for your next ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T19:02:35+00:00",
+      "fetched_at": "2026-12-08T04:40:23.343153+00:00"
+    },
+    {
+      "id": "4fba2fdf1b81",
+      "title": "Senior Software Engineer - 2406720 at UnitedHealth Group",
+      "company": "UnitedHealth Group",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-software-engineer-2406720/34088/104307927424",
+      "source": "Other",
+      "description": "EMPLOYER: Optum Services, Inc. JOB TITLE: Senior Software Engineer . LOCATION: 1 Optum Circle, Eden Prairie, MN 55344 (Telecommute from anywhere in the ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T18:36:56+00:00",
+      "fetched_at": "2026-12-08T04:40:23.343462+00:00"
+    },
+    {
+      "id": "ffa026c00251",
+      "title": "Software Engineer Intern, AI Enablement (USA) - Pinterest Careers",
+      "company": "Pinterest Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.pinterestcareers.com/jobs/8443043/software-engineer-intern-ai-enablement-usa/",
+      "source": "Other",
+      "description": "Software Engineer Intern, AI Enablement (USA). San Francisco / Seattle \u00b7 University; Intern. a collage of people and a cup. Share. Apply Now ...",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T18:33:00+00:00",
+      "fetched_at": "2026-12-08T04:40:23.343659+00:00"
+    },
     {
       "id": "32290c37cba9",
       "title": "Software Engineer - Job Detail | Careers Marketplace - Siemens Jobs",
