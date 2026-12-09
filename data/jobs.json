@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-12-08T19:49:41.549778+00:00",
-  "total_jobs": 14624,
+  "last_updated": "2026-12-09T04:21:46.365088+00:00",
+  "total_jobs": 14645,
   "stats": {
-    "total_companies": 6325,
+    "total_companies": 6334,
     "total_roles": 186,
     "regions": {
-      "India": 9559,
-      "Philippines": 3175,
-      "Remote": 1825,
+      "India": 9571,
+      "Philippines": 3179,
+      "Remote": 1830,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11433,
+      "Other": 11450,
       "Greenhouse": 727,
       "Workday": 596,
       "LinkedIn": 585,
-      "Ashby": 499,
+      "Ashby": 501,
       "iCIMS": 181,
       "Breezy": 140,
       "Lever": 107,
       "Workable": 105,
       "SmartRecruiters": 100,
-      "Indeed": 73,
+      "Indeed": 75,
       "WeWorkRemotely": 20,
       "Recruitee": 19,
       "BrassRing": 12,
@@ -31,10 +31,295 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-08"
+      "latest": "2026-12-09"
     }
   },
   "jobs": [
+    {
+      "id": "38ab3d6b254d",
+      "title": "Now Hiring: 200 Senior Software Engineer Jobs in Newnan, GA | Indeed",
+      "company": "Indeed",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.indeed.com/q-senior-software-engineer-l-newnan,-ga-jobs.html",
+      "source": "Indeed",
+      "description": "... senior software engineer . newnan, ga. 35 mi. Easily apply on Indeed ... Manager, Full Stack Engineer . Humana. Atlanta, GA. $129,400 - $177,900 a ...",
+      "date": "2026-12-09",
+      "timestamp": "2026-12-09T00:17:53+00:00",
+      "fetched_at": "2026-12-09T04:21:46.322822+00:00"
+    },
+    {
+      "id": "d968b8593959",
+      "title": "Google Cloud & Data Studio Data Engineer - Dallas, TX 75201 - Indeed.com",
+      "company": "Dallas, TX 75201 - Indeed.com",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/viewjob?jk=caeafd7056f5c57c&from=vjs&tk=1k9btegr8iv91800&viewtype=embedded&xkcb=SoCA67M2bry1-ixSh50MbzkdCdPP&continueUrl=%2Fjobs%3Fq%3Detl%2Bdeveloper%26l%3Dplano%252C%2Btx",
+      "source": "Indeed",
+      "description": "Software Engineer Jobs In Farmers Branch, TX jobs. Similar job ... Similar jobs nearby. Cloud Engineer jobs in Addison, TX \u00b7 Cloud Engineer jobs ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T22:48:01+00:00",
+      "fetched_at": "2026-12-09T04:21:46.087755+00:00"
+    },
+    {
+      "id": "7999c8138bf5",
+      "title": "Staff Platform Engineer @ Hims & Hers - Jobs",
+      "company": "Hims And Hers",
+      "role": "Platform Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/hims-and-hers/e107774d-485e-4293-bca0-c470c8c385b6",
+      "source": "Ashby",
+      "description": "... Platform Engineer to own a significant part of our platform roadmap and lead design decisions that span multiple teams. Recent work at this level ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T22:22:58+00:00",
+      "fetched_at": "2026-12-09T04:21:46.087839+00:00"
+    },
+    {
+      "id": "78cef1963cf3",
+      "title": "Full Stack Software Engineer - Vice President | Citi Careers",
+      "company": "Vice President | Citi Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.citi.com/job/irving/full-stack-software-engineer-vice-president/287/104355808064",
+      "source": "Other",
+      "description": "Job Overview. The Software Engineer Vice President is a senior level position responsible for establishing and implementing new or revised ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T22:21:18+00:00",
+      "fetched_at": "2026-12-09T04:21:46.087943+00:00"
+    },
+    {
+      "id": "dc732f9d93a1",
+      "title": "Project Employee, Full Stack Engineer - Team Business Platforms in New York, New ... - NBA career",
+      "company": "Team Business Platforms in New York, New ... - NBA career",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.nba.com/job/JR001102/Project-Employee-Full-Stack-Engineer-Team-Business-Platforms",
+      "source": "Other",
+      "description": "Experience at a start-up, or on a founding or early-stage product team. Azure certification \u2014 Azure AI Engineer Associate, Azure Developer Associate, ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T22:02:35+00:00",
+      "fetched_at": "2026-12-09T04:21:46.088085+00:00"
+    },
+    {
+      "id": "6ef0ad1cf6bb",
+      "title": "Senior Software Engineer - GTM AI - Rippling",
+      "company": "GTM AI - Rippling",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://ats.rippling.com/rippling/jobs/e5565795-ae3c-4d53-8150-3cbf14c0e41b",
+      "source": "Other",
+      "description": "Senior Software Engineer - GTM AI. Senior Software Engineer - GTM AI ... In this role, you'll play the role of a backend engineer working ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T21:58:38+00:00",
+      "fetched_at": "2026-12-09T04:21:46.088175+00:00"
+    },
+    {
+      "id": "8f7d268bc4a7",
+      "title": "Staff Software Engineer - UI - TeamViewer Germany GmbH",
+      "company": "UI - TeamViewer Germany GmbH",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.teamviewer.com/jobs/8847950-staff-software-engineer-ui",
+      "source": "Other",
+      "description": "We are seeking a Staff Software Engineer to take technical ownership of major product areas within the TeamViewer DEX UI Platform.",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T21:53:56+00:00",
+      "fetched_at": "2026-12-09T04:21:46.088262+00:00"
+    },
+    {
+      "id": "425d2f7e631e",
+      "title": "Software Engineer II - American Express Careers",
+      "company": "American Express Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017535",
+      "source": "Other",
+      "description": "We are looking for an innovative, experienced, and talented senior software engineer to join our API domain team. You will work closely with our ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T21:28:15+00:00",
+      "fetched_at": "2026-12-09T04:21:46.088337+00:00"
+    },
+    {
+      "id": "12805b8e4828",
+      "title": "Sr. Software Engineer - MarTech (Remote) @ Rula - Jobs",
+      "company": "Rula",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://jobs.ashbyhq.com/rula/aa8f066a-0f4a-414a-abb7-18f7b83af30e",
+      "source": "Ashby",
+      "description": "... Senior Software Engineer on Rula's MarTech team, you'll build and integrate marketing technology stacks to drive growth across our Patient ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T21:28:04+00:00",
+      "fetched_at": "2026-12-09T04:21:46.088396+00:00"
+    },
+    {
+      "id": "d8f8ddfd2552",
+      "title": "Software Engineer in Bengaluru 1499 | Technology at Lowes - Lowe's Careers",
+      "company": "Lowes",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://talent.lowes.com/in/en/job/JR-02706730/Software-Engineer",
+      "source": "Other",
+      "description": "This Software Engineer role at Lowe's India in Bengaluru focuses on developing, configuring, and maintaining enterprise application solutions.",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T20:47:59+00:00",
+      "fetched_at": "2026-12-09T04:21:46.088458+00:00"
+    },
+    {
+      "id": "c703477c92e3",
+      "title": "Data Engineer - 67440 - MANTECH Careers",
+      "company": "67440 - MANTECH Careers",
+      "role": "Data Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.mantech.com/en_US/careers/JobDetail/Data-Engineer/67440",
+      "source": "Other",
+      "description": "MANTECH seeks a motivated, career and customer-oriented Data Engineer to join our team. This is primarily a remote position.The Data Engineer will ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T20:44:02+00:00",
+      "fetched_at": "2026-12-09T04:21:46.088542+00:00"
+    },
+    {
+      "id": "65a338c3b63b",
+      "title": "Sr. Software Engineer , Big Data, tvScientific - Pinterest Careers",
+      "company": "Pinterest Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.pinterestcareers.com/jobs/8402429/sr-software-engineer-big-data-tvscientific/",
+      "source": "Other",
+      "description": "Sr. Software Engineer , Big Data, tvScientific. San Francisco ... As a Senior Data Engineer at tvScientific, you will be a key player in ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T20:39:19+00:00",
+      "fetched_at": "2026-12-09T04:21:46.088666+00:00"
+    },
+    {
+      "id": "8f7d972acf13",
+      "title": "Machine Learning Engineer II, Remote-MO | Centene Careers",
+      "company": "MO | Centene Careers",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://jobs.centene.com/us/en/jobs/1679007/machine-learning-engineer-ii/",
+      "source": "Other",
+      "description": "Machine Learning Engineer II. a man with glasses and a beard ... Senior Data Engineer . Save Saved. Remote-MO; Technology. Lead Data Engineer .",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T20:37:32+00:00",
+      "fetched_at": "2026-12-09T04:21:46.088739+00:00"
+    },
+    {
+      "id": "fd916a13ea80",
+      "title": "Tech Lead Cloud DevOps Engineer - DAL in Dallas, Texas, United States of America",
+      "company": "DAL in Dallas, Texas, United States of America",
+      "role": "DevOps Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.southwestair.com/us/en/job/R-2026-75248/Tech-Lead-Cloud-DevOps-Engineer-DAL",
+      "source": "Other",
+      "description": "Tech Lead Cloud DevOps Engineer - DAL \u00b7 Department: Technology \u00b7 Our Company Promise. We are committed to provide our Employees a stable work ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T20:08:39+00:00",
+      "fetched_at": "2026-12-09T04:21:46.088833+00:00"
+    },
+    {
+      "id": "77db0de060b6",
+      "title": "Senior Software Engineer | Publix Store & Corporate Careers",
+      "company": "Publix Store & Corporate Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.publix.com/job-opening/senior-software-engineer/?fromsearch=1",
+      "source": "Other",
+      "description": "Senior Software Engineer . Location: Lakeland, FL Job ID: 39916BR Job Category: Information Technology/Systems Working Hours: 8:30 a.m. to 5:00 p.m.",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T20:01:50+00:00",
+      "fetched_at": "2026-12-09T04:21:46.088911+00:00"
+    },
+    {
+      "id": "6e2f4aee04d2",
+      "title": "Senior Software Engineer , Android - Remote, United States - Toast Careers",
+      "company": "Remote, United States - Toast Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.toasttab.com/jobs/senior-software-engineer-android-remote-united-states-4c05a580-239b-46ed-adb9-43a1bdc9e35d",
+      "source": "Other",
+      "description": "Senior Software Engineer , Android \u00b7 About this roll* (Responsibilities): \u00b7 Do you have the right ingredients*? (Requirements): \u00b7 Bonus ingredients*:.",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T20:00:30+00:00",
+      "fetched_at": "2026-12-09T04:21:46.089071+00:00"
+    },
+    {
+      "id": "e01feea055f3",
+      "title": "Data Engineer in Picatinny Arsenal, New Jersey (No Remote) - Leidos Careers",
+      "company": "Leidos Careers",
+      "role": "Data Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.leidos.com/jobs/18551905",
+      "source": "Other",
+      "description": "2+ years of experience as a Data Engineer or Software Engineer , ideally in a manufacturing, industrial automation, or hardware-interfacing environment ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T19:59:47+00:00",
+      "fetched_at": "2026-12-09T04:21:46.089130+00:00"
+    },
+    {
+      "id": "2541ef6b4257",
+      "title": "Senior Software Engineer , Global Converse, ITC - Nike Careers",
+      "company": "Nike Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.nike.com/senior-software-engineer-global-converse-itc/job/R-98592",
+      "source": "Other",
+      "description": "Senior Software Engineer , Global Converse, ITC. Position Type: Full Time. Career area: Software Engineering. Location: 4/F, WeWork, Embassy GolfLinks ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T19:45:27+00:00",
+      "fetched_at": "2026-12-09T04:21:46.323665+00:00"
+    },
+    {
+      "id": "79d74ceba8c0",
+      "title": "Software Engineer , Spectacles Full Stack, Level 5 - Snap Inc. Careers",
+      "company": "Snap Inc. Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.snap.com/job?id=R0047717",
+      "source": "Other",
+      "description": "... Software Engineer to join the Specs team at Snap Inc! What you'll do: Design, implement, and operate features across Spectacles device, mobile app ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T18:51:21+00:00",
+      "fetched_at": "2026-12-09T04:21:46.089191+00:00"
+    },
     {
       "id": "83982df83fc6",
       "title": "Sr Software Engineer , Hyderabad | ServiceNow Careers",
@@ -66,6 +351,21 @@
       "fetched_at": "2026-12-08T19:49:41.401169+00:00"
     },
     {
+      "id": "776d2cb6d40c",
+      "title": "Senior Full-Stack Software Engineer - Merchandising Ops Technology - Lowe's Careers",
+      "company": "Senior Full",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://talent.lowes.com/us/en/job/JR-02697342/Senior-Full-Stack-Software-Engineer-Merchandising-Ops-Technology",
+      "source": "Other",
+      "description": "As a Senior Software Engineer , you will be a backend-leaning full-stack contributor working across React front-end experiences, Java/Kotlin ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T18:25:07+00:00",
+      "fetched_at": "2026-12-09T04:21:46.324007+00:00"
+    },
+    {
       "id": "e26f70111dda",
       "title": "Software Engineer at NetApp, Inc.",
       "company": "NetApp, Inc.",
@@ -79,6 +379,21 @@
       "date": "2026-12-08",
       "timestamp": "2026-12-08T18:04:19+00:00",
       "fetched_at": "2026-12-08T19:49:41.401265+00:00"
+    },
+    {
+      "id": "dfd1a0a557d9",
+      "title": "Full Stack GAIAA Software Engineer - Telework, MA, US - 2026-85961 | General Dynamics",
+      "company": "Telework, MA, US - 2026-85961 | General Dynamics",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.gd.com/careers/full-stack-gaiaa-software-engineer-telework-ma-us-2026-85961-gdms-opportunity/",
+      "source": "Other",
+      "description": "Full Stack GAIAA Software Engineer ID: 2026-85961 US-Telework-Telework Required Clearance: No clearance Posted Date: 12/7/2026 Category: ...",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T17:55:20+00:00",
+      "fetched_at": "2026-12-09T04:21:46.324350+00:00"
     },
     {
       "id": "17e031fbdecf",
