@@ -1,24 +1,24 @@
 {
-  "last_updated": "2026-12-09T22:47:42.484168+00:00",
-  "total_jobs": 14670,
+  "last_updated": "2026-12-10T11:37:59.348412+00:00",
+  "total_jobs": 14697,
   "stats": {
-    "total_companies": 6343,
+    "total_companies": 6357,
     "total_roles": 186,
     "regions": {
-      "India": 9585,
-      "Philippines": 3186,
-      "Remote": 1834,
+      "India": 9603,
+      "Philippines": 3193,
+      "Remote": 1836,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11472,
+      "Other": 11494,
       "Greenhouse": 727,
-      "Workday": 597,
+      "Workday": 600,
       "LinkedIn": 585,
-      "Ashby": 502,
+      "Ashby": 503,
       "iCIMS": 181,
       "Breezy": 140,
-      "Lever": 107,
+      "Lever": 108,
       "Workable": 105,
       "SmartRecruiters": 101,
       "Indeed": 75,
@@ -31,10 +31,415 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-09"
+      "latest": "2026-12-10"
     }
   },
   "jobs": [
+    {
+      "id": "ab839e95a3cb",
+      "title": "Software Engineer - ServiceNow Careers",
+      "company": "ServiceNow Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.servicenow.com/jobs/jbr0004087/software-engineer-software/",
+      "source": "Other",
+      "description": "Software Engineer - Software \u00b7 AI, Engineering, & Product \u00b7 Bay Area \u00b7 Similar Jobs.",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T08:54:45+00:00",
+      "fetched_at": "2026-12-10T11:37:59.099583+00:00"
+    },
+    {
+      "id": "a4624eaf0322",
+      "title": "Software Engineer - Frontend (6065940003) - Ivanti",
+      "company": "Frontend (6065940003) - Ivanti",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.ivanti.com/company/careers/job?gh_jid=8230083003",
+      "source": "Other",
+      "description": "Ivanti is looking for a Software Engineer - Frontend.",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T08:51:16+00:00",
+      "fetched_at": "2026-12-10T11:37:59.099751+00:00"
+    },
+    {
+      "id": "4882860a9255",
+      "title": "DevOps Engineer (Unit 42) at Palo Alto Networks",
+      "company": "Palo Alto Networks",
+      "role": "DevOps Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://jobs.paloaltonetworks.com/en/job/california/devops-engineer-unit-42/47263/104399358416",
+      "source": "Other",
+      "description": "DevOps Engineer (Unit 42). Remote, California, United ... Staff Software Engineer (Quantum-Safe Security) Santa Clara, California, United States",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T08:45:08+00:00",
+      "fetched_at": "2026-12-10T11:37:59.099847+00:00"
+    },
+    {
+      "id": "3b3dcce9781e",
+      "title": "Full Stack AI Engineer (Internship) - Myworkdayjobs.com",
+      "company": "Uniphore",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://uniphore.wd503.myworkdayjobs.com/en-US/Uniphore/job/India---Bangalore/Full-Stack-AI-Engineer--Internship-_JR101257-1/apply/autofillWithResume",
+      "source": "Workday",
+      "description": "When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T08:05:44+00:00",
+      "fetched_at": "2026-12-10T11:37:59.099904+00:00"
+    },
+    {
+      "id": "8d53d903334f",
+      "title": "Senior Software Engineer , Data Platform - Warner Music Group - Lever",
+      "company": "Wmg",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.lever.co/wmg/a54bf05f-3841-42fc-a24f-dca136a8b611?utm_source=aijobs-dot-com",
+      "source": "Lever",
+      "description": "Senior Software Engineer , Data Platform \u00b7 Technology is one of the most important parts of our business. \u00b7 WMG is home to a wide range of artists, ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T07:44:51+00:00",
+      "fetched_at": "2026-12-10T11:37:59.300409+00:00"
+    },
+    {
+      "id": "7199db123ad6",
+      "title": "Full Stack Software Engineer - Federal Civilian - Myworkdayjobs.com",
+      "company": "Unisys",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://unisys.wd5.myworkdayjobs.com/External/job/Full-Stack-Software-Engineer---Federal-Civilian_REQ577575",
+      "source": "Workday",
+      "description": "Full Stack Software Engineer - Federal Civilian page is loaded. Full Stack Software Engineer - Federal Civilian. Apply. locations: Remote, PA ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T07:36:45+00:00",
+      "fetched_at": "2026-12-10T11:37:59.099954+00:00"
+    },
+    {
+      "id": "791b6b5ad66e",
+      "title": "Senior Software Engineer - Careers at Moody's",
+      "company": "Moody's",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.moodys.com/en/job/newark/senior-software-engineer/49841/104414333808",
+      "source": "Other",
+      "description": "Employer: Moody's Analytics, Inc. Title: Senior Software Engineer . Location: 7575 Gateway Boulevard, Suite 300, Newark, CA 94560. Duties: Responsible ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T07:20:36+00:00",
+      "fetched_at": "2026-12-10T11:37:59.100035+00:00"
+    },
+    {
+      "id": "d145c7f29c7a",
+      "title": "Software Engineer in San Jose, California, United States of America - Cisco Careers",
+      "company": "Cisco Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2023799EXTERNALENGLOBAL/Software-Engineer",
+      "source": "Other",
+      "description": "Become part of our team as a Senior Software Engineer , contributing to the development and enhancement of high-performance software agents for secure ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T06:59:13+00:00",
+      "fetched_at": "2026-12-10T11:37:59.300641+00:00"
+    },
+    {
+      "id": "fabf639b2254",
+      "title": "Senior Full-Stack Engineer at Multifactor | Y Combinator",
+      "company": "Multifactor",
+      "role": "CTO",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.ycombinator.com/companies/multifactor/jobs/W6L9MWA-senior-full-stack-engineer",
+      "source": "Other",
+      "description": "Forward Deployed Software Engineer \u00b7 Topline Pro \u00b7 Senior AI Engineer . Forage \u00b7 Senior Software Engineer , Mobile (Android).",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T06:28:45+00:00",
+      "fetched_at": "2026-12-10T11:37:59.300731+00:00"
+    },
+    {
+      "id": "7cbfe3c6ded7",
+      "title": "Senior Software Engineer - Full Stack dev - Wells Fargo",
+      "company": "Full Stack dev - Wells Fargo",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.wellsfargojobs.com/en/jobs/r-591627/senior-software-engineer-full-stack-dev/",
+      "source": "Other",
+      "description": "About this role: At Wells Fargo, a Senior Software Engineer leads moderately complex software initiatives and deliverables for new or upgraded ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T06:08:30+00:00",
+      "fetched_at": "2026-12-10T11:37:59.100131+00:00"
+    },
+    {
+      "id": "0e3e5191140d",
+      "title": "Senior Software Engineer - Myworkdayjobs.com",
+      "company": "Dinebrands",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://dinebrands.wd503.myworkdayjobs.com/dinecareers/job/pasadena-ca/senior-software-engineer_jr2358",
+      "source": "Workday",
+      "description": "The role is a Senior Software Engineer role that can translate business needs into secure, reusable, scalable, and supportable technical capabilities ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T06:05:39+00:00",
+      "fetched_at": "2026-12-10T11:37:59.300897+00:00"
+    },
+    {
+      "id": "dada03d07a52",
+      "title": "Software Engineer \u2013 Agile Process & Delivery - Careers at GE Vernova",
+      "company": "GE Vernova",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.gevernova.com/software-engineer-agile-process-delivery/job/R5061284",
+      "source": "Other",
+      "description": "Job Description Summary. The Software Engineer \u2013 Agile Process & Delivery is responsible for managing Agile delivery activities, maintaining JIRA ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T05:01:55+00:00",
+      "fetched_at": "2026-12-10T11:37:59.100243+00:00"
+    },
+    {
+      "id": "d7492d88b92c",
+      "title": "Full-Stack Engineer (YouTube & Social) at Sony Pictures Entertainment, Inc.",
+      "company": "Sony Pictures Entertainment, Inc.",
+      "role": "Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.sonypicturesjobs.com/job/culver-city/full-stack-engineer-youtube-and-social/22978/104411059200",
+      "source": "Other",
+      "description": "Learn more about applying for Full-Stack Engineer (YouTube & Social) at Sony Pictures Entertainment, Inc.",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T04:51:12+00:00",
+      "fetched_at": "2026-12-10T11:37:59.100477+00:00"
+    },
+    {
+      "id": "b3581e3a6ee4",
+      "title": "Software Engineer , Reliability at CRATE & BARREL Careers",
+      "company": "CRATE & BARREL Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.crateandbarrel.com/job/northbrook/software-engineer-reliability/351/104401853696",
+      "source": "Other",
+      "description": "We are looking for a driven Software Engineer with 2-5 years of experience to contribute to the design, development, and deployment of our ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T04:17:20+00:00",
+      "fetched_at": "2026-12-10T11:37:59.100560+00:00"
+    },
+    {
+      "id": "2b61d478df22",
+      "title": "Senior Software Engineer in Sunnyvale, California, 94089 | Engineering & QA at HPE",
+      "company": "HPE",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.hpe.com/us/en/job/1216529/Senior-Software-Engineer",
+      "source": "Other",
+      "description": "Apply for Senior Software Engineer job with HPE in Sunnyvale, California, 94089. Engineering & QA at HPE.",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T04:01:01+00:00",
+      "fetched_at": "2026-12-10T11:37:59.301248+00:00"
+    },
+    {
+      "id": "e750a48cce4b",
+      "title": "Software Engineer @ Baseten - Jobs",
+      "company": "Baseten",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/baseten/0c0cc8aa-5fb2-448b-b520-694c34e3efb7",
+      "source": "Ashby",
+      "description": "... Software Engineer , ML Engineer , Software Developer or a related occupation. BENEFITS - Competitive salary and meaningful equity - Private medical ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T03:18:49+00:00",
+      "fetched_at": "2026-12-10T11:37:59.100611+00:00"
+    },
+    {
+      "id": "5be73bca5364",
+      "title": "Senior Software Engineer in Mexico City, Mexico, 3810 - Careers at Mastercard",
+      "company": "Mastercard",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.mastercard.com/us/en/job/R-282445/Senior-Software-Engineer",
+      "source": "Other",
+      "description": "Apply for Senior Software Engineer job with Mastercard in Mexico City, Mexico, 3810 ... Lead Site Reliability Engineer . Location Mexico City ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T02:52:24+00:00",
+      "fetched_at": "2026-12-10T11:37:59.100678+00:00"
+    },
+    {
+      "id": "c130e601508f",
+      "title": "DevOps Engineer III job - Experis USA - 420699",
+      "company": "Experis USA - 420699",
+      "role": "DevOps Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.experis.com/en/job/420699/devops-engineer-iii",
+      "source": "Other",
+      "description": "DevOps Engineer III \u00b7 Build, deploy, automate, and operate highly available services on Kubernetes/OpenShift for a large-scale enterprise AI platform.",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T02:44:50+00:00",
+      "fetched_at": "2026-12-10T11:37:59.301384+00:00"
+    },
+    {
+      "id": "43d4bb11bb88",
+      "title": "Software Engineer - Payments - - 25529 - Macquarie Group",
+      "company": "Payments - - 25529 - Macquarie Group",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=25529",
+      "source": "Other",
+      "description": "Software Engineer - Payments ... Join our Payments Platform and play a key role in the engineering delivery of our Open Payments Platform. We're ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T01:42:22+00:00",
+      "fetched_at": "2026-12-10T11:37:59.301478+00:00"
+    },
+    {
+      "id": "868d7a332e63",
+      "title": "Applied AI Engineer - 67462 - MANTECH Careers",
+      "company": "67462 - MANTECH Careers",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.mantech.com/en_US/careers/JobDetail/Applied-AI-Engineer/67462",
+      "source": "Other",
+      "description": "MANTECH seeks a motivated, career and customer-oriented Applied AI Engineer to join our team in Doral, FL. Responsibilities include but are not ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T00:43:20+00:00",
+      "fetched_at": "2026-12-10T11:37:59.100756+00:00"
+    },
+    {
+      "id": "d3e607bb616f",
+      "title": "Senior Data Engineer , Amazon Leo ProdOps - Job ID: 10624102",
+      "company": "Job ID: 10624102",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.amazon.jobs/en/jobs/10624102/senior-data-engineer-amazon-leo-prodops",
+      "source": "Other",
+      "description": "As a Senior Data Engineer (DE) on the Operations Analytics and Technology (OAT) team, you will design, architect, and manage scalable data ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T00:28:22+00:00",
+      "fetched_at": "2026-12-10T11:37:59.100848+00:00"
+    },
+    {
+      "id": "120b4e3d7fd6",
+      "title": "2027 Summer Intern, BS, Infrastructure Software Engineer , Simulation - Waymo Careers",
+      "company": "Waymo Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.withwaymo.com/jobs/2027-summer-intern-bs-infrastructure-software-engineer-simulation-mountain-view-california-united-states",
+      "source": "Other",
+      "description": "If you're a software engineer or researcher who's curious and passionate about Level 4 autonomous driving, we'd like to meet you. Waymo interns ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T00:24:35+00:00",
+      "fetched_at": "2026-12-10T11:37:59.101033+00:00"
+    },
+    {
+      "id": "0de041267efb",
+      "title": "Full-Stack Software Engineer - Rippling",
+      "company": "Full",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://ats.rippling.com/intelliguard/jobs/0ab880d4-8285-4c96-aaaf-ac3190746c6c",
+      "source": "Other",
+      "description": "Full-Stack Software Engineer . About Intelliguard. Intelliguard is redefining how hospitals manage their most critical medications. With more than 25 ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T00:24:19+00:00",
+      "fetched_at": "2026-12-10T11:37:59.101107+00:00"
+    },
+    {
+      "id": "aa0ebb8078df",
+      "title": "Senior Software Engineer in 151 Farmington Avenue, Hartford, Connecticut,United States",
+      "company": "Unknown Company",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.cvshealth.com/us/en/job/R1119751?utm_source=anitab.org+job+board&utm_medium=getro.com&gh_src=anitab.org+job+board",
+      "source": "Other",
+      "description": "Apply for Senior Software Engineer job with CVS Health in 151 Farmington Avenue, Hartford, Connecticut,United States ... Senior AI Engineer .",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T00:15:37+00:00",
+      "fetched_at": "2026-12-10T11:37:59.101192+00:00"
+    },
+    {
+      "id": "a829b51a78dc",
+      "title": "Staff Software Engineer - Data Platform, Sunnyvale, United States",
+      "company": "Data Platform, Sunnyvale, United States",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.uber.com/en/jobs/305876/",
+      "source": "Other",
+      "description": "Staff Software Engineer - Data Platform \u00b7 Bachelor's degree (or higher) in Computer Science, Engineering, Mathematics, or a similar field. \u00b7 8+ years of ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T00:04:53+00:00",
+      "fetched_at": "2026-12-10T11:37:59.101261+00:00"
+    },
+    {
+      "id": "ef560265da35",
+      "title": "Software Engineer - Chantilly, Virginia, United States - 49524 - Jacobs",
+      "company": "Chantilly, Virginia, United States - 49524 - Jacobs",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.jacobs.com/en_US/careers/JobDetail/Software-Engineer/49524",
+      "source": "Other",
+      "description": "Software Engineer . Apply. Share. Facebook \u00b7 X \u00b7 Email \u00b7 LinkedIn. Location ... Lead - Full-Stack Engineer . Bangalore, All IN Regions, India | 49407 ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T00:02:13+00:00",
+      "fetched_at": "2026-12-10T11:37:59.101342+00:00"
+    },
+    {
+      "id": "9c9bf42d9a05",
+      "title": "Software Engineer | Citadel",
+      "company": "Citadel",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.citadel.com/careers/engineering/software-engineer/",
+      "source": "Other",
+      "description": "Site Reliability Engineer \u00b7 Software Engineer \u00b7 Quantitative Developer \u00b7 User ... Software Engineer . Overview. Overview. Software engineers at Citadel ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T00:00:19+00:00",
+      "fetched_at": "2026-12-10T11:37:59.101405+00:00"
+    },
     {
       "id": "3d46eb5c42b3",
       "title": "Entry Level Software Engineer - Dahlgren, Virginia, United States - Amentum careers",
