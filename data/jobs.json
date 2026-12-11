@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-12-10T11:37:59.348412+00:00",
-  "total_jobs": 14697,
+  "last_updated": "2026-12-11T04:48:50.310264+00:00",
+  "total_jobs": 14720,
   "stats": {
-    "total_companies": 6357,
+    "total_companies": 6367,
     "total_roles": 186,
     "regions": {
-      "India": 9603,
-      "Philippines": 3193,
-      "Remote": 1836,
+      "India": 9619,
+      "Philippines": 3197,
+      "Remote": 1839,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11494,
+      "Other": 11513,
       "Greenhouse": 727,
       "Workday": 600,
       "LinkedIn": 585,
-      "Ashby": 503,
+      "Ashby": 504,
       "iCIMS": 181,
       "Breezy": 140,
       "Lever": 108,
       "Workable": 105,
       "SmartRecruiters": 101,
-      "Indeed": 75,
+      "Indeed": 78,
       "WeWorkRemotely": 20,
       "Recruitee": 19,
       "BrassRing": 12,
@@ -31,10 +31,355 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-10"
+      "latest": "2026-12-11"
     }
   },
   "jobs": [
+    {
+      "id": "23689763b5a6",
+      "title": "Senior Software Engineer , Copilot Cloud Web in United States - GitHub Careers",
+      "company": "GitHub Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.github.careers/careers-home/jobs/9153?lang=en-us",
+      "source": "Other",
+      "description": "We're looking for a Senior Software Engineer to help shape the future of Copilot on GitHub.com and advance the next generation of AI-powered developer ...",
+      "date": "2026-12-11",
+      "timestamp": "2026-12-11T01:14:26+00:00",
+      "fetched_at": "2026-12-11T04:48:50.252223+00:00"
+    },
+    {
+      "id": "454d2436bfe2",
+      "title": "AWS Cloud Engineer - 67502 - MANTECH Careers",
+      "company": "67502 - MANTECH Careers",
+      "role": "Cloud Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.mantech.com/en_US/careers/JobDetail/AWS-Cloud-Engineer/67502",
+      "source": "Other",
+      "description": "MANTECH seeks a motivated, career and customer-oriented AWS Cloud Engineer to join our team. This is a remote position supporting Bluewater Cloud ...",
+      "date": "2026-12-11",
+      "timestamp": "2026-12-11T00:14:14+00:00",
+      "fetched_at": "2026-12-11T04:48:50.252612+00:00"
+    },
+    {
+      "id": "ea5aa0c8f719",
+      "title": "DevOps Engineer @ Mangomint - Jobs",
+      "company": "Mangomint",
+      "role": "DevOps Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.ashbyhq.com/mangomint/fdc2835c-7dd4-4bbe-b39a-b297c2530492",
+      "source": "Ashby",
+      "description": "We're hiring a DevOps Engineer at Mangomint! You'll tackle bottlenecks across engineering and the rest of the business - building infrastructure, ...",
+      "date": "2026-12-11",
+      "timestamp": "2026-12-11T00:09:00+00:00",
+      "fetched_at": "2026-12-11T04:48:50.252689+00:00"
+    },
+    {
+      "id": "5c0b333021bf",
+      "title": "Lead Software Engineer in New York, United States of America, 10016 - Careers at Mastercard",
+      "company": "Mastercard",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.mastercard.com/us/en/job/R-294264/Lead-Software-Engineer",
+      "source": "Other",
+      "description": "Similar Jobs \u00b7 Manager, Site Reliability Engineering. Location North York, Canada, M2N 6N5 Category Engineering \u00b7 Senior Software Engineer \u00b7 Software ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T23:23:49+00:00",
+      "fetched_at": "2026-12-11T04:48:49.973996+00:00"
+    },
+    {
+      "id": "28f794b50e53",
+      "title": "LIMS/LIS Software Engineer at Quest Diagnostics",
+      "company": "Quest Diagnostics",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.questdiagnostics.com/job/marlborough/lims-lis-software-engineer/38852/104345843536",
+      "source": "Other",
+      "description": "LIMS/LIS Software Engineer . Apply Save roleSaved role. Category Medical, Scientific and R&D Location Marlborough, Massachusetts Job function ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T23:20:56+00:00",
+      "fetched_at": "2026-12-11T04:48:49.974142+00:00"
+    },
+    {
+      "id": "f5335aa953da",
+      "title": "DevOps Engineer Team Lead - Career - ESO",
+      "company": "Career - ESO",
+      "role": "DevOps Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.eso.com/careers/job/?gh_jid=4745974005",
+      "source": "Other",
+      "description": "About the role. Paramedics, firefighters, and hospital teams depend on ESO software when time matters. As the DevOps Engineer Team Lead, ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T23:10:28+00:00",
+      "fetched_at": "2026-12-11T04:48:49.974608+00:00"
+    },
+    {
+      "id": "3a66f6b4298a",
+      "title": "Senior Software Engineer - 2407582 at UnitedHealth Group",
+      "company": "UnitedHealth Group",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-software-engineer-2407582/34088/104446910512",
+      "source": "Other",
+      "description": "EMPLOYER: Optum Services, Inc. JOB TITLE: Senior Software Engineer . LOCATION: 1 Optum Circle, Eden Prairie, MN 55344 (Telecommuting available from ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T23:08:19+00:00",
+      "fetched_at": "2026-12-11T04:48:49.974747+00:00"
+    },
+    {
+      "id": "22da44516c1f",
+      "title": "AWS Services/ DevOps Engineer - CMHWorks, LLC Career Opportunities",
+      "company": "CMHWorks, LLC Career Opportunities",
+      "role": "DevOps Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://cmhworks-llc.hiringthing.com/job/1082408/aws-services-devops-engineer",
+      "source": "Other",
+      "description": "We're looking for a great AWS Services/ DevOps Engineer to join our team at CMHWorks, LLC.",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T22:57:58+00:00",
+      "fetched_at": "2026-12-11T04:48:49.974875+00:00"
+    },
+    {
+      "id": "1cd9f4f30086",
+      "title": "Senior Software Engineer , Developer Platform at CRATE & BARREL Careers",
+      "company": "CRATE & BARREL Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://jobs.crateandbarrel.com/job/northbrook/senior-software-engineer-developer-platform/351/104433184656",
+      "source": "Other",
+      "description": "Senior Software Engineer , Developer Platform. Apply. Location: Remote. We inspire purpose-filled living that brings beauty and quality to the modern ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T22:47:46+00:00",
+      "fetched_at": "2026-12-11T04:48:49.975010+00:00"
+    },
+    {
+      "id": "7f29a44518f1",
+      "title": "AI & Data Engineer - SDG Group",
+      "company": "SDG Group",
+      "role": "Data Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.sdggroup.com/jobs/8867715-ai-data-engineer",
+      "source": "Other",
+      "description": "AI & Data Engineer ; Team: Data Science / Artificial Intelligence ; Role: AI Engineer ; Location: Cairo ; Remote status: Hybrid ; Employment type: Full- ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T22:23:31+00:00",
+      "fetched_at": "2026-12-11T04:48:49.975104+00:00"
+    },
+    {
+      "id": "3383d958d45b",
+      "title": "Software Engineer (R1-R4) in Indianapolis, Indiana, United States of America - Lilly Careers",
+      "company": "R4) in Indianapolis, Indiana, United States of America - Lilly Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.lilly.com/us/en/job/R-116898/Software-Engineer-R1-R4",
+      "source": "Other",
+      "description": "Apply for Software Engineer (R1-R4) job with Lilly in Indianapolis, Indiana, United States of America ... Data Engineer (P3). Location Indianapolis, ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T22:18:15+00:00",
+      "fetched_at": "2026-12-11T04:48:49.975222+00:00"
+    },
+    {
+      "id": "1c1bba0e72b9",
+      "title": "Machine learning engineer jobs in Euless, TX - Indeed",
+      "company": "Indeed",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.indeed.com/q-machine-learning-engineer-l-euless,-tx-jobs.html",
+      "source": "Indeed",
+      "description": "AI Engineer . Hitachi. Dallas, TX. Full-time. Role Summary: Design and ... (USA) Senior, Software Engineer -Machine Learning. Walmart. Grapevine, TX.",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T22:18:11+00:00",
+      "fetched_at": "2026-12-11T04:48:50.253311+00:00"
+    },
+    {
+      "id": "4c31143b1d42",
+      "title": "Ai Ml Engineer jobs in Dallas-Fort Worth, TX - Indeed",
+      "company": "Fort Worth, TX - Indeed",
+      "role": "ML Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/q-ai-ml-engineer-l-dallas-fort-worth,-tx-jobs.html",
+      "source": "Indeed",
+      "description": "AI Engineer . Hitachi. Dallas, TX. Full-time. Role Summary: Design and ship ... Senior Software Engineer jobs in Fort Worth, TXFinancial Reporting ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T22:07:38+00:00",
+      "fetched_at": "2026-12-11T04:48:49.975352+00:00"
+    },
+    {
+      "id": "4412433234c2",
+      "title": "Senior Software Engineer , Agent Infrastructure at Multifactor | Y Combinator",
+      "company": "Multifactor",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
+      "source": "Other",
+      "description": "Senior Software Engineer , Agent Infrastructure. $160K - $230K\u20220.25% - 0.50%\u2022San Francisco, CA, US. Job type. Full-time. Role. Engineering, AI engineer .",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T22:03:40+00:00",
+      "fetched_at": "2026-12-11T04:48:49.975504+00:00"
+    },
+    {
+      "id": "c546024b531a",
+      "title": "Senior Java Software Engineer | Citi Careers",
+      "company": "Citi Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.citi.com/job/mississauga/senior-java-software-engineer/287/104442725504",
+      "source": "Other",
+      "description": "Are you ready to build the future of financial technology? We are seeking a passionate, high-performing Senior Software Engineer (Java / AI) to join ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T21:31:53+00:00",
+      "fetched_at": "2026-12-11T04:48:49.975614+00:00"
+    },
+    {
+      "id": "2759c78a6f3e",
+      "title": "Software Engineer - PGA of America Corporate | TeamWork Online",
+      "company": "PGA of America Corporate | TeamWork Online",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.teamworkonline.com/golf-tennis-jobs/pga-of-america/pga-of-america-jobs/software-engineer-2203181",
+      "source": "Other",
+      "description": "The Software Engineer V partners closely with Product Managers, designers, business stakeholders, and other engineers to translate complex business ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T21:17:36+00:00",
+      "fetched_at": "2026-12-11T04:48:49.975752+00:00"
+    },
+    {
+      "id": "6d70b42c4f70",
+      "title": "Software Engineer - - 25521 - Macquarie Group",
+      "company": "- 25521 - Macquarie Group",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=25521",
+      "source": "Other",
+      "description": "Software Engineer . Additional office locations. Sydney. Job ID. 25521. Date. 10-Dec-2026. Permanent - Full time, Mid-level, Mid-senior. Job category.",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T21:16:08+00:00",
+      "fetched_at": "2026-12-11T04:48:49.975869+00:00"
+    },
+    {
+      "id": "8e6e10a60749",
+      "title": "Sr Software Engineer - Software, Mountain View | ServiceNow Careers",
+      "company": "Software, Mountain View | ServiceNow Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.servicenow.com/jobs/jbr0004598/sr-software-engineer-software/",
+      "source": "Other",
+      "description": "Sr Software Engineer - Software. Mountain View \u00b7 Engineering, Product ... Sr Software Engineer - Software. Save Saved. Mountain View. See All Jobs.",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T21:12:06+00:00",
+      "fetched_at": "2026-12-11T04:48:49.975993+00:00"
+    },
+    {
+      "id": "87f9f32bd07a",
+      "title": "Now Hiring: 100 Senior Software Engineer Jobs in New Century, KS | Indeed",
+      "company": "Indeed",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/q-senior-software-engineer-l-new-century,-ks-jobs.html",
+      "source": "Indeed",
+      "description": "... senior software engineer . new century, ks. 25 mi. Easily apply on Indeed ... Senior Platform Engineer . Easily apply. GTT, LLC. Kansas City, MO ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T21:01:16+00:00",
+      "fetched_at": "2026-12-11T04:48:49.976181+00:00"
+    },
+    {
+      "id": "1744d1fe16fe",
+      "title": "Principal, Data Engineer , Durham, NC | Fidelity Careers",
+      "company": "Fidelity Careers",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.fidelity.com/en/jobs/2138686/principal-data-engineer/",
+      "source": "Other",
+      "description": "... Data Engineer , your outstanding leadership will drive the ... Principal Software Engineer /Developer. Save Saved. Technology Published ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T20:40:21+00:00",
+      "fetched_at": "2026-12-11T04:48:49.976286+00:00"
+    },
+    {
+      "id": "0d584c3bff47",
+      "title": "AI Engineer - Elevance Health",
+      "company": "Elevance Health",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.elevancehealth.com/ai-engineer/job/6DBD3DCC8DD1C2AB9A94C17134EFC765",
+      "source": "Other",
+      "description": "AI Engineer . Location: GA-ATLANTA, 740 W PEACHTREE ST NW, United States of America; VA-NORFOLK, 5800 NORTHAMPTON BLVD; VA-RICHMOND, 2015 STAPLES MILL ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T20:36:32+00:00",
+      "fetched_at": "2026-12-11T04:48:49.976514+00:00"
+    },
+    {
+      "id": "cec215846dfb",
+      "title": "Software Engineer Associate - Job Detail | Careers Marketplace - Siemens Jobs",
+      "company": "Job Detail | Careers Marketplace - Siemens Jobs",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532384",
+      "source": "Other",
+      "description": "We are seeking a highly motivated and experienced software engineer ... Software Engineer - Principal. Noida, Uttar Pradesh, India. Software ...",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T20:05:20+00:00",
+      "fetched_at": "2026-12-11T04:48:50.254177+00:00"
+    },
+    {
+      "id": "ef5665da3370",
+      "title": "Senior Full Stack Software Engineer - Infinite Choice | Built In",
+      "company": "Infinite Choice | Built In",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://builtin.com/job/senior-full-stack-software-engineer/13107306",
+      "source": "Other",
+      "description": "Its operating approach emphasizes research, automation, lean teams, and profitable growth. Similar Jobs. Affirm Logo Affirm \u00b7 Senior Software Engineer .",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T19:38:28+00:00",
+      "fetched_at": "2026-12-11T04:48:50.254406+00:00"
+    },
     {
       "id": "ab839e95a3cb",
       "title": "Software Engineer - ServiceNow Careers",
