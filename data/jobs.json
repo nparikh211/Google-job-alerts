@@ -1,26 +1,26 @@
 {
-  "last_updated": "2026-12-14T02:41:14.015205+00:00",
-  "total_jobs": 14823,
+  "last_updated": "2026-12-14T20:05:29.873774+00:00",
+  "total_jobs": 14848,
   "stats": {
-    "total_companies": 6413,
+    "total_companies": 6420,
     "total_roles": 187,
     "regions": {
-      "India": 9696,
-      "Philippines": 3214,
-      "Remote": 1850,
+      "India": 9711,
+      "Philippines": 3220,
+      "Remote": 1854,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11594,
-      "Greenhouse": 728,
+      "Other": 11614,
+      "Greenhouse": 729,
       "Workday": 607,
-      "LinkedIn": 587,
-      "Ashby": 508,
+      "LinkedIn": 588,
+      "Ashby": 509,
       "iCIMS": 184,
       "Breezy": 140,
       "Lever": 108,
       "Workable": 106,
-      "SmartRecruiters": 101,
+      "SmartRecruiters": 103,
       "Indeed": 81,
       "WeWorkRemotely": 20,
       "Recruitee": 19,
@@ -35,6 +35,381 @@
     }
   },
   "jobs": [
+    {
+      "id": "c1749a8b3451",
+      "title": "Senior Full Stack Engineer at Atoms | Andreessen Horowitz - a16z Jobs",
+      "company": "Atoms",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.a16z.com/jobs/atoms-co/8980604002--senior-full-stack-engineer",
+      "source": "Other",
+      "description": "Explore the Senior Full Stack Engineer role at Atoms. San Francisco, CA View the job description and apply.",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T19:30:44+00:00",
+      "fetched_at": "2026-12-14T20:05:29.827954+00:00"
+    },
+    {
+      "id": "e2886cba04a7",
+      "title": "Senior Machine Learning Engineer , Santa Clara | ServiceNow Careers",
+      "company": "ServiceNow Careers",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.servicenow.com/jobs/jbr0003420/senior-machine-learning-engineer/",
+      "source": "Other",
+      "description": "The role. We are looking for a Senior Machine Learning Engineer to design, build, and maintain enterprise-grade GenAI and agentic AI capabilities for ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T19:18:17+00:00",
+      "fetched_at": "2026-12-14T20:05:29.456267+00:00"
+    },
+    {
+      "id": "46d6b7b324ba",
+      "title": "Software Engineer - Piper Companies",
+      "company": "Piper Companies",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.pipercompanies.com/details/6180/software_engineer",
+      "source": "Other",
+      "description": "The Software Engineer (Customer Information Clearing House) is a fully remote position and will support the development of an AI-driven platform that ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T19:12:02+00:00",
+      "fetched_at": "2026-12-14T20:05:29.456376+00:00"
+    },
+    {
+      "id": "562a3e5b2700",
+      "title": "TBCBANK Senior / Lead .NET Software Engineer | SmartRecruiters",
+      "company": "Tbcbank",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.smartrecruiters.com/TBCBANK/744000166942704-senior-lead-net-software-engineer",
+      "source": "SmartRecruiters",
+      "description": "Qualifications \u00b7 6+ years of experience in a Senior Software Engineer role. \u00b7 Strong hands-on experience with C# and .NET technologies, including:.",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T18:48:34+00:00",
+      "fetched_at": "2026-12-14T20:05:29.828131+00:00"
+    },
+    {
+      "id": "e0a64a1a20c1",
+      "title": "Lead Software Engineer - Remote at UnitedHealth Group",
+      "company": "UnitedHealth Group",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.unitedhealthgroup.com/job/eden-prairie/lead-software-engineer-remote/34088/104604567088",
+      "source": "Other",
+      "description": "We are seeking a Lead Software Engineer to join Optum Health Financial Tech, combining healthcare domain knowledge, business acumen, and technical ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T18:43:06+00:00",
+      "fetched_at": "2026-12-14T20:05:29.456463+00:00"
+    },
+    {
+      "id": "19eeac7bec56",
+      "title": "AI/ ML Engineer - Irving, TX, Boston, MA, Milwaukee, WI, Jacksonville, FL, Indianapolis, IN - Dice",
+      "company": "Unknown Company",
+      "role": "ML Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.dice.com/job-detail/67562d86-46dd-41f9-b4ef-c180ec17ce57",
+      "source": "Other",
+      "description": "4 hours ago - Job Title: AI/ ML Engineer Location: Irving, TX, Boston, MA, Milwaukee, WI, Jacksonville, FL, Indianapolis, INContract: 12+ ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T18:26:55+00:00",
+      "fetched_at": "2026-12-14T20:05:29.456562+00:00"
+    },
+    {
+      "id": "7b1d82fd77ef",
+      "title": "Finance Data Engineer - Jobs - Careers at Apple",
+      "company": "Apple",
+      "role": "Data Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.apple.com/en-us/details/200697969-0157/finance-data-engineer?team=CORSV",
+      "source": "Other",
+      "description": "The Finance Data Engineer is a technical expert who creates data interfaces, pipelines and codebase that drives innovative data products for Apple ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T17:58:20+00:00",
+      "fetched_at": "2026-12-14T20:05:29.828304+00:00"
+    },
+    {
+      "id": "42bfba8b3c75",
+      "title": "Data Engineer Senior Consultant - Allstate Careers",
+      "company": "Allstate Careers",
+      "role": "Data Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.allstate.jobs/job/23807697/data-engineer-senior-consultant-springfield-il/",
+      "source": "Other",
+      "description": "Data Engineer Senior Consultant. United States. Remote: We value meaningful connection with colleagues. You can work remotely and will commute or ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T17:56:15+00:00",
+      "fetched_at": "2026-12-14T20:05:29.456655+00:00"
+    },
+    {
+      "id": "03d7602d8f6c",
+      "title": "Senior Software Engineer | Miami, FL, USA - eFinancialCareers",
+      "company": "Miami, FL, USA - eFinancialCareers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.efinancialcareers.com/jobs-United_States-FL-Miami-Senior_Software_Engineer.id25081299",
+      "source": "Other",
+      "description": "See job details and apply here for this senior software engineer job in Miami, FL, USA with Progressive Leasing on eFinancialCareers US.",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T17:52:42+00:00",
+      "fetched_at": "2026-12-14T20:05:29.828579+00:00"
+    },
+    {
+      "id": "41b92b506a5e",
+      "title": "Job Application for Software Engineer at Trella Health - Greenhouse",
+      "company": "Trellahealth",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://job-boards.greenhouse.io/trellahealth/jobs/6288800004",
+      "source": "Greenhouse",
+      "description": "Software Engineer . Hybrid - Philadelphia. Apply. At Trella Health, our mission is simple: empowering meaningful change in healthcare. We are building ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T17:51:11+00:00",
+      "fetched_at": "2026-12-14T20:05:29.456788+00:00"
+    },
+    {
+      "id": "978b9c0338ac",
+      "title": "Full Stack Engineer , Westlake, TX | Fidelity Careers",
+      "company": "Fidelity Careers",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.fidelity.com/en/jobs/2138047/full-stack-engineer/",
+      "source": "Other",
+      "description": "Full Stack Engineer . Published: Dec 14. ID: 2138047. Fidelity is ... Senior Software Engineer . Save Saved. Technology Published: Nov 26 ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T17:47:40+00:00",
+      "fetched_at": "2026-12-14T20:05:29.456864+00:00"
+    },
+    {
+      "id": "adf39c733cca",
+      "title": "Software Engineer I (Full-Stack \u2013 Healthcare AI Automation - Web Platform & Backend)",
+      "company": "Stack \u2013 Healthcare AI Automation - Web Platform & Backend)",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.gem.com/43north/am9icG9zdDq5KY2NrDeq5YOYW3bD3lip",
+      "source": "Other",
+      "description": "Software Engineer I, Full-Stack \u2013 Healthcare AI Automation | Web Platform & Backend About Valene Health Valene Health is building an AI-native ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T17:41:55+00:00",
+      "fetched_at": "2026-12-14T20:05:29.456989+00:00"
+    },
+    {
+      "id": "72cf0048bb77",
+      "title": "Apply for Senior Software Engineer - Backend Cloud in Home | Careers at Highmark Health",
+      "company": "Highmark Health",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.highmarkhealth.org/senior-software-engineer-backend-cloud/job/J289828",
+      "source": "Other",
+      "description": "Senior Software Engineer - Backend Cloud. Work At Home - Pennsylvania, Home PA 90001, United States. Full time.",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T17:34:09+00:00",
+      "fetched_at": "2026-12-14T20:05:29.457071+00:00"
+    },
+    {
+      "id": "b9268f62e133",
+      "title": "Lead AI Engineer at Fisher Investments and its affiliates",
+      "company": "Fisher Investments and its affiliates",
+      "role": "AI Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.fishercareers.com/job/tampa/lead-ai-engineer/38252/104600523200",
+      "source": "Other",
+      "description": "Lead AI Engineer . Fisher Investments Tampa, Florida. Apply Now Save Job ... The Lead Software Engineer will architect, implement, and optimize ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T17:17:42+00:00",
+      "fetched_at": "2026-12-14T20:05:29.828869+00:00"
+    },
+    {
+      "id": "fe0e954e0dbd",
+      "title": "AI Engineer , AI FDE - Databricks",
+      "company": "Databricks",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.databricks.com/company/careers/professional-services-operations/ai-engineer-ai-fde-8878948002",
+      "source": "Other",
+      "description": "AI Engineer , AI FDE, Bengaluru, India. Join us! Together we can use data to solve the challenges of tomorrow.",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T16:55:19+00:00",
+      "fetched_at": "2026-12-14T20:05:29.457155+00:00"
+    },
+    {
+      "id": "cdae2309ab7c",
+      "title": "Senior ML Platform Engineer (Databricks) @ Unlearn - Jobs",
+      "company": "Unlearn",
+      "role": "Platform Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://jobs.ashbyhq.com/Unlearn/01a2aba2-1d90-4b49-9681-b36eee69762b",
+      "source": "Ashby",
+      "description": "Senior ML Platform Engineer (Databricks). Location. Remote; San Francisco. Employment Type. Full time. Location Type. Remote. Department. Technology ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T16:51:56+00:00",
+      "fetched_at": "2026-12-14T20:05:29.457207+00:00"
+    },
+    {
+      "id": "370aa2953077",
+      "title": "Software Engineer in Bengaluru at Arm",
+      "company": "Arm",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.arm.com/job/bengaluru/software-engineer/33099/104587663600",
+      "source": "Other",
+      "description": "Software Engineer \u00b7 Responsibilities. Design and implement firmware for secure boot, image authentication, device provisioning and lifecycle management ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T16:47:40+00:00",
+      "fetched_at": "2026-12-14T20:05:29.457267+00:00"
+    },
+    {
+      "id": "973d6c871d41",
+      "title": "Senior AI/ML Software Engineer job in Buffalo Grove, IL, United States - Wabtec Careers",
+      "company": "Wabtec Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.wabtec.com/job/senior-ai-ml-software-engineer-in-buffalo-grove-il-united-states-jid-4710",
+      "source": "Other",
+      "description": "Senior AI/ML Software Engineer . Salary: __vacancyopjusttionswidget ... Cloud Engineer ; Production Supervisor; Quality Engineer; Sourcing Manager ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T16:41:25+00:00",
+      "fetched_at": "2026-12-14T20:05:29.457396+00:00"
+    },
+    {
+      "id": "9198b6b7a404",
+      "title": "AI/ Machine Learning Engineer III (Hybrid NYC or Reno, NV) - Rippling",
+      "company": "Rippling",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://ats.rippling.com/bombora-inc/jobs/92838b2f-a25f-4568-972c-ec36c10256e6",
+      "source": "Other",
+      "description": "The AI/ Machine Learning Engineer III is part of the Data Science, AI & ML team, which builds and runs the machine learning models, ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T16:21:28+00:00",
+      "fetched_at": "2026-12-14T20:05:29.457476+00:00"
+    },
+    {
+      "id": "8003725df51d",
+      "title": "1 Senior Software Engineer Job in CHE - AECOM Jobs",
+      "company": "AECOM Jobs",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://aecom.jobs/locations/che/job-titles/senior-software-engineer/jobs/?_ga=2.97275737.794341499.1555063461-959040744.1547194094",
+      "source": "Other",
+      "description": "Senior Software Engineer ... We are committed to ethical hiring practices and safeguarding candidates from fraudulent activity. We will never request ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T16:20:22+00:00",
+      "fetched_at": "2026-12-14T20:05:29.457634+00:00"
+    },
+    {
+      "id": "9c70cde15761",
+      "title": "Software Engineer III, Infrastructure, Core - Careers - Google",
+      "company": "Careers - Google",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.google.com/about/careers/applications/jobs/results/89695127743668934-software-engineer-iii-infrastructure-core?page=136",
+      "source": "Other",
+      "description": "... software engineer , you will work on a specific project critical to ... Senior Software Engineer , Full Stack, Core. Bengaluru, Karnataka, India ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T16:20:05+00:00",
+      "fetched_at": "2026-12-14T20:05:29.457747+00:00"
+    },
+    {
+      "id": "819b7016f89e",
+      "title": "Software Engineer III, Infrastructure, Core \u2014 Google Careers",
+      "company": "Unknown Company",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.google.com/about/careers/applications/jobs/results/89695127743668934-software-engineer-iii-infrastructure-core?page=136",
+      "source": "Other",
+      "description": "... software engineer , you will work on a specific project critical to ... Senior Software Engineer , Full Stack, Core. Bengaluru, Karnataka, India ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T16:20:05+00:00",
+      "fetched_at": "2026-12-14T20:05:29.829289+00:00"
+    },
+    {
+      "id": "1148c170b5b8",
+      "title": "Nifty Coders Pvt. Ltd. Software Engineer (.NET) | SmartRecruiters",
+      "company": "Niftycoderspvtltd",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.smartrecruiters.com/NiftyCodersPvtLtd/744000166906489-software-engineer-net-",
+      "source": "SmartRecruiters",
+      "description": "Software Engineer (.NET). House-10 (1st Floor), Road-19/A ... Other jobs at Nifty Coders Pvt. Ltd. DevOps Engineer and Senior DevOps Engineer .",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T16:19:04+00:00",
+      "fetched_at": "2026-12-14T20:05:29.457797+00:00"
+    },
+    {
+      "id": "9acb5b072ee5",
+      "title": "Software Developer ( Software Engineer 2) Job Details | W\u00e4rtsil\u00e4",
+      "company": "W\u00e4rtsil\u00e4",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.wartsila.com/job/Vancouver-Software-Developer-%28Software-Engineer-2%29-BC-V6C-3P1/1436404433/",
+      "source": "Other",
+      "description": "Vancouver Software Developer ( Software Engineer 2) - BC, V6C 3P1.",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T16:13:45+00:00",
+      "fetched_at": "2026-12-14T20:05:29.457888+00:00"
+    },
+    {
+      "id": "1f31e61cefad",
+      "title": "Open to Work: Senior AI Engineer | 11+ yrs | Wahyu Fatur Rizky | 32 comments - LinkedIn",
+      "company": "11+ yrs | Wahyu Fatur Rizky | 32 comments - LinkedIn",
+      "role": "AI Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.linkedin.com/posts/wahyu-fatur-rizky_open-to-work-senior-ai-engineer-11-yrs-activity-7538065491739959296-_qCN",
+      "source": "LinkedIn",
+      "description": "... Frontend Engineer (React, Angular, Vue, Next.js, Svelte, TypeScript) \u2022 Senior or Lead Backend Engineer ... Platform Engineer (Docker, Kubernetes ...",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T16:05:36+00:00",
+      "fetched_at": "2026-12-14T20:05:29.829614+00:00"
+    },
     {
       "id": "e4241023ee6f",
       "title": "Software Engineer , Christchurch, Canterbury, New Zealand | Caterpillar Careers",
