@@ -1,25 +1,25 @@
 {
-  "last_updated": "2026-12-15T17:07:09.672352+00:00",
-  "total_jobs": 14878,
+  "last_updated": "2026-12-16T08:59:50.392582+00:00",
+  "total_jobs": 14901,
   "stats": {
-    "total_companies": 6431,
+    "total_companies": 6435,
     "total_roles": 187,
     "regions": {
-      "India": 9734,
-      "Philippines": 3227,
-      "Remote": 1855,
+      "India": 9750,
+      "Philippines": 3230,
+      "Remote": 1859,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11637,
-      "Greenhouse": 731,
+      "Other": 11656,
+      "Greenhouse": 733,
       "Workday": 608,
       "LinkedIn": 588,
-      "Ashby": 509,
+      "Ashby": 510,
       "iCIMS": 185,
       "Breezy": 140,
+      "Workable": 108,
       "Lever": 108,
-      "Workable": 107,
       "SmartRecruiters": 104,
       "Indeed": 81,
       "WeWorkRemotely": 20,
@@ -31,10 +31,355 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-15"
+      "latest": "2026-12-16"
     }
   },
   "jobs": [
+    {
+      "id": "255126d02551",
+      "title": "Software Engineer 2, Atlas Growth Partner Integrations - MongoDB",
+      "company": "MongoDB",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.mongodb.com/careers/jobs/8383896",
+      "source": "Other",
+      "description": "We're looking for an associate-level Software Engineer ( Software Engineer 2) to join the Atlas Growth Partner Integrations team, focused on how ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T03:59:58+00:00",
+      "fetched_at": "2026-12-16T08:59:50.146039+00:00"
+    },
+    {
+      "id": "c6f59270b6c6",
+      "title": "[2027] Machine Learning Engineer , Early Career | Roblox",
+      "company": "Roblox",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.roblox.com/jobs/8486186",
+      "source": "Other",
+      "description": "... Machine Learning Engineer , Early Career. ... Software Engineer , Engine Systems. San Mateo, CA, United States. View Job ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T03:37:15+00:00",
+      "fetched_at": "2026-12-16T08:59:50.342175+00:00"
+    },
+    {
+      "id": "575e2e0203d0",
+      "title": "Software Engineer II (Java) - Issuing - Adyen Careers",
+      "company": "Issuing - Adyen Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.adyen.com/vacancies/7919124-software-engineer-ii-java-issuing?locale=en",
+      "source": "Other",
+      "description": "Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Software Engineer , Issuing Team.",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T02:24:04+00:00",
+      "fetched_at": "2026-12-16T08:59:50.342297+00:00"
+    },
+    {
+      "id": "c69ed94f4a69",
+      "title": "Senior Software Engineer , Core Services - Roblox Careers",
+      "company": "Roblox Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.roblox.com/jobs/8438941",
+      "source": "Other",
+      "description": "As a Senior Software Engineer on Core Services, you will own production services and ship platform work across three areas: Configuration & Secrets.",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T01:04:38+00:00",
+      "fetched_at": "2026-12-16T08:59:50.146156+00:00"
+    },
+    {
+      "id": "3ef5b3c41c3a",
+      "title": "Senior Software Engineer - Recruiting",
+      "company": "Recruiting",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://ats.rippling.com/topdoglaw/jobs/a526201b-8e89-4d07-ad02-a1f3facab5a0",
+      "source": "Other",
+      "description": "Senior Software Engineer . TopDog Law. Senior Software Engineer . Our Story. TopDog Law is not your typical law firm. We're a nationally scaling ...",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T23:53:07+00:00",
+      "fetched_at": "2026-12-16T08:59:50.146259+00:00"
+    },
+    {
+      "id": "7b1b0b224c8f",
+      "title": "Senior Site Reliability Engineer AI and DevOps Platforms VP | Citi Careers",
+      "company": "Citi Careers",
+      "role": "Site Reliability Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.citi.com/job/mississauga/senior-site-reliability-engineer-ai-and-devops-platforms-vp/287/104651825488",
+      "source": "Other",
+      "description": "Job Overview. As a Senior Site Reliability Engineer on Citi's AI and DevOps Platform Support team, you will keep the platforms behind Citi's ...",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T23:39:30+00:00",
+      "fetched_at": "2026-12-16T08:59:50.146395+00:00"
+    },
+    {
+      "id": "0610e723d6c3",
+      "title": "[2027] Engine Software Engineer , Early Career - Roblox Careers",
+      "company": "Roblox Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.roblox.com/jobs/8435831",
+      "source": "Other",
+      "description": "For more information, you can visit our Software Engineer site page here. Teams You Could Join. Game Engine Performance. You'll be at the forefront of ...",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T23:30:23+00:00",
+      "fetched_at": "2026-12-16T08:59:50.342715+00:00"
+    },
+    {
+      "id": "4381318d4a2a",
+      "title": "Senior Full Stack Software Engineer - Platform Delivery Lead in Toronto, Ontario, Canada",
+      "company": "Senior Full Stack Software Engineer",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.manulife.com/global/en/job/JR26110819/Senior-Full-Stack-Software-Engineer",
+      "source": "Other",
+      "description": "Apply for Senior Full Stack Software Engineer ... We are currently hiring a Full Stack Engineer to develop and maintain applications supporting business ...",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T23:26:40+00:00",
+      "fetched_at": "2026-12-16T08:59:50.146489+00:00"
+    },
+    {
+      "id": "a5c5a9282174",
+      "title": "Data Engineer Senior | U-M Careers - University of Michigan",
+      "company": "U-M Careers - University of Michigan",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.umich.edu/job_detail/286920/data-engineer-senior",
+      "source": "Other",
+      "description": "Job Summary. The University of Michigan's Data Science Practice team is seeking a Data Engineer Senior to help modernize the ...",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T22:02:36+00:00",
+      "fetched_at": "2026-12-16T08:59:50.146650+00:00"
+    },
+    {
+      "id": "fc1b55d47ae0",
+      "title": "Job Application for Software Engineer at Impiricus - Greenhouse",
+      "company": "Impiricus",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://job-boards.greenhouse.io/impiricus/jobs/5511994008",
+      "source": "Greenhouse",
+      "description": "Job Title: Software Engineer . Location: Atlanta, GA, New York, NY, or Remote, USA. Employment Type: Full-time, Salaried. Who We Are.",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T21:58:28+00:00",
+      "fetched_at": "2026-12-16T08:59:50.146707+00:00"
+    },
+    {
+      "id": "6af82fc49edb",
+      "title": "Software Engineer I, Managed Identity in United States - GitHub Careers",
+      "company": "GitHub Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.github.careers/careers-home/jobs/9615",
+      "source": "Other",
+      "description": "GitHub Careers Home is hiring a Software Engineer I, Managed Identity in United States. Review all of the job details and apply today!",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T21:35:56+00:00",
+      "fetched_at": "2026-12-16T08:59:50.146777+00:00"
+    },
+    {
+      "id": "0780eb1f7800",
+      "title": "Senior Software Engineer , AI Incubation - Intuit Careers",
+      "company": "Intuit Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.intuit.com/job/bengaluru/senior-software-engineer-ai-incubation/27595/104625238432",
+      "source": "Other",
+      "description": "We never stop working to find new, innovative ways to make that possible. Job Overview. Intuit is looking for a Senior Software Engineer to ...",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T21:25:58+00:00",
+      "fetched_at": "2026-12-16T08:59:50.343245+00:00"
+    },
+    {
+      "id": "72267291abd4",
+      "title": "eSimplicity - Senior Backend Engineer - Paylocity",
+      "company": "eSimplicity",
+      "role": "Backend Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://recruiting.paylocity.com/recruiting/jobs/Details/4732406/eSimplicity/Senior-Backend-Engineer",
+      "source": "Other",
+      "description": "We are seeking a Senior Backend Engineer to design and deliver secure, reliable services for the Department of State's OPERAS program. You will build ...",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T21:13:14+00:00",
+      "fetched_at": "2026-12-16T08:59:50.146859+00:00"
+    },
+    {
+      "id": "8c2f823588f5",
+      "title": "Full Stack Software Engineer , Growth Pricing - OpenAI",
+      "company": "OpenAI",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://openai.com/careers/full-stack-software-engineer-growth-pricing-san-francisco/",
+      "source": "Other",
+      "description": "Full Stack Software Engineer , Growth Pricing. Applied AI Engineering - San Francisco and New York City. Apply now (opens in a ...",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T20:57:59+00:00",
+      "fetched_at": "2026-12-16T08:59:50.146962+00:00"
+    },
+    {
+      "id": "e0f5509a4d86",
+      "title": "Software Engineer in Bengaluru 1499 | Technology at Lowes - Lowe's Careers",
+      "company": "Lowes",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://talent.lowes.com/in/en/job/JR-02712230/Software-Engineer",
+      "source": "Other",
+      "description": "We are currently hiring a Senior Software Engineer to design, build, and operate scalable software and machine learning solutions for Data & AI-driven ...",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T20:52:58+00:00",
+      "fetched_at": "2026-12-16T08:59:50.147026+00:00"
+    },
+    {
+      "id": "d9a2c613548e",
+      "title": "Job Application for Senior Fullstack Engineer , Growth / AI at Postscript - Greenhouse",
+      "company": "Postscript",
+      "role": "Fullstack Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://job-boards.greenhouse.io/postscript/jobs/8986897002",
+      "source": "Greenhouse",
+      "description": "Senior Fullstack Engineer , Growth / AI. Remote. Apply. Postscript is ... As a Senior Software Engineer at Postscript, you'll be a high-ownership ...",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T20:50:11+00:00",
+      "fetched_at": "2026-12-16T08:59:50.147077+00:00"
+    },
+    {
+      "id": "9700d54a7ed8",
+      "title": "Senior Software Engineer | Higher Education ERP & SaaS | Remote - HigherEdJobs",
+      "company": "Higher Education ERP & SaaS | Remote - HigherEdJobs",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.higheredjobs.com/admin/details.cfm?JobCode=179641282",
+      "source": "Other",
+      "description": "Ellucian Managed Services is seeking a Senior Software Engineer to provide senior technical leadership for customers operating across the Ellucian ...",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T20:02:47+00:00",
+      "fetched_at": "2026-12-16T08:59:50.147242+00:00"
+    },
+    {
+      "id": "9e0a31a34bbb",
+      "title": "SAP NS2 DevOps Engineer , Herndon, United States",
+      "company": "Unknown Company",
+      "role": "DevOps Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.sap.com/en/jobs/744000167291349/sap-ns2-devops-engineer/",
+      "source": "Other",
+      "description": "Similar Roles. SAP NS2 Senior DevOps Engineer . Teams:Engineering; Locations:Austin, United States; Display Date:1 month ago. Work Pattern: Hybrid. SAP ...",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T19:41:29+00:00",
+      "fetched_at": "2026-12-16T08:59:50.147318+00:00"
+    },
+    {
+      "id": "0e0d2e377938",
+      "title": "Senior Software Engineer , Austin, Texas plus 2 locations | General Motors Careers",
+      "company": "General Motors Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://search-careers.gm.com/en/jobs/jr-202625690/senior-software-engineer/",
+      "source": "Other",
+      "description": "... Senior Software Engineer , you'll play a key role in shaping the user experience for millions of drivers by building high-performance infotainment and",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T19:27:14+00:00",
+      "fetched_at": "2026-12-16T08:59:50.147402+00:00"
+    },
+    {
+      "id": "a7643f2c37be",
+      "title": "Software Engineer (Full Stack) - Mate. - Jobs by Workable",
+      "company": "Usemate",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://apply.workable.com/usemate/j/3F13BBF5B0/",
+      "source": "Workable",
+      "description": "Software Engineer (Full Stack). RemoteFull time. United States. OverviewApplication. Share this job. SVGs not supported by this browser. Description ...",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T19:21:54+00:00",
+      "fetched_at": "2026-12-16T08:59:50.147456+00:00"
+    },
+    {
+      "id": "2e335075429c",
+      "title": "Data Engineer II - GM Financial United States Careers",
+      "company": "GM Financial United States Careers",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261423",
+      "source": "Other",
+      "description": "About the role: The Data Engineer II will support the development, integration, and administration of digital data solutions, with a primary focus on ...",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T18:54:28+00:00",
+      "fetched_at": "2026-12-16T08:59:50.147549+00:00"
+    },
+    {
+      "id": "902684b37988",
+      "title": "Software Engineer at Ford Motor Company",
+      "company": "Ford Motor Company",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.careers.ford.com/en/job/chennai/software-engineer/48560/104646492432",
+      "source": "Other",
+      "description": "We are seeking a software engineer to build applications for enterprise engineering platforms. The ideal candidate understands object-oriented ...",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T18:51:42+00:00",
+      "fetched_at": "2026-12-16T08:59:50.147622+00:00"
+    },
+    {
+      "id": "3d2ba1e0f604",
+      "title": "Senior Software Engineer - Full Stack @ Hinge Health - Jobs",
+      "company": "Hinge Health",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/hinge-health/029922c4-a481-45b2-81f9-9c4dd76d3f1d",
+      "source": "Ashby",
+      "description": "... Senior Software Engineer on the MSK & Migraine Programs team, you'll scope, build, and ship full-stack features that help people stay engaged with ...",
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T18:28:28+00:00",
+      "fetched_at": "2026-12-16T08:59:50.147675+00:00"
+    },
     {
       "id": "431e31e7d67b",
       "title": "Software Engineer - Main Line Health Careers",
