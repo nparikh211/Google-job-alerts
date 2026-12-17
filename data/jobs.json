@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-16T20:26:42.821641+00:00",
-  "total_jobs": 14925,
+  "last_updated": "2026-12-17T03:35:25.296114+00:00",
+  "total_jobs": 14947,
   "stats": {
-    "total_companies": 6445,
+    "total_companies": 6455,
     "total_roles": 188,
     "regions": {
-      "India": 9765,
-      "Philippines": 3234,
-      "Remote": 1864,
+      "India": 9779,
+      "Philippines": 3237,
+      "Remote": 1870,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11674,
-      "Greenhouse": 734,
-      "Workday": 610,
+      "Other": 11694,
+      "Greenhouse": 735,
+      "Workday": 611,
       "LinkedIn": 588,
       "Ashby": 511,
       "iCIMS": 186,
@@ -31,10 +31,296 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-16"
+      "latest": "2026-12-17"
     }
   },
   "jobs": [
+    {
+      "id": "fd41a3ca0afa",
+      "title": "Sr. Platform Engineer \u2014Compute Kubernetes (Remote) | Lititz, PA - Clark Associates | Careers",
+      "company": "Lititz, PA - Clark Associates | Careers",
+      "role": "Platform Engineer",
+      "regions": [
+        "Philippines",
+        "Remote"
+      ],
+      "link": "https://careers.clarkassociatesinc.biz/careerdetail/?id=104807",
+      "source": "Other",
+      "description": "Explore the Sr. Platform Engineer \u2014Compute Kubernetes (Remote) opportunity with Clark Associates. Apply today!",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T01:59:50+00:00",
+      "fetched_at": "2026-12-17T03:35:25.119646+00:00"
+    },
+    {
+      "id": "033fc0702694",
+      "title": "Job ID:26045617 - Software Engineer II - Chester, United Kingdom",
+      "company": "Job ID:26045617",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.bankofamerica.com/en-us/job-detail/26045617/software-engineer-ii-chester-united-kingdom",
+      "source": "Other",
+      "description": "Apply for the Software Engineer II position (Job ID: 26045617), located in Chester, United Kingdom, at Bank of America.",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T00:52:42+00:00",
+      "fetched_at": "2026-12-17T03:35:25.119837+00:00"
+    },
+    {
+      "id": "1dfcbb5f6eb5",
+      "title": "Sr. AI Engineer - - Thomas and Company Jobs",
+      "company": "- Thomas and Company Jobs",
+      "role": "AI Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://thomasandcompany.applicantpool.com/jobs/1346177",
+      "source": "Other",
+      "description": "Sr. AI Engineer . Posted 16-Dec-2026 (PST); Information Technology; 00000, US; Full Time; We offer a robust benefits package that includes medical ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T22:41:16+00:00",
+      "fetched_at": "2026-12-17T03:35:25.239681+00:00"
+    },
+    {
+      "id": "e4efcc4ecc30",
+      "title": "Senior Backend Software Engineer , Personal Loans - United States - Upstart",
+      "company": "United States - Upstart",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.upstart.com/jobs/senior-backend-software-engineer-personal-loans-remote-oregon-united-states",
+      "source": "Other",
+      "description": "As a Senior Software Engineer on the Unsecured Installments team, you ... Senior Software Engineer , Marketplace Optimization. Current Upstart ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T22:40:07+00:00",
+      "fetched_at": "2026-12-17T03:35:25.120037+00:00"
+    },
+    {
+      "id": "a018feb32dab",
+      "title": "Senior Software Engineer , Identity - United States - Upstart",
+      "company": "United States - Upstart",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.upstart.com/jobs/senior-software-engineer-identity-remote-oregon-united-states",
+      "source": "Other",
+      "description": "As a Senior Software Engineer on the Identity team, you will build secure, reliable backend systems that power login, account management, ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T22:40:00+00:00",
+      "fetched_at": "2026-12-17T03:35:25.120213+00:00"
+    },
+    {
+      "id": "ec8d41cd7dbd",
+      "title": "Software Engineer at Boeing",
+      "company": "Boeing",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.boeing.com/job/bristol/software-engineer/185/104694487344",
+      "source": "Other",
+      "description": "Software Engineer . Bristol, England Job ID JR2026530089 Category Engineering - Software Role Type Hybrid Post Date Dec. 16, 2026 Security Clearance ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T22:27:39+00:00",
+      "fetched_at": "2026-12-17T03:35:25.120307+00:00"
+    },
+    {
+      "id": "feac9d348335",
+      "title": "Software Engineer GenAI in Andover, Massachusetts, 01810-5897 - HPE Careers",
+      "company": "5897 - HPE Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.hpe.com/us/en/job/1219550/Software-Engineer-GenAI",
+      "source": "Other",
+      "description": "Software Engineer GenAI ... Similar jobs. Lorem Ipsum Similar jobs. Principal Platform Engineer \u2013 Kubernetes Reliability and Distributed Systems.",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T22:15:45+00:00",
+      "fetched_at": "2026-12-17T03:35:25.120418+00:00"
+    },
+    {
+      "id": "b9193cafb675",
+      "title": "Engineering & Quality Senior Software Engineer , Full Stack AI at FitchGroup",
+      "company": "FitchGroup",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.hearst.com/jobs/engineering-and-quality-senior-software-engineer-full-stack-ai-toronto-on-51095-jobs--information-technology--?from=%2Fjobs",
+      "source": "Other",
+      "description": "Join FitchGroup as Engineering & Quality Senior Software Engineer , Full ... Fitch Solutions is currently seeking a Senior AI Engineer , Associate ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T21:51:32+00:00",
+      "fetched_at": "2026-12-17T03:35:25.120718+00:00"
+    },
+    {
+      "id": "2d5c25a8cbed",
+      "title": "Senior Full Stack Software Engineer at Ford Motor Company",
+      "company": "Ford Motor Company",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.careers.ford.com/en/job/dearborn/senior-full-stack-software-engineer/48560/104694241360",
+      "source": "Other",
+      "description": "Senior Full Stack Software Engineer . Job ID: 75194. Location: Dearborn, Michigan. Category: Enterprise Technology. Apply Now. Jump To: Overview ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T21:09:31+00:00",
+      "fetched_at": "2026-12-17T03:35:25.120843+00:00"
+    },
+    {
+      "id": "589ce8852a26",
+      "title": "Software Engineer - Internship | Jobs at Relu - Personio",
+      "company": "Relu",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://relu.jobs.personio.com/job/2875559?language=en",
+      "source": "Other",
+      "description": "Software Engineer - Internship. Leuven. Full-time. Intern / Student. Apply for this job. Your mission. Are you passionate about technology with a ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T21:06:39+00:00",
+      "fetched_at": "2026-12-17T03:35:25.120929+00:00"
+    },
+    {
+      "id": "c050669259d3",
+      "title": "Software Engineer , Observability - Rippling",
+      "company": "Rippling",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://ats.rippling.com/expo/jobs/4a8c4434-b48e-4811-aee6-31bf960e5c7f",
+      "source": "Other",
+      "description": "Software Engineer , Observability. Expo is agentic mobile infrastructure for building, shipping, and running native apps for iOS, Android, and the web ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T21:01:07+00:00",
+      "fetched_at": "2026-12-17T03:35:25.121032+00:00"
+    },
+    {
+      "id": "d8b520be1152",
+      "title": "Principal Software Engineer , Dublin | Fidelity Investments Ireland",
+      "company": "Fidelity Investments Ireland",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.fidelity.com/ie/jobs/2138409/principal-software-engineer/",
+      "source": "Other",
+      "description": "Similar Jobs. Principal, Full Stack Engineer - Tech Lead ... Senior Software Engineer . Save Saved. Technology Published: Oct 26; Galway. Details ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T20:58:52+00:00",
+      "fetched_at": "2026-12-17T03:35:25.121137+00:00"
+    },
+    {
+      "id": "d256f9f3c320",
+      "title": "AI Engineer Job Details | CTS Corporation",
+      "company": "CTS Corporation",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.ctscorp.com/job/Lisle-AI-Engineer-IL-60532/1458984000/",
+      "source": "Other",
+      "description": "The AI Engineer is a hands-on member of the AI & Business Applications team who designs, builds, and supports practical AI solutions on the ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T20:57:33+00:00",
+      "fetched_at": "2026-12-17T03:35:25.121247+00:00"
+    },
+    {
+      "id": "662848f96f17",
+      "title": "Senior Software Engineer , CHARLOTTE, North Carolina / IRVING, Texas | Wells Fargo",
+      "company": "Wells Fargo",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.wellsfargojobs.com/en/jobs/r-591544/senior-software-engineer/",
+      "source": "Other",
+      "description": "About this role: Wells Fargo is seeking a Senior Software Engineer in our Equipment Finance Originations Group as part of Commercial, ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T20:55:24+00:00",
+      "fetched_at": "2026-12-17T03:35:25.121349+00:00"
+    },
+    {
+      "id": "3a4c5c1909ee",
+      "title": "Software Engineer | Careers - AvePoint",
+      "company": "Careers - AvePoint",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.avepoint.com/careers/job-detail?gh_jid=8488404",
+      "source": "Other",
+      "description": "Software Engineer . Singapore. Technical Support Engineer. Singapore. Data Engineer . Singapore. Ready to see AvePoint in action? Experience the power ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T20:47:17+00:00",
+      "fetched_at": "2026-12-17T03:35:25.121442+00:00"
+    },
+    {
+      "id": "e94f252fbfef",
+      "title": "Sr. Data Engineer Job Details | Belden Inc",
+      "company": "Belden Inc",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.belden.com/job/Carmel-Sr_-Data-Engineer-IN-46032/1458805400/",
+      "source": "Other",
+      "description": "Sr. Data Engineer \u00b7 Design, build and operate batch and streaming pipelines (ELT/ETL) that move data from enterprise sources into the data platform.",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T20:44:13+00:00",
+      "fetched_at": "2026-12-17T03:35:25.121548+00:00"
+    },
+    {
+      "id": "bebd2e06763f",
+      "title": "Machine Learning Engineer (Chicago) Job Details - Fitch Group",
+      "company": "Fitch Group",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.fitch.group/job/Chicago-Machine-Learning-Engineer-%28Chicago%29-IL-60290/1466494033/",
+      "source": "Other",
+      "description": "Chicago Machine Learning Engineer (Chicago) - IL, 60290. ... Work experience as a ML or AI engineer (1+ years); Prior experience ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T20:38:55+00:00",
+      "fetched_at": "2026-12-17T03:35:25.121676+00:00"
+    },
+    {
+      "id": "4298ff85b647",
+      "title": "QA - AI Software Engineer | Careers - Dassault Syst\u00e8mes",
+      "company": "Careers - Dassault Syst\u00e8mes",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.3ds.com/careers/jobs/qa-ai-software-engineer-550655",
+      "source": "Other",
+      "description": "Role Description & Responsibilities We are looking for an AI Software Engineer in Quality Assurance who builds and maintains automated test suites ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T20:19:40+00:00",
+      "fetched_at": "2026-12-17T03:35:25.121781+00:00"
+    },
+    {
+      "id": "b5427566675a",
+      "title": "Sr Full-Stack AI Engineer - Myworkdayjobs.com",
+      "company": "Evolent",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://evolent.wd1.myworkdayjobs.com/en-US/External/job/Sr-Full-Stack-AI-Engineer_JR-916888",
+      "source": "Workday",
+      "description": "Join Evolent for the mission. Stay for the culture. What You'll Be Doing: Position Summary. The Senior Full-Stack AI Engineer , Evals Infrastructure ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T19:58:23+00:00",
+      "fetched_at": "2026-12-17T03:35:25.121849+00:00"
+    },
     {
       "id": "59281810b858",
       "title": "Software Engineer - Myworkdayjobs.com",
@@ -51,6 +337,36 @@
       "fetched_at": "2026-12-16T20:26:42.688547+00:00"
     },
     {
+      "id": "8345377fcfe9",
+      "title": "Job Application for Senior Data Engineer at Motive - Greenhouse",
+      "company": "Gomotive",
+      "role": "Data Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8980059002",
+      "source": "Greenhouse",
+      "description": "Senior Data Engineer . United States - Remote. Apply. Who we are: Motive empowers the people who run physical operations with tools to make their work ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T19:39:16+00:00",
+      "fetched_at": "2026-12-17T03:35:25.121984+00:00"
+    },
+    {
+      "id": "dbfb08a00e6d",
+      "title": "Software Engineer , Distribution Platform - Remote, Oregon, United States - Upstart",
+      "company": "Remote, Oregon, United States - Upstart",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.upstart.com/jobs/software-engineer-distribution-platform-remote-oregon-united-states",
+      "source": "Other",
+      "description": "Software Engineer , Distribution Platform. Software Engineer ... Similar Jobs. Software Engineer , Lifecycle \u00b7 Senior Software Engineer , Lifecycle ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T19:35:13+00:00",
+      "fetched_at": "2026-12-17T03:35:25.241656+00:00"
+    },
+    {
       "id": "faf94d6639d9",
       "title": "Job Application for Senior Software Engineer , AI at RapidSOS - Greenhouse",
       "company": "Rapidsos",
@@ -64,6 +380,21 @@
       "date": "2026-12-16",
       "timestamp": "2026-12-16T19:21:11+00:00",
       "fetched_at": "2026-12-16T20:26:42.689518+00:00"
+    },
+    {
+      "id": "f96aa38f4978",
+      "title": "Ai Engineer - Las Vegas - MGM Resorts Careers",
+      "company": "Las Vegas - MGM Resorts Careers",
+      "role": "AI Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.mgmresorts.com/jobs/282323/ai-engineer/",
+      "source": "Other",
+      "description": "As an AI Engineer at MGM, you will build practical AI agents, intelligent workflows, and reusable integrations that optimize enterprise operations and ...",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T19:18:24+00:00",
+      "fetched_at": "2026-12-17T03:35:25.241817+00:00"
     },
     {
       "id": "1353d02fd353",
