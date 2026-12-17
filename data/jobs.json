@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-17T17:21:21.774010+00:00",
-  "total_jobs": 14988,
+  "last_updated": "2026-12-17T23:10:54.064892+00:00",
+  "total_jobs": 15006,
   "stats": {
-    "total_companies": 6464,
+    "total_companies": 6471,
     "total_roles": 188,
     "regions": {
-      "India": 9810,
-      "Philippines": 3241,
-      "Remote": 1876,
+      "India": 9822,
+      "Philippines": 3244,
+      "Remote": 1879,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11730,
-      "Greenhouse": 736,
-      "Workday": 612,
+      "Other": 11742,
+      "Greenhouse": 739,
+      "Workday": 613,
       "LinkedIn": 588,
-      "Ashby": 512,
+      "Ashby": 514,
       "iCIMS": 186,
       "Breezy": 141,
       "Lever": 109,
@@ -36,6 +36,186 @@
   },
   "jobs": [
     {
+      "id": "78e3a1446aee",
+      "title": "Software Engineer 1 - Hanover, Maryland, United States - Amentum careers",
+      "company": "Hanover, Maryland, United States - Amentum careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.amentumcareers.com/jobs/software-engineer-1-hanover-maryland-united-states-bb988613-bcf9-4361-a888-8d2edd3f55d8",
+      "source": "Other",
+      "description": "Software Engineer 1 \u00b7 Assist in developing, troubleshooting, testing, and maintaining software applications supporting cyber training environments.",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T21:43:05+00:00",
+      "fetched_at": "2026-12-17T23:10:53.841720+00:00"
+    },
+    {
+      "id": "ad6317596091",
+      "title": "Senior Machine Learning Engineer - FanDuel Careers",
+      "company": "FanDuel Careers",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.fanduel.careers/jobs/fanduel/senior-machine-learning-engineer/?gh_jid=8488247",
+      "source": "Other",
+      "description": "THE POSITION Our roster has an opening with your name on it We are looking for a Senior Applied AI Engineer ... Senior Machine Learning Engineer .",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T20:10:04+00:00",
+      "fetched_at": "2026-12-17T23:10:53.995718+00:00"
+    },
+    {
+      "id": "17a7d14114e3",
+      "title": "Job Application for Software Engineer at Starburst - Greenhouse",
+      "company": "Starburst",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://job-boards.greenhouse.io/starburst/jobs/5513586008",
+      "source": "Greenhouse",
+      "description": "Software Engineer . Boston, MA. Apply. About Starburst. Starburst ... As a backend engineer , you'll work with Trino's original creators and ...",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T19:21:53+00:00",
+      "fetched_at": "2026-12-17T23:10:53.841858+00:00"
+    },
+    {
+      "id": "9a24533028ba",
+      "title": "Staff Software Engineer , Austin, Texas plus 1 location | General Motors Careers",
+      "company": "General Motors Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://search-careers.gm.com/en/jobs/jr-202625951/staff-software-engineer/",
+      "source": "Other",
+      "description": "... software engineer first; Data Privacy knowledge is valuable, but ... Principal Platform Engineer , Cloud Platform. H0A0504 Test3 RGB Def 1 (2) ...",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T19:03:24+00:00",
+      "fetched_at": "2026-12-17T23:10:53.996013+00:00"
+    },
+    {
+      "id": "fb48eacfd809",
+      "title": "Software Engineer Intern @ Handshake - Jobs",
+      "company": "Handshake",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774",
+      "source": "Ashby",
+      "description": "Software Engineer Intern. Location. San Francisco, CA. Employment Type. Full time. Department. Careers. Compensation. $49 per hour. See More. Overview ...",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T18:45:12+00:00",
+      "fetched_at": "2026-12-17T23:10:53.841990+00:00"
+    },
+    {
+      "id": "917558f4572c",
+      "title": "Senior Software Engineer - League of Legends | Riot Games",
+      "company": "League of Legends | Riot Games",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.riotgames.com/en/work-with-us/job/8498733/senior-software-engineer-league-of-legends-dublin-ireland",
+      "source": "Other",
+      "description": "Senior Software Engineer - League of Legends. Dublin, Ireland. Job Id: REQ-0010618. As a Software Engineer on the League of Legends Dublin team you ...",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T18:36:56+00:00",
+      "fetched_at": "2026-12-17T23:10:53.842232+00:00"
+    },
+    {
+      "id": "df93c2fc7148",
+      "title": "Senior Software Engineer @ Lambda - Jobs",
+      "company": "Lambda",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/Lambda/56d8d1f1-d247-41b3-93e0-359160ef2ed2",
+      "source": "Ashby",
+      "description": "... Senior Software Engineer , you work with other engineers on complex projects that need coordination across services. You start from product ...",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T18:33:10+00:00",
+      "fetched_at": "2026-12-17T23:10:53.842334+00:00"
+    },
+    {
+      "id": "74b496b8df00",
+      "title": "Full Stack Engineer in Bangalore, Karn\u0101taka, India | Design at Adobe",
+      "company": "Adobe",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.adobe.com/us/en/job/R174197/Full-Stack-Engineer",
+      "source": "Other",
+      "description": "Apply for Full Stack Engineer job with Adobe in Bangalore, Karn\u0101taka, India. Design at Adobe.",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T17:54:11+00:00",
+      "fetched_at": "2026-12-17T23:10:53.842492+00:00"
+    },
+    {
+      "id": "48e83df4d42d",
+      "title": "Job Application for Sr. ML Engineer at PayNearMe, Inc. - Greenhouse",
+      "company": "Paynearmeinc",
+      "role": "ML Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://job-boards.greenhouse.io/paynearmeinc/jobs/4554549009",
+      "source": "Greenhouse",
+      "description": "Sr. ML Engineer . United States. Apply. Company Description. At PayNearMe ... As a Senior Machine Learning Engineer on the Analytical AI & Data ...",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T17:46:52+00:00",
+      "fetched_at": "2026-12-17T23:10:53.996331+00:00"
+    },
+    {
+      "id": "e1e61be7d29d",
+      "title": "Senior Software Engineer \u2013 ML Distributed Training Platform - Virtasant Careers",
+      "company": "Virtasant Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://virtasant.teamtailor.com/jobs/8899322-senior-software-engineer-ml-distributed-training-platform",
+      "source": "Other",
+      "description": "Senior Software Engineer \u2013 ML Distributed Training Platform. Type: Remote | Brazil, Mexico Coverage: Pacific Hours (8:00 AM \u2013 5:00 PM PST) ...",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T17:35:19+00:00",
+      "fetched_at": "2026-12-17T23:10:53.842743+00:00"
+    },
+    {
+      "id": "03d5c84c27e5",
+      "title": "Staff Software Engineer , Native Mobile (iOS/Android), Remote - USA - Coinbase",
+      "company": "USA - Coinbase",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.coinbase.com/careers/positions/8314303",
+      "source": "Other",
+      "description": "Staff Software Engineer , Native Mobile (iOS/Android). Remote - USAJob ID#: P78277. Apply now. \udb81\udf72. Ready to do the most impactful work of your career ...",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T17:28:56+00:00",
+      "fetched_at": "2026-12-17T23:10:53.996601+00:00"
+    },
+    {
+      "id": "a7d3442590ef",
+      "title": "D&A Data Engineer in Costa Mesa, California, 92626 | Technology at AAA Careers",
+      "company": "AAA Careers",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.ace.aaa.com/us/en/job/JR202640964/D-A-Data-Engineer",
+      "source": "Other",
+      "description": "As our Data Engineer , you will function as a consultant between our technology unit and other business units to understand their challenges. You'll ...",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T17:22:31+00:00",
+      "fetched_at": "2026-12-17T23:10:53.842910+00:00"
+    },
+    {
       "id": "535199ed500f",
       "title": "Software Engineer - AI Platform Engineering Job Details - Dominion Energy Careers",
       "company": "Software Engineer",
@@ -49,6 +229,36 @@
       "date": "2026-12-17",
       "timestamp": "2026-12-17T16:56:59+00:00",
       "fetched_at": "2026-12-17T17:21:21.631204+00:00"
+    },
+    {
+      "id": "1e1f29106ec3",
+      "title": "Senior Software Engineer , Applications (Remote) - Greenhouse",
+      "company": "Fanaticscollectibles",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4546642009",
+      "source": "Greenhouse",
+      "description": "Senior Software Engineer , Applications (Remote). Dallas, TX, United States; Los Angeles, CA, United States; Seattle, WA, United States; Weston, FL ...",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T16:36:42+00:00",
+      "fetched_at": "2026-12-17T23:10:53.997054+00:00"
+    },
+    {
+      "id": "9a03176ac939",
+      "title": "Software Engineer I - Myworkdayjobs.com",
+      "company": "Nordsonhcm",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/Software-Engineer-I_REQ54101",
+      "source": "Workday",
+      "description": "Software Engineer I ... Nordson Electronics Solutions, a global leader in assembly and advanced packaging stage solutions, is seeking an experienced and ...",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T16:15:21+00:00",
+      "fetched_at": "2026-12-17T23:10:53.843231+00:00"
     },
     {
       "id": "91a371884776",
@@ -66,6 +276,21 @@
       "fetched_at": "2026-12-17T17:21:21.631380+00:00"
     },
     {
+      "id": "2e616eb5b540",
+      "title": "Software Engineer in Bengaluru, Karn\u0101taka, India, 560066 - GE HealthCare Careers",
+      "company": "GE HealthCare Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.gehealthcare.com/global/en/job/R4050989/Software-Engineer",
+      "source": "Other",
+      "description": "Apply for Software Engineer job with GE HealthCare in Bengaluru, Karn\u0101taka, India, 560066. Engineering / Technology at GE HealthCare.",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T15:59:46+00:00",
+      "fetched_at": "2026-12-17T23:10:53.843505+00:00"
+    },
+    {
       "id": "d4f225b102da",
       "title": "Software Engineer III, AI/ML GenAI - Careers - Google",
       "company": "Careers - Google",
@@ -79,6 +304,51 @@
       "date": "2026-12-17",
       "timestamp": "2026-12-17T15:58:07+00:00",
       "fetched_at": "2026-12-17T17:21:21.631824+00:00"
+    },
+    {
+      "id": "a009097c38fe",
+      "title": "Data Engineer - Mortgage Data & Integrations - Bloomington, MN",
+      "company": "Mortgage Data & Integrations - Bloomington, MN",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://invictus-verus.pinpointhq.com/en/postings/bbe69a38-a673-4f7e-84a6-7dbf9491af14",
+      "source": "Other",
+      "description": "Join Invictus Capital Partners / Verus Mortgage Capital in Information Technology, Bloomington, MN as a Data Engineer - Mortgage Data ...",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T15:26:13+00:00",
+      "fetched_at": "2026-12-17T23:10:53.843947+00:00"
+    },
+    {
+      "id": "e06be4c97715",
+      "title": "Senior Software Engineer - AI Platforms | DRW",
+      "company": "AI Platforms | DRW",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://drw.com/work-at-drw/listings/senior-software-engineer-ai-platforms-3542670",
+      "source": "Other",
+      "description": "Senior Software Engineer - AI Platforms \u00b7 Strong backend programming experience, specifically in Go and/or Python. \u00b7 Hands-on experience with API design ...",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T15:21:46+00:00",
+      "fetched_at": "2026-12-17T23:10:53.844141+00:00"
+    },
+    {
+      "id": "acc1061a4090",
+      "title": "Software Engineer II - RWE I Find Jobs",
+      "company": "RWE I Find Jobs",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.rwe.com/RWE/job/Austin-Software-Engineer-II-TX-78701/1467028133/",
+      "source": "Other",
+      "description": "The Software Engineer II drives development of medium to complex features within the Smart Data Pipeline (SDP) platform \u2013 a cloud-based, Azure-hosted ...",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T15:19:04+00:00",
+      "fetched_at": "2026-12-17T23:10:53.844311+00:00"
     },
     {
       "id": "90448f109c25",
