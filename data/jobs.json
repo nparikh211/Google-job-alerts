@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-17T23:10:54.064892+00:00",
-  "total_jobs": 15006,
+  "last_updated": "2026-12-18T02:49:44.037148+00:00",
+  "total_jobs": 15008,
   "stats": {
-    "total_companies": 6471,
+    "total_companies": 6472,
     "total_roles": 188,
     "regions": {
-      "India": 9822,
+      "India": 9824,
       "Philippines": 3244,
       "Remote": 1879,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11742,
+      "Other": 11744,
       "Greenhouse": 739,
       "Workday": 613,
       "LinkedIn": 588,
@@ -36,6 +36,21 @@
   },
   "jobs": [
     {
+      "id": "6601881a52f3",
+      "title": "Senior Software Engineer , AI Enablement | Dow Jones",
+      "company": "Dow Jones",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://dowjones.jobs/dublin-irl/senior-software-engineer-ai-enablement/678479BBB6404C079AEBFEB92C5B06D0/job/",
+      "source": "Other",
+      "description": "Senior Software Engineer , AI Enablement. Dublin, IRL. Company: Dow Jones; Job ID: 57047; Job Category: Software Product Engineering; Business Area ...",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T22:31:34+00:00",
+      "fetched_at": "2026-12-18T02:49:43.862213+00:00"
+    },
+    {
       "id": "78e3a1446aee",
       "title": "Software Engineer 1 - Hanover, Maryland, United States - Amentum careers",
       "company": "Hanover, Maryland, United States - Amentum careers",
@@ -49,6 +64,21 @@
       "date": "2026-12-17",
       "timestamp": "2026-12-17T21:43:05+00:00",
       "fetched_at": "2026-12-17T23:10:53.841720+00:00"
+    },
+    {
+      "id": "ebaab1c9edb9",
+      "title": "Senior Full Stack Engineer - Java, Spring Boot, Kafka, Oracle - Fidelity Careers",
+      "company": "Java, Spring Boot, Kafka, Oracle - Fidelity Careers",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.fidelity.com/en/jobs/2137180/senior-full-stack-engineer-java-spring-boot-kafka-oracle/",
+      "source": "Other",
+      "description": "Senior Full Stack Engineer - Java, Spring Boot, Kafka, Oracle ... The FFIO Technology team is seeking a highly motivated Senior Software Engineer to ...",
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T21:22:40+00:00",
+      "fetched_at": "2026-12-18T02:49:43.862612+00:00"
     },
     {
       "id": "ad6317596091",
