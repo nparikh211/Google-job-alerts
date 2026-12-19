@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-12-19T16:05:16.064851+00:00",
-  "total_jobs": 15098,
+  "last_updated": "2026-12-19T22:36:35.700110+00:00",
+  "total_jobs": 15114,
   "stats": {
-    "total_companies": 6509,
+    "total_companies": 6518,
     "total_roles": 188,
     "regions": {
-      "India": 9883,
-      "Philippines": 3268,
-      "Remote": 1886,
+      "India": 9893,
+      "Philippines": 3272,
+      "Remote": 1889,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11823,
-      "Greenhouse": 739,
+      "Other": 11834,
+      "Greenhouse": 740,
       "Workday": 615,
-      "LinkedIn": 588,
-      "Ashby": 518,
+      "LinkedIn": 589,
+      "Ashby": 520,
       "iCIMS": 186,
       "Breezy": 141,
       "Lever": 110,
       "Workable": 109,
       "SmartRecruiters": 104,
-      "Indeed": 84,
+      "Indeed": 85,
       "WeWorkRemotely": 20,
       "Recruitee": 19,
       "Jobvite": 14,
@@ -36,6 +36,141 @@
   },
   "jobs": [
     {
+      "id": "78fa889ece77",
+      "title": "Software Engineer , New Grad at Hedge | Y Combinator",
+      "company": "Hedge",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.ycombinator.com/companies/hedge/jobs/3vyrsTr-software-engineer-new-grad",
+      "source": "Other",
+      "description": "Senior Site Reliability Engineer , Security \u00b7 Pasito \u00b7 Fullstack Engineer \u00b7 Blacksmith \u00b7 Staff Systems Engineer \u00b7 Solve ...",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T21:21:21+00:00",
+      "fetched_at": "2026-12-19T22:36:35.651277+00:00"
+    },
+    {
+      "id": "b4c11e288858",
+      "title": "Software AI Engineer - Backend Infrastructure | ENOVIA | Careers - Dassault Syst\u00e8mes",
+      "company": "Backend Infrastructure | ENOVIA | Careers - Dassault Syst\u00e8mes",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.3ds.com/careers/jobs/software-ai-engineer-backend-infrastructure-enovia-551194",
+      "source": "Other",
+      "description": "Role & ResponsibilitiesDassault Syst\u00e8mes is seeking a hands-on modern C++ and Python Software AI Engineer who understands modern GenAI / LLMs and ...",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T20:04:56+00:00",
+      "fetched_at": "2026-12-19T22:36:35.543826+00:00"
+    },
+    {
+      "id": "54c1f96162a2",
+      "title": "Senior Software Engineer @ Snyk - Jobs",
+      "company": "Snyk",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/snyk/1eb4c7e5-b289-4990-8d89-963d0a1dd1c9",
+      "source": "Ashby",
+      "description": "... Senior Software Engineer on the Identity & Tenancy team, you will take on complex, ambiguous problems end to end: design the solution, build it ...",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T19:30:23+00:00",
+      "fetched_at": "2026-12-19T22:36:35.543921+00:00"
+    },
+    {
+      "id": "535630edd7e8",
+      "title": "Software Engineer , New Grad @ Hedge Specialty - Jobs",
+      "company": "Hedge",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc",
+      "source": "Ashby",
+      "description": "Software Engineer , New Grad. Location. San Francisco - In Office. Employment Type. Full time. Location Type. On-site. Department. Engineering ...",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T18:19:07+00:00",
+      "fetched_at": "2026-12-19T22:36:35.543991+00:00"
+    },
+    {
+      "id": "74e661966ca3",
+      "title": "Staff Backend Engineer in Remote, Maine, United States of America - WEX Careers",
+      "company": "WEX Careers",
+      "role": "Backend Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.wexinc.com/us/en/job/R21769/Staff-Backend-Engineer",
+      "source": "Other",
+      "description": "Apply Now Senior Software Engineer \u00b7 Senior Full Stack Engineer - Mobility Engineering ... Staff Data Platform Engineer . Category Product Development ...",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T18:13:52+00:00",
+      "fetched_at": "2026-12-19T22:36:35.544093+00:00"
+    },
+    {
+      "id": "feb839082841",
+      "title": "Software Engineer - vForce VMS at VAST Data - Comeet",
+      "company": "VAST Data",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.comeet.com/jobs/vastdata/43.001/software-engineer---vforce-vms/C1.77F",
+      "source": "Other",
+      "description": "Software Engineer - vForce VMS. Engineering; RTP, North Carolina; Entry-level; Full-time. Description. About VAST Data: VAST Data is defining an ...",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T16:20:00+00:00",
+      "fetched_at": "2026-12-19T22:36:35.544198+00:00"
+    },
+    {
+      "id": "8de3be8ea854",
+      "title": "Senior Software Engineer - HigherEdJobs",
+      "company": "HigherEdJobs",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.higheredjobs.com/state/details.cfm?JobCode=179647334&Title=Senior%20Software%20Engineer",
+      "source": "Other",
+      "description": "Job Description Summary: The Senior Software Engineer serves as a technical leader and Subject Matter Expert (SME) in the design, development, ...",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T15:40:17+00:00",
+      "fetched_at": "2026-12-19T22:36:35.544388+00:00"
+    },
+    {
+      "id": "060d88938b24",
+      "title": "Full Stack Software Engineer - $25k Sign on Bonus Jobs and Careers at Leidos in Columbia",
+      "company": "Leidos in Columbia",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.leidos.com/job/columbia/principal-full-stack-software-engineer-25k-sign-on-bonus/46819/104787301744",
+      "source": "Other",
+      "description": "Enjoy a career with Leidos, a tech leader serving smarter innovations. Learn about the Principal Full Stack Software Engineer - $25k Sign on Bonus ...",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T15:37:02+00:00",
+      "fetched_at": "2026-12-19T22:36:35.544532+00:00"
+    },
+    {
+      "id": "b99d0db8ab7b",
+      "title": "Software Engineer (Aircraft Systems) \u2013 TRU Simulation - Textron's careers",
+      "company": "Textron's careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.textron.com/lutz-fl/software-engineer-aircraft-systems-tru-simulation/6FD7C3B085AE4B1E9EFEAB7C6BA89624/job/",
+      "source": "Other",
+      "description": "Software Engineer (Aircraft Systems) \u2013 TRU Simulation. Textron Aviation has been inspiring the journey of flight for nine decades through the ...",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T14:03:20+00:00",
+      "fetched_at": "2026-12-19T22:36:35.544739+00:00"
+    },
+    {
       "id": "a9412e290d4e",
       "title": "Senior Software Engineer , Full-Stack, Equity Derivatives Trade Capture and Lifecycle ... - Wells Fargo",
       "company": "Stack, Equity Derivatives Trade Capture and Lifecycle ... - Wells Fargo",
@@ -49,6 +184,22 @@
       "date": "2026-12-19",
       "timestamp": "2026-12-19T14:02:38+00:00",
       "fetched_at": "2026-12-19T16:05:15.922388+00:00"
+    },
+    {
+      "id": "d0bf5b240051",
+      "title": "Lead Software Engineer Remote Nationwide or Office-Based in MN/DC",
+      "company": "Based in MN/DC",
+      "role": "Software Engineer",
+      "regions": [
+        "India",
+        "Remote"
+      ],
+      "link": "https://careers.unitedhealthgroup.com/job/minnetonka/lead-software-engineer-remote-nationwide-or-office-based-in-mn-dc/34088/104768684416",
+      "source": "Other",
+      "description": "Share this job \u00b7 Optum Tech is a global leader in health care innovation. \u00b7 As a Lead Software Engineer within Optum Tech UHC Technology - UHC ...",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T13:50:08+00:00",
+      "fetched_at": "2026-12-19T22:36:35.545174+00:00"
     },
     {
       "id": "177246c6b912",
@@ -66,6 +217,21 @@
       "fetched_at": "2026-12-19T16:05:15.922511+00:00"
     },
     {
+      "id": "ee0cb72c6123",
+      "title": "Software Engineer in Austin, Texas, United States of America - Cisco Careers",
+      "company": "Cisco Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2032797EXTERNALENGLOBAL/Software-Engineer",
+      "source": "Other",
+      "description": "Apply for Software Engineer job with Cisco in Austin, Texas, United States of America. Product and Engineering at Cisco.",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T12:43:07+00:00",
+      "fetched_at": "2026-12-19T22:36:35.652498+00:00"
+    },
+    {
       "id": "f6ff7280691f",
       "title": "Senior Platform Engineer - Careers at Veeam",
       "company": "Veeam",
@@ -81,6 +247,66 @@
       "fetched_at": "2026-12-19T16:05:15.922615+00:00"
     },
     {
+      "id": "f1db0132ba0a",
+      "title": "Senior, Software Engineer (Replenishment) - Walmart Careers",
+      "company": "Walmart Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.walmart.com/us/en/jobs/R-2707194",
+      "source": "Other",
+      "description": "Senior, Software Engineer (Replenishment). 701 Excellence Dr Bentonville, AR 72716-0000. R-2707194. Loading map... $90,000 - $180,000/yr. Regular ...",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T12:22:29+00:00",
+      "fetched_at": "2026-12-19T22:36:35.652593+00:00"
+    },
+    {
+      "id": "153e3af9fd33",
+      "title": "Job Application for Software Engineer - Full Stack at Andesite - Greenhouse",
+      "company": "Andesite",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://job-boards.greenhouse.io/andesite/jobs/5331449007",
+      "source": "Greenhouse",
+      "description": "Software Engineer - Full Stack. Remote (USA). Apply. About Andesite ... As a full stack engineer , you will be responsible for developing our ...",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T12:13:46+00:00",
+      "fetched_at": "2026-12-19T22:36:35.545522+00:00"
+    },
+    {
+      "id": "7d9180182894",
+      "title": "Internship, Software Engineer , Vehicle UI Development (Summer 2027) - Tesla",
+      "company": "Tesla",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.tesla.com/careers/search/job/internship-software-engineer-vehicle-ui-development-summer-2027-283995",
+      "source": "Other",
+      "description": "Apply for the Internship, Software Engineer , Vehicle UI Development (Summer 2027) position in PALO ALTO, California.",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T11:33:44+00:00",
+      "fetched_at": "2026-12-19T22:36:35.545695+00:00"
+    },
+    {
+      "id": "afe8a4bd4bb3",
+      "title": "Principal Generative AI Engineer at TheCorporate \u2014 San Diego, CA | LinkedIn Jobs",
+      "company": "TheCorporate \u2014 San Diego, CA",
+      "role": "AI Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.linkedin.com/jobs/view/principal-generative-ai-engineer-at-thecorporate-4502979909",
+      "source": "LinkedIn",
+      "description": "Principal Software Engineer , AI Engineering. Hologic, Inc. San Diego, CA ... Machine Learning Engineer , Applied AI. Firestorm. San Diego, CA ...",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T11:11:04+00:00",
+      "fetched_at": "2026-12-19T22:36:35.653013+00:00"
+    },
+    {
       "id": "e79510f47d70",
       "title": "Senior Software Engineer , Worldwide Amazon Stores Finance Technology - Job ID",
       "company": "Job ID",
@@ -94,6 +320,21 @@
       "date": "2026-12-19",
       "timestamp": "2026-12-19T10:02:59+00:00",
       "fetched_at": "2026-12-19T16:05:15.922958+00:00"
+    },
+    {
+      "id": "226b5946fc59",
+      "title": "Senior Software Engineer - McLean, VA 22102 - Indeed.com",
+      "company": "McLean, VA 22102 - Indeed.com",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/viewjob?jk=93053bf291af11f4&from=vjs&tk=1ka68uqd3g1au800&viewtype=embedded&xkcb=SoDn67M2aGZ0gQSA8p0cbzkdCdPP&continueUrl=%2Fjobs%3Fq%3Dmainframe%2Bdeveloper",
+      "source": "Indeed",
+      "description": "Apply for the Senior Software Engineer job in McLean, VA! Learn more about the job description, salary, and job details to see if you qualify on ...",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T09:35:57+00:00",
+      "fetched_at": "2026-12-19T22:36:35.546213+00:00"
     },
     {
       "id": "ccd088f57ea8",
