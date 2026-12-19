@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-18T23:11:16.758999+00:00",
-  "total_jobs": 15065,
+  "last_updated": "2026-12-19T02:46:20.243024+00:00",
+  "total_jobs": 15077,
   "stats": {
-    "total_companies": 6494,
+    "total_companies": 6499,
     "total_roles": 188,
     "regions": {
-      "India": 9859,
-      "Philippines": 3260,
+      "India": 9865,
+      "Philippines": 3266,
       "Remote": 1885,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11791,
+      "Other": 11802,
       "Greenhouse": 739,
       "Workday": 615,
       "LinkedIn": 588,
-      "Ashby": 517,
+      "Ashby": 518,
       "iCIMS": 186,
       "Breezy": 141,
       "Lever": 110,
@@ -31,10 +31,70 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-18"
+      "latest": "2026-12-19"
     }
   },
   "jobs": [
+    {
+      "id": "17f8fbde7c8d",
+      "title": "Software Engineer at Jack Henry & Associates, Inc - Careers",
+      "company": "Jack Henry & Associates, Inc",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.jackhenry.com/job/monett/software-engineer/42859/104771172128",
+      "source": "Other",
+      "description": "Software Engineer . Location: Monett, Missouri; Allen, Texas; Birmingham, Alabama; Cedar Falls, Iowa; Charlotte, North Carolina; Louisville ...",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T01:59:09+00:00",
+      "fetched_at": "2026-12-19T02:46:20.193637+00:00"
+    },
+    {
+      "id": "51b712dd6acc",
+      "title": "Software Engineer II, San Francisco, United States",
+      "company": "Unknown Company",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.uber.com/en/jobs/306828/",
+      "source": "Other",
+      "description": "and team Engineering at Uber means building for real-world impact under real-world constraints. As a Software Engineer on Eats for Business, ...",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T00:14:46+00:00",
+      "fetched_at": "2026-12-19T02:46:20.193716+00:00"
+    },
+    {
+      "id": "82f0887d7049",
+      "title": "Data Engineer in CINCINNATI, Ohio, United States of America - P&G Careers",
+      "company": "P&G Careers",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.pgcareers.com/de/en/job/R000165031/Data-Engineer",
+      "source": "Other",
+      "description": "Data Engineer . Apply Now. Back to search results. Previous job Next job ... Senior Software Engineer - AI Acceleration. Location CINCINNATI, Ohio ...",
+      "date": "2026-12-18",
+      "timestamp": "2026-12-18T23:19:11+00:00",
+      "fetched_at": "2026-12-19T02:46:20.027564+00:00"
+    },
+    {
+      "id": "c8be785f5ae4",
+      "title": "Senior Software Engineer - MODA - STARLIMS Corporation - Career Page",
+      "company": "MODA - STARLIMS Corporation - Career Page",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://starlims.applytojob.com/apply/B1Qkg9b8mv/Senior-Software-Engineer-MODA",
+      "source": "Other",
+      "description": "Senior Software Engineer - MODA ... Pharmaceutical manufacturers release batches and keep cleanrooms in control using our manufacturing execution and ...",
+      "date": "2026-12-18",
+      "timestamp": "2026-12-18T22:12:18+00:00",
+      "fetched_at": "2026-12-19T02:46:20.027709+00:00"
+    },
     {
       "id": "04991c15ef53",
       "title": "Senior Software Engineer - Dayton, OH, Ohio, United States",
@@ -66,6 +126,21 @@
       "fetched_at": "2026-12-18T23:11:16.604291+00:00"
     },
     {
+      "id": "6a8fa48b1668",
+      "title": "AI Data Engineer job - Experis USA - 421706",
+      "company": "Experis USA - 421706",
+      "role": "Data Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.experis.com/en/job/421706/ai-data-engineer-",
+      "source": "Other",
+      "description": "AI Data Engineer \u00b7 Develop, maintain, and optimize Python pipelines for data ingestion, OCR processing, text extraction, cleaning, normalization, and ...",
+      "date": "2026-12-18",
+      "timestamp": "2026-12-18T22:06:01+00:00",
+      "fetched_at": "2026-12-19T02:46:20.194160+00:00"
+    },
+    {
       "id": "71ba1da3b874",
       "title": "Senior Software Engineer - LIMS Development - STARLIMS Corporation - Career Page",
       "company": "LIMS Development - STARLIMS Corporation - Career Page",
@@ -81,6 +156,21 @@
       "fetched_at": "2026-12-18T23:11:16.604487+00:00"
     },
     {
+      "id": "b41f46792a01",
+      "title": "Principal Software Engineer - Nike Careers",
+      "company": "Nike Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.nike.com/principal-software-engineer/job/R-98389",
+      "source": "Other",
+      "description": "Principal Software Engineer . Position Type: Full Time. Career area: Software Engineering. Location: 1 Bowerman Drive, Beaverton, Oregon 97005, United ...",
+      "date": "2026-12-18",
+      "timestamp": "2026-12-18T21:18:13+00:00",
+      "fetched_at": "2026-12-19T02:46:20.194357+00:00"
+    },
+    {
       "id": "86556867ab23",
       "title": "Internship, Machine Learning Software Engineer , Information Security (Summer 2027) Application",
       "company": "Unknown Company",
@@ -94,6 +184,21 @@
       "date": "2026-12-18",
       "timestamp": "2026-12-18T21:10:11+00:00",
       "fetched_at": "2026-12-18T23:11:16.604592+00:00"
+    },
+    {
+      "id": "74ef47b4a830",
+      "title": "Rillet - Senior Software Engineer , Platform - Jobs",
+      "company": "Rillet",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.ashbyhq.com/rillet/acd40feb-d62d-4b08-b368-1b8478cb042f",
+      "source": "Ashby",
+      "description": "... Senior Software Engineer on the Platform team, you'll help Rillet expand into new regions and scale the core systems and shared libraries behind ...",
+      "date": "2026-12-18",
+      "timestamp": "2026-12-18T21:01:40+00:00",
+      "fetched_at": "2026-12-19T02:46:20.194475+00:00"
     },
     {
       "id": "580e8cb5f007",
@@ -156,6 +261,21 @@
       "fetched_at": "2026-12-18T23:11:16.605231+00:00"
     },
     {
+      "id": "914653347146",
+      "title": "Full Stack Software Engineer , Dashboard - Cisco Careers",
+      "company": "Cisco Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.cisco.com/global/en/job/2026500/Full-Stack-Software-Engineer-Dashboard",
+      "source": "Other",
+      "description": "Senior Site Reliability Engineer \u2013 Observability. Available in 3 locations ... We are currently hiring a Senior Software Engineer to lead the ...",
+      "date": "2026-12-18",
+      "timestamp": "2026-12-18T19:47:25+00:00",
+      "fetched_at": "2026-12-19T02:46:20.028875+00:00"
+    },
+    {
       "id": "146e2151ad28",
       "title": "Senior Software Engineer Secrets Hub at Palo Alto Networks",
       "company": "Palo Alto Networks",
@@ -184,6 +304,51 @@
       "date": "2026-12-18",
       "timestamp": "2026-12-18T19:30:34+00:00",
       "fetched_at": "2026-12-18T23:11:16.694920+00:00"
+    },
+    {
+      "id": "bb6410c52ba2",
+      "title": "Site Reliability Engineer - GridOS - Careers at GE Vernova",
+      "company": "GE Vernova",
+      "role": "Site Reliability Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.gevernova.com/fr/site-reliability-engineer-gridos/job/R5062498",
+      "source": "Other",
+      "description": "The GridOS Site Reliability Engineer is responsible for supporting the delivery, implementation, and reliability of GridOS software solutions across ...",
+      "date": "2026-12-18",
+      "timestamp": "2026-12-18T19:28:43+00:00",
+      "fetched_at": "2026-12-19T02:46:20.195314+00:00"
+    },
+    {
+      "id": "4a18906e34e9",
+      "title": "Machine Learning Engineer - Job ID: 10631605 | AtoZ Amazon",
+      "company": "Job ID: 10631605 | AtoZ Amazon",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.amazon.jobs/en/jobs/10631605/machine-learning-engineer",
+      "source": "Other",
+      "description": "Machine Learning Engineer . Seattle, WA, USA. \u2022. Seattle, WA, USA. Full ... Senior Software Engineer , AWS Applied AI Solutions. Save job Senior ...",
+      "date": "2026-12-18",
+      "timestamp": "2026-12-18T19:28:29+00:00",
+      "fetched_at": "2026-12-19T02:46:20.029143+00:00"
+    },
+    {
+      "id": "3d495406b5d0",
+      "title": "Digital Product Configuration Management Software Engineer II - RTX Careers",
+      "company": "RTX Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.rtx.com/global/en/job/01893838/Digital-Product-Configuration-Management-Software-Engineer-II",
+      "source": "Other",
+      "description": "Digital Product Configuration Management Senior Software Engineer . Location tucson, Arizona, United States of America Category Engineering Posted ...",
+      "date": "2026-12-18",
+      "timestamp": "2026-12-18T18:55:16+00:00",
+      "fetched_at": "2026-12-19T02:46:20.029264+00:00"
     },
     {
       "id": "0356ae5565b5",
@@ -244,6 +409,21 @@
       "date": "2026-12-18",
       "timestamp": "2026-12-18T18:02:33+00:00",
       "fetched_at": "2026-12-18T23:11:16.695308+00:00"
+    },
+    {
+      "id": "9d1afc48e7cf",
+      "title": "Sr. Machine Learning Engineer - RL, AGI - Job ID: 10595531 | AtoZ Amazon",
+      "company": "RL, AGI - Job ID: 10595531 | AtoZ Amazon",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.amazon.jobs/es/jobs/10595531/sr-machine-learning-engineer-rl-agi",
+      "source": "Other",
+      "description": "As a Machine Learning Engineer on the Foundational AI (FAI) team, you will own the platform behind our RL Gyms, the environments we use to train ...",
+      "date": "2026-12-18",
+      "timestamp": "2026-12-18T17:23:10+00:00",
+      "fetched_at": "2026-12-19T02:46:20.029639+00:00"
     },
     {
       "id": "34803dd17851",
