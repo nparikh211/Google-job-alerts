@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-12-20T16:22:29.586947+00:00",
-  "total_jobs": 15155,
+  "last_updated": "2026-12-20T22:54:33.230977+00:00",
+  "total_jobs": 15167,
   "stats": {
-    "total_companies": 6535,
+    "total_companies": 6539,
     "total_roles": 189,
     "regions": {
-      "India": 9921,
-      "Philippines": 3281,
-      "Remote": 1893,
+      "India": 9929,
+      "Philippines": 3283,
+      "Remote": 1895,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11869,
-      "Greenhouse": 741,
+      "Other": 11877,
+      "Greenhouse": 742,
       "Workday": 615,
-      "LinkedIn": 591,
+      "LinkedIn": 593,
       "Ashby": 521,
       "iCIMS": 186,
       "Breezy": 141,
       "Lever": 111,
       "Workable": 109,
       "SmartRecruiters": 104,
-      "Indeed": 86,
+      "Indeed": 87,
       "WeWorkRemotely": 20,
       "Recruitee": 19,
       "Jobvite": 14,
@@ -36,6 +36,111 @@
   },
   "jobs": [
     {
+      "id": "6c7fc3a69d5c",
+      "title": "Senior Software Engineer - Calibration, Localization & Mapping at Cosmic Robotics",
+      "company": "Cosmic Robotics",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.ycombinator.com/companies/cosmic-robotics/jobs/DxBnz59-senior-software-engineer-calibration-localization-mapping",
+      "source": "Other",
+      "description": "Senior Software Engineer - Calibration, Localization, and Mapping ... AI Engineer , Post-Training & Evaluation \u00b7 AiPrise \u00b7 Engineering ...",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T21:26:13+00:00",
+      "fetched_at": "2026-12-20T22:54:33.089741+00:00"
+    },
+    {
+      "id": "8707d0756047",
+      "title": "Got an AI Engineer job after my master's. Happy to answer questions : r/csMajors - Reddit",
+      "company": "Reddit",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.reddit.com/r/csMajors/comments/1yp5u6y/got_an_ai_engineer_job_after_my_masters_happy_to/",
+      "source": "Other",
+      "description": "What kind of questions are asked by the companies for the ai engineer roles?how much of these someone interested in ai engineering should prepare: ...",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T18:32:13+00:00",
+      "fetched_at": "2026-12-20T22:54:33.090421+00:00"
+    },
+    {
+      "id": "f6c2725a3eb1",
+      "title": "Medha Techverse hiring junior/fresher Position: Data Engineer Experience: 0\u20134 Years Skill ...",
+      "company": "Unknown Company",
+      "role": "Data Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.linkedin.com/posts/praveen-kumar-ratnalu_medha-techverse-hiring-juniorfresher-position-activity-7540286914365521920-TSS5",
+      "source": "LinkedIn",
+      "description": "Medha Techverse hiring junior/fresher Position: Data Engineer Experience: 0\u20134 Years Skill Set: Python, SQL, Database Concepts, Apache Spark, ...",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T15:55:13+00:00",
+      "fetched_at": "2026-12-20T22:54:33.156209+00:00"
+    },
+    {
+      "id": "2794c7d9dfe2",
+      "title": "Software Engineer - B2B Tribe chez TheFork \u2014 Paris | LinkedIn Jobs",
+      "company": "B2B Tribe chez TheFork \u2014 Paris | LinkedIn Jobs",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://fr.linkedin.com/jobs/view/software-engineer-b2b-tribe-at-thefork-4413331497",
+      "source": "LinkedIn",
+      "description": "You are a backend or full-stack engineer . You have experience ... Senior Software Engineer . BAO. Ville de Paris 75 000,00 \u20ac - 85 000,00 ...",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T15:46:10+00:00",
+      "fetched_at": "2026-12-20T22:54:33.090818+00:00"
+    },
+    {
+      "id": "14d5ddb6e4c6",
+      "title": "Senior Software Engineer , Fault Tolerant Quantum Computing | NVIDIA Corporation",
+      "company": "NVIDIA Corporation",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.nvidia.com/careers/job/893399415894",
+      "source": "Other",
+      "description": "Be accountable for bringing C++ and Python components through design, implementation, integration, release, and deployment.",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T15:03:10+00:00",
+      "fetched_at": "2026-12-20T22:54:33.090960+00:00"
+    },
+    {
+      "id": "329111c06b9c",
+      "title": "Senior DevOps Engineer (m/f/d) MS Azure for Professional Services - Deutsche Telekom",
+      "company": "Deutsche Telekom",
+      "role": "DevOps Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.telekom.com/en/jobs/senior-devops-engineer-m-f-d-ms-azure-for-professional-services-744000164991410",
+      "source": "Other",
+      "description": "Job Description Purpose The Azure Senior DevOps Engineer defines and evolves enterprise-grade DevOps capabilities on Azure.",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T14:35:12+00:00",
+      "fetched_at": "2026-12-20T22:54:33.156894+00:00"
+    },
+    {
+      "id": "bdb15b2e0f90",
+      "title": "Now Hiring: 400 Full Stack Engineer Jobs in Roswell, GA | Indeed",
+      "company": "Indeed",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.indeed.com/q-full-stack-engineer-l-roswell,-ga-jobs.html",
+      "source": "Indeed",
+      "description": "... DevOps Engineer - AI Trainer. Easily apply. DataAnnotation. Remote in ... senior software engineer \u00b7 react engineer \u00b7 process engineer \u00b7 project ...",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T14:04:32+00:00",
+      "fetched_at": "2026-12-20T22:54:33.091123+00:00"
+    },
+    {
       "id": "23cfb5a8fa47",
       "title": "Acceleration Center - Data Engineer - Python - Experienced Associate in NY-New York - PwC jobs",
       "company": "Acceleration Center",
@@ -49,6 +154,36 @@
       "date": "2026-12-20",
       "timestamp": "2026-12-20T13:45:25+00:00",
       "fetched_at": "2026-12-20T16:22:29.250410+00:00"
+    },
+    {
+      "id": "d8fd08c4d62b",
+      "title": "Software Engineer III - Backend - Careers at Veeam",
+      "company": "Veeam",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.veeam.com/job/hyderabad/software-engineer-iii-backend/22681/104831228752",
+      "source": "Other",
+      "description": "Software Engineer III - Backend. Performance Profile. Join Veeam's ... Senior Platform Engineer . Product Engineering San Jose, CA Save/Unsave ...",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T13:39:46+00:00",
+      "fetched_at": "2026-12-20T22:54:33.091542+00:00"
+    },
+    {
+      "id": "0ad9fa742d37",
+      "title": "Software Engineer in Test - Careers at Veeva",
+      "company": "Veeva",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.veeva.com/job/8d5237a1-acf2-45e7-b956-8ab2136f7419/software-engineer-in-test-toronto-canada/",
+      "source": "Other",
+      "description": "Software Engineer in Test ... Employees brainstorming. Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life ...",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T13:00:36+00:00",
+      "fetched_at": "2026-12-20T22:54:33.091740+00:00"
     },
     {
       "id": "eadbe587503a",
@@ -81,6 +216,21 @@
       "fetched_at": "2026-12-20T16:22:29.518795+00:00"
     },
     {
+      "id": "cba40e6906ef",
+      "title": "Senior Quantum Software Engineer (Simulations) - Remote (Canada) - Photonic Careers",
+      "company": "Remote (Canada) - Photonic Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.photonic.com/postings/6823066b-a74f-470e-9174-73585997a279",
+      "source": "Other",
+      "description": "Join Photonic in Software Engineering, Remote (Canada) as a Senior Quantum Software Engineer (Simulations)",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T12:18:33+00:00",
+      "fetched_at": "2026-12-20T22:54:33.092148+00:00"
+    },
+    {
       "id": "45a0435bd5b8",
       "title": "NVIDIA IS HIRING! Role: Software Engineer | Subham Mishra - LinkedIn",
       "company": "Subham Mishra - LinkedIn",
@@ -96,6 +246,21 @@
       "fetched_at": "2026-12-20T16:22:29.251599+00:00"
     },
     {
+      "id": "68b9c78bad7a",
+      "title": "Offered a potential founding software engineer role as a 19-year-old college sophomore am ...",
+      "company": "year-old college sophomore am ...",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.reddit.com/r/SoftwareEngineering/comments/1yp2vaa/offered_a_potential_founding_software_engineer/",
+      "source": "Other",
+      "description": "If they're looking to hire you as their founding software engineer , they don't think the software side is going to be hard, or they don't have any ...",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T12:01:09+00:00",
+      "fetched_at": "2026-12-20T22:54:33.092655+00:00"
+    },
+    {
       "id": "740aa2838a30",
       "title": "Senior Software Engineer at L3Harris Technologies",
       "company": "L3Harris Technologies",
@@ -109,6 +274,21 @@
       "date": "2026-12-20",
       "timestamp": "2026-12-20T11:55:36+00:00",
       "fetched_at": "2026-12-20T16:22:29.252146+00:00"
+    },
+    {
+      "id": "fb4da08f739e",
+      "title": "Job Application for Senior Software Engineer at Highnote - Greenhouse",
+      "company": "Highnote",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://job-boards.greenhouse.io/highnote/jobs/8227752003",
+      "source": "Greenhouse",
+      "description": "Senior Software Engineer . San Francisco, California. Apply. About Highnote. Founded in 2020 by a team of leaders from Braintree, PayPal, and Lending ...",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T11:17:23+00:00",
+      "fetched_at": "2026-12-20T22:54:33.093062+00:00"
     },
     {
       "id": "a5bfd99e956d",
