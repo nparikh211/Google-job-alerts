@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-12-20T22:54:33.230977+00:00",
-  "total_jobs": 15167,
+  "last_updated": "2026-12-21T02:46:29.195809+00:00",
+  "total_jobs": 15178,
   "stats": {
-    "total_companies": 6539,
+    "total_companies": 6546,
     "total_roles": 189,
     "regions": {
-      "India": 9929,
-      "Philippines": 3283,
-      "Remote": 1895,
+      "India": 9933,
+      "Philippines": 3289,
+      "Remote": 1896,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11877,
-      "Greenhouse": 742,
+      "Other": 11884,
+      "Greenhouse": 743,
       "Workday": 615,
       "LinkedIn": 593,
-      "Ashby": 521,
+      "Ashby": 522,
       "iCIMS": 186,
       "Breezy": 141,
       "Lever": 111,
       "Workable": 109,
       "SmartRecruiters": 104,
-      "Indeed": 87,
+      "Indeed": 89,
       "WeWorkRemotely": 20,
       "Recruitee": 19,
       "Jobvite": 14,
@@ -31,10 +31,100 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     }
   },
   "jobs": [
+    {
+      "id": "88286d275ba0",
+      "title": "Senior Software Engineer , People Technology - Tesla",
+      "company": "Tesla",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.tesla.com/en_PR/careers/search/job/senior-software-engineer-people-technology--291981",
+      "source": "Other",
+      "description": "Tesla is seeking a Senior Software Engineer to lead the design and build of end-to-end applications for our People team across EMEA.",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T00:11:11+00:00",
+      "fetched_at": "2026-12-21T02:46:29.145342+00:00"
+    },
+    {
+      "id": "d7239b78c383",
+      "title": "Senior Java Software Engineer \u2013 FX Options Risk (VP) | Citi Careers",
+      "company": "Citi Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.citi.com/job/london/senior-java-software-engineer-fx-options-risk-vp/287/104863410368",
+      "source": "Other",
+      "description": "As a Senior Software Engineer , you will leverage your deep technical ... Senior FX Cross Border Payments and AI Engineer . London, England. Save ...",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T23:49:25+00:00",
+      "fetched_at": "2026-12-21T02:46:29.145493+00:00"
+    },
+    {
+      "id": "5cfe35287112",
+      "title": "Principal Software Engineer - Careers at Nerdy",
+      "company": "Nerdy",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.nerdy.com/job-posts/principal-software-engineer-4607309",
+      "source": "Other",
+      "description": "Principal Software Engineer ... Olive exploring an imagined learning world of olive trees and sunlit terraces. A place for you to build. Great learning.",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T23:24:40+00:00",
+      "fetched_at": "2026-12-21T02:46:29.055995+00:00"
+    },
+    {
+      "id": "947180bdc185",
+      "title": "Senior Software Engineer , Fullstack | Careers at Oscar Health",
+      "company": "Oscar Health",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://oscarhealth.com/careers/jobs/6836361-senior-software-engineer-fullstack",
+      "source": "Other",
+      "description": "Hi, we're Oscar. We're hiring a Senior Software Engineer , Fullstack to join our Engineering team.",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T22:23:55+00:00",
+      "fetched_at": "2026-12-21T02:46:29.145691+00:00"
+    },
+    {
+      "id": "147ec92e912c",
+      "title": "Now Hiring: 300 Full Stack Engineer Jobs in Michigan | Indeed",
+      "company": "Indeed",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/q-full-stack-engineer-l-michigan-jobs.html",
+      "source": "Indeed",
+      "description": "Senior DevOps Engineer . Easily apply. New. A2-Ai LLC. Ann Arbor, MI 48104 ... senior software engineer \u00b7 manufacturing engineer \u00b7 mechanical engineer.",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T22:00:45+00:00",
+      "fetched_at": "2026-12-21T02:46:29.056363+00:00"
+    },
+    {
+      "id": "4df687df5285",
+      "title": "DevOps Engineer - Kansas City, MO 64106 - Indeed.com",
+      "company": "Kansas City, MO 64106 - Indeed.com",
+      "role": "DevOps Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/viewjob?jk=46997984cff4b167&from=vjs&tk=1kaams0uak3di800&viewtype=embedded&xkcb=SoBF67M2aKl___zbg50BbzkdCdPP&continueUrl=%2Fjobs%3Fq%3Ddeloitte%26l%3Dkansas%2Bcity%252C%2Bmo",
+      "source": "Indeed",
+      "description": "Apply for the DevOps Engineer job in Kansas City, MO! Learn more about the job description, salary, and job details to see if you qualify on ...",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T21:49:33+00:00",
+      "fetched_at": "2026-12-21T02:46:29.056628+00:00"
+    },
     {
       "id": "6c7fc3a69d5c",
       "title": "Senior Software Engineer - Calibration, Localization & Mapping at Cosmic Robotics",
@@ -51,6 +141,51 @@
       "fetched_at": "2026-12-20T22:54:33.089741+00:00"
     },
     {
+      "id": "01142abe2a67",
+      "title": "Software Engineer @ Edgesource Corporation - Jobs",
+      "company": "Edgesource",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.ashbyhq.com/Edgesource%20Corporation/6e041194-f20a-4ce6-b541-19026fa5378e",
+      "source": "Ashby",
+      "description": "... Software Engineer with a strong focus on Kubernetes, automation, and AI-enabled engineering to join our team. The ideal candidate will have ...",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T21:24:10+00:00",
+      "fetched_at": "2026-12-21T02:46:29.146017+00:00"
+    },
+    {
+      "id": "463af1f076b0",
+      "title": "Job Application for Senior Software Engineer at Flip - Greenhouse",
+      "company": "Flip",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://job-boards.greenhouse.io/flip/jobs/5489723008",
+      "source": "Greenhouse",
+      "description": "Senior Software Engineer . Los Angeles. Apply. TITLE: Staff Software Engineer . REPORTING TO: CTO. LOCATION: Marina del Rey, CA \u2013 OR \u2013 Williamsburg, NY ...",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T20:55:16+00:00",
+      "fetched_at": "2026-12-21T02:46:29.056878+00:00"
+    },
+    {
+      "id": "bc651653593b",
+      "title": "Senior Software Engineer , Data and Integrations at Elicit | Working Nomads",
+      "company": "Elicit",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.workingnomads.com/jobs/senior-software-engineer-data-and-integrations-elicit-2113351",
+      "source": "Other",
+      "description": "Apply for Senior Software Engineer , Data and Integrations at Elicit and start your telecommuting career ... Data Engineer II (Remote US). Splice ...",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T19:14:10+00:00",
+      "fetched_at": "2026-12-21T02:46:29.146267+00:00"
+    },
+    {
       "id": "8707d0756047",
       "title": "Got an AI Engineer job after my master's. Happy to answer questions : r/csMajors - Reddit",
       "company": "Reddit",
@@ -64,6 +199,36 @@
       "date": "2026-12-20",
       "timestamp": "2026-12-20T18:32:13+00:00",
       "fetched_at": "2026-12-20T22:54:33.090421+00:00"
+    },
+    {
+      "id": "920021a1e10a",
+      "title": "Data Engineer | STMicroelectronics - Eightfold AI",
+      "company": "STMicroelectronics - Eightfold AI",
+      "role": "Data Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://stmicroelectronics.eightfold.ai/careers/job/563637173645046",
+      "source": "Other",
+      "description": "Software Engineer . 2. Data Scientist. 3. Senior Software Engineer . 4. Data Engineer . 5. Senior Data Engineer . Similar jobs. Permanent position - Lead ...",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T18:09:47+00:00",
+      "fetched_at": "2026-12-21T02:46:29.146509+00:00"
+    },
+    {
+      "id": "0ce8070126e2",
+      "title": "Senior Lead Software Engineer - AI Platform engineer - JPMorgan Chase",
+      "company": "Senior Lead Software Engineer",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210805334",
+      "source": "Other",
+      "description": "Senior Lead Software Engineer - AI Platform engineer . Seattle, WA, United States. and 2 more. Apply Now. Job Identification 210805334; Job Category ...",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T16:42:58+00:00",
+      "fetched_at": "2026-12-21T02:46:29.146596+00:00"
     },
     {
       "id": "f6c2725a3eb1",
