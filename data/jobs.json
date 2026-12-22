@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-21T20:28:27.522677+00:00",
-  "total_jobs": 15217,
+  "last_updated": "2026-12-22T04:27:19.196632+00:00",
+  "total_jobs": 15231,
   "stats": {
-    "total_companies": 6561,
+    "total_companies": 6567,
     "total_roles": 189,
     "regions": {
-      "India": 9955,
+      "India": 9966,
       "Philippines": 3301,
-      "Remote": 1901,
+      "Remote": 1904,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11917,
+      "Other": 11929,
       "Greenhouse": 743,
-      "Workday": 616,
+      "Workday": 617,
       "LinkedIn": 593,
       "Ashby": 525,
       "iCIMS": 186,
-      "Breezy": 142,
+      "Breezy": 143,
       "Lever": 111,
       "Workable": 109,
       "SmartRecruiters": 104,
@@ -31,10 +31,145 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-21"
+      "latest": "2026-12-22"
     }
   },
   "jobs": [
+    {
+      "id": "577f0ff8bccb",
+      "title": "Cloud Engineer - Atlas Technica",
+      "company": "Atlas Technica",
+      "role": "Cloud Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://atlas-technica.breezy.hr/p/4d76065d7ae7-cloud-engineer/apply",
+      "source": "Breezy",
+      "description": "Cloud Engineer . Remote - Remote (within locations); Full-Time; Professional Services. Job Openings \u00b7 Cloud Engineer ; Apply. Upload Resume*. A resume ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T00:47:11+00:00",
+      "fetched_at": "2026-12-22T04:27:18.962354+00:00"
+    },
+    {
+      "id": "f5a79cb72cad",
+      "title": "Senior Cloud Platform Engineer | Medidata Solutions",
+      "company": "Medidata Solutions",
+      "role": "Platform Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.medidata.com/en/careers/senior-cloud-platform-engineer-551246/job/",
+      "source": "Other",
+      "description": "Senior Cloud Platform Engineer , Pune, IN. We are looking for a seasoned Senior Cloud & DevOps Engineer to architect, automate, and scale our ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T00:29:48+00:00",
+      "fetched_at": "2026-12-22T04:27:18.962868+00:00"
+    },
+    {
+      "id": "b00353568eaa",
+      "title": "Senior Software Engineer , Security at Okta - Memorisely",
+      "company": "Okta",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.memorisely.com/jobs/gh-okta-8505863",
+      "source": "Other",
+      "description": "Okta is hiring a Senior Software Engineer , Security in Bengaluru. Secure Every Identity, from AI to HumanIdentity is the key to unlocking the ...",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T23:19:41+00:00",
+      "fetched_at": "2026-12-22T04:27:19.145603+00:00"
+    },
+    {
+      "id": "93bddd83ffd7",
+      "title": "Software Engineer - ASML",
+      "company": "ASML",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.asml.com/en/careers/find-your-job/software-engineer-j00352948",
+      "source": "Other",
+      "description": "As a Software Engineer in DnE, you will act as a software expert for software and computer-related diagnostics on e-beam machines. You will analyze ...",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T23:13:12+00:00",
+      "fetched_at": "2026-12-22T04:27:18.962962+00:00"
+    },
+    {
+      "id": "bfec68d8cd1c",
+      "title": "Sr Cloud Engineer - REMOTE from any US-based EST or CST time zone",
+      "company": "REMOTE from any US-based EST or CST time zone",
+      "role": "Cloud Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.cnoinc.com/carmel-in/sr-cloud-engineer-remote-from-any-us-based-est-or-cst-time-zone/4BA94402213D4A3583C606A5EADE3C9F/job/",
+      "source": "Other",
+      "description": "CNO Financial Group's IT Team is hiring a Sr Cloud Engineer who is responsible for designing, automating, and supporting secure, resilient Microsoft ...",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T21:44:16+00:00",
+      "fetched_at": "2026-12-22T04:27:18.963135+00:00"
+    },
+    {
+      "id": "0b750ce0885f",
+      "title": "Senior, Data Engineer / Full Stack Engineer (Tech Transfer) - FIXED-TERM CONTRACT",
+      "company": "FIXED-TERM CONTRACT",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.gsk.com/us/en/job/452982/Senior-Data-Engineer-Full-Stack-Engineer-Tech-Transfer-FIXED-TERM-CONTRACT",
+      "source": "Other",
+      "description": "Apply for Senior, Data Engineer / Full Stack Engineer (Tech Transfer) - FIXED-TERM CONTRACT job with GSK in London, United Kingdom.",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T21:27:54+00:00",
+      "fetched_at": "2026-12-22T04:27:18.963273+00:00"
+    },
+    {
+      "id": "ac28159b53c1",
+      "title": "Sr Software Engineer at UnitedHealth Group",
+      "company": "UnitedHealth Group",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.unitedhealthgroup.com/job/eden-prairie/sr-software-engineer/34088/104898434544",
+      "source": "Other",
+      "description": "As a Senior Software Engineer in Optum Technology, you will lead a cross-functional POD of software engineers and QA resources to design, build ...",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T21:06:34+00:00",
+      "fetched_at": "2026-12-22T04:27:18.963357+00:00"
+    },
+    {
+      "id": "babf031a9715",
+      "title": "Senior Full Stack Software Engineer - Zachary Piper Careers",
+      "company": "Zachary Piper Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.zacharypiper.com/details/6528/senior_full_stack_software_engineer",
+      "source": "Other",
+      "description": "Piper Companies is seeking a Senior Full Stack Software Engineer for a financial software organization located in Raleigh, NC.",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T20:10:30+00:00",
+      "fetched_at": "2026-12-22T04:27:18.963443+00:00"
+    },
+    {
+      "id": "2a856c30ea2a",
+      "title": "Data Engineer Job Details | Alter Domus - View profile",
+      "company": "Alter Domus - View profile",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.alterdomus.com/job/Chicago-Data-Engineer-ND/1468297433/",
+      "source": "Other",
+      "description": "Chicago Data Engineer - ND. ... Collaboration: Work closely with the Data Architect (who defines the logical model and schema) and the Platform Engineer ...",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T19:50:50+00:00",
+      "fetched_at": "2026-12-22T04:27:18.963536+00:00"
+    },
     {
       "id": "d0c27ef9b1d7",
       "title": "Senior Full-Stack Engineer @ Future Media - Jobs",
@@ -49,6 +184,66 @@
       "date": "2026-12-21",
       "timestamp": "2026-12-21T19:18:47+00:00",
       "fetched_at": "2026-12-21T20:28:27.450675+00:00"
+    },
+    {
+      "id": "c1b0c060586f",
+      "title": "Sr. DevOps Engineer - Piper Companies",
+      "company": "Piper Companies",
+      "role": "DevOps Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.pipercompanies.com/details/6532/sr_devops_engineer",
+      "source": "Other",
+      "description": "The Sr. DevOps Engineer - Platform Interface Team is a fully remote contract opportunity supporting cloud platform operations, deployment automation, ...",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T19:17:17+00:00",
+      "fetched_at": "2026-12-22T04:27:18.963700+00:00"
+    },
+    {
+      "id": "4bc1912d5908",
+      "title": "Principal Platform Software Engineer - Oracle Careers",
+      "company": "Oracle Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.oracle.com/en/job/354450?utm_medium=search+engine&utm_source=google",
+      "source": "Other",
+      "description": "Principal Platform Software Engineer . HYDERABAD, TELANGANA, India; India. Be the First to Apply. Job Identification 354450; Job Category Product and ...",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T19:12:02+00:00",
+      "fetched_at": "2026-12-22T04:27:18.963847+00:00"
+    },
+    {
+      "id": "c612c0fa6ffc",
+      "title": "Sr. Staff Software Engineer (Prisma AIRS) - NetSec at Palo Alto Networks",
+      "company": "Palo Alto Networks",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.paloaltonetworks.com/en/job/bengaluru/sr-staff-software-engineer-prisma-airs-netsec/47263/104893813200",
+      "source": "Other",
+      "description": "Sr. Staff AI Engineer (Prisma AIRS) - NetSec Bengaluru, India ... Senior Angular Frontend Engineer - Email Security (Cortex) Tel Aviv, Israel",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T19:09:31+00:00",
+      "fetched_at": "2026-12-22T04:27:18.963941+00:00"
+    },
+    {
+      "id": "d3e50988ee2c",
+      "title": "Full Stack Engineer (Java) - Unifocus - Paylocity",
+      "company": "Unifocus - Paylocity",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://recruiting.paylocity.com/recruiting/jobs/Details/4746860/Unifocus-Texas-LP/Full-Stack-Engineer-Java",
+      "source": "Other",
+      "description": "About the role. We're looking for an experienced Full Stack Engineer for a 6-month contract. You'll join a cross-functional agile team and deliver ...",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T19:09:04+00:00",
+      "fetched_at": "2026-12-22T04:27:18.964031+00:00"
     },
     {
       "id": "36ad5c06c94b",
@@ -109,6 +304,21 @@
       "date": "2026-12-21",
       "timestamp": "2026-12-21T17:43:24+00:00",
       "fetched_at": "2026-12-21T20:28:27.334778+00:00"
+    },
+    {
+      "id": "a1098ab4a578",
+      "title": "AI/ML Software Engineer - Intern - Myworkdayjobs.com",
+      "company": "Kla",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://kla.wd1.myworkdayjobs.com/UR/job/Chennai-India/AI-ML-Software-Engineer---Intern_2639579",
+      "source": "Workday",
+      "description": "AI/ML Software Engineer - Intern \u00b7 Assist in designing, developing, and evaluating machine learning models and AI applications under the guidance of ...",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T17:39:40+00:00",
+      "fetched_at": "2026-12-22T04:27:18.964426+00:00"
     },
     {
       "id": "badc74e61a62",
