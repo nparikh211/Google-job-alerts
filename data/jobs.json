@@ -1,26 +1,26 @@
 {
-  "last_updated": "2026-12-22T15:20:11.167855+00:00",
-  "total_jobs": 15255,
+  "last_updated": "2026-12-22T21:06:37.800122+00:00",
+  "total_jobs": 15276,
   "stats": {
-    "total_companies": 6577,
+    "total_companies": 6584,
     "total_roles": 189,
     "regions": {
-      "India": 9982,
-      "Philippines": 3306,
-      "Remote": 1908,
+      "India": 9998,
+      "Philippines": 3308,
+      "Remote": 1911,
       "Unknown": 135
     },
     "sources": {
-      "Other": 11946,
-      "Greenhouse": 743,
-      "Workday": 618,
+      "Other": 11962,
+      "Greenhouse": 744,
+      "Workday": 619,
       "LinkedIn": 593,
       "Ashby": 527,
       "iCIMS": 186,
-      "Breezy": 144,
+      "Breezy": 145,
+      "Workable": 111,
       "Lever": 111,
-      "Workable": 110,
-      "SmartRecruiters": 104,
+      "SmartRecruiters": 105,
       "Indeed": 91,
       "Recruitee": 20,
       "WeWorkRemotely": 20,
@@ -36,6 +36,306 @@
   },
   "jobs": [
     {
+      "id": "e5d414c69e4a",
+      "title": "Job Application for Senior Software Engineer at Cloudflare - Greenhouse",
+      "company": "Cloudflare",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://job-boards.greenhouse.io/cloudflare/jobs/8476153?gh_jid=8476153",
+      "source": "Greenhouse",
+      "description": "Senior Software Engineer . Hybrid. Apply. About Us. At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T18:48:56+00:00",
+      "fetched_at": "2026-12-22T21:06:37.729691+00:00"
+    },
+    {
+      "id": "0d293ba3f9df",
+      "title": "Senior Software Engineer (Full Stack) - Careology | Built In",
+      "company": "Careology | Built In",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://builtin.com/job/senior-software-engineer-full-stack/13849806",
+      "source": "Other",
+      "description": "Careology is hiring for a Remote Senior Software Engineer (Full Stack) in United States. Find more details about the job and how to apply at Built ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T18:36:23+00:00",
+      "fetched_at": "2026-12-22T21:06:37.683690+00:00"
+    },
+    {
+      "id": "1b94b66fc62b",
+      "title": "Senior Software Engineer - Threat Hunting Platform (Unit 42) at Palo Alto Networks",
+      "company": "Hunting Platform (Unit 42) at Palo Alto Networks",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-software-engineer-threat-hunting-platform-unit-42/47263/104927051504",
+      "source": "Other",
+      "description": "Learn more about applying for Senior Software Engineer - Threat Hunting Platform (Unit 42) at Palo Alto Networks. ... Staff/Principal AI Engineer ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T18:31:30+00:00",
+      "fetched_at": "2026-12-22T21:06:37.683958+00:00"
+    },
+    {
+      "id": "e02a23b16ea3",
+      "title": "Software Engineer - Rippling",
+      "company": "Rippling",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://ats.rippling.com/cscleasing/jobs/3cc36402-736f-4d56-9c93-58209f2d4d56",
+      "source": "Other",
+      "description": "Software Engineer ... You will join CSC's Innovation Department, working alongside senior software engineers, a platform engineer , data scientists and ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T18:21:39+00:00",
+      "fetched_at": "2026-12-22T21:06:37.684153+00:00"
+    },
+    {
+      "id": "a3d429f6f8d1",
+      "title": "Sr Software Engineer - Careers at GE Vernova",
+      "company": "GE Vernova",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.gevernova.com/sr-software-engineer/job/R5061763",
+      "source": "Other",
+      "description": "Job Description Summary. We're looking for a Sr Software Engineer to design and delivery of cloud-native, enterprise-grade applications.",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T17:52:30+00:00",
+      "fetched_at": "2026-12-22T21:06:37.684293+00:00"
+    },
+    {
+      "id": "f02503568bd7",
+      "title": "NBCUniversal Sr. Software Engineer | SmartRecruiters",
+      "company": "Nbcuniversal3",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.smartrecruiters.com/NBCUniversal3/744000168304061-sr-software-engineer",
+      "source": "SmartRecruiters",
+      "description": "Sr. Software Engineer . 30 Rockefeller Plaza, New York, NEW YORK Employees work in a hybrid mode; Full-time; Business Segment: Media Group Functions ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T17:40:17+00:00",
+      "fetched_at": "2026-12-22T21:06:37.684402+00:00"
+    },
+    {
+      "id": "70accc66c870",
+      "title": "Software Engineer Job - MITRE careers",
+      "company": "MITRE careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.mitre.org/us/en/job/MITRUSR117614EXTERNALENUS/Software-Engineer",
+      "source": "Other",
+      "description": "Join us as a Senior Software Engineer to design, build, and secure ... Lead Cloud Engineer . Location McLean, Virginia, United States of ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T17:24:37+00:00",
+      "fetched_at": "2026-12-22T21:06:37.684561+00:00"
+    },
+    {
+      "id": "4217ffe3c68b",
+      "title": "Senior Software Engineer , Data Products - Gridium - Application - Jobs by Workable",
+      "company": "Gridium",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://apply.workable.com/gridium/j/A7C69EC778/apply/",
+      "source": "Workable",
+      "description": "Senior Software Engineer , Data Products. RemoteSoftware engineeringFull time. United States. OverviewApplication. Autofill application. Save time by ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T17:17:31+00:00",
+      "fetched_at": "2026-12-22T21:06:37.684676+00:00"
+    },
+    {
+      "id": "0c45f9bd1a51",
+      "title": "Staff Software Engineer - Bengaluru, Karn\u0101taka, India - Procore Technologies",
+      "company": "Bengaluru, Karn\u0101taka, India - Procore Technologies",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.procore.com/jobs/staff-software-engineer-bengaluru-karnataka-india-a44b74e8-f633-49d0-86fe-9b70c55be9a7",
+      "source": "Other",
+      "description": "... Software Engineer , Full Stack to help drive the technical direction ... Staff Software Engineer / Lead Full Stack Engineer ; Principal Software ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T17:16:09+00:00",
+      "fetched_at": "2026-12-22T21:06:37.685046+00:00"
+    },
+    {
+      "id": "1d11d281105c",
+      "title": "Software Engineer I - Myworkdayjobs.com",
+      "company": "Seic",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://seic.wd1.myworkdayjobs.com/en-US/SEI_Global_Services/job/Software-Engineer-I_R0039079-1",
+      "source": "Workday",
+      "description": "We are looking for a passionate Software Engineer , who is ready to work on the cutting edge of FinTech software solutions ... Senior Software Engineer .",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T16:59:48+00:00",
+      "fetched_at": "2026-12-22T21:06:37.685146+00:00"
+    },
+    {
+      "id": "915393b4a301",
+      "title": "Software Engineer - Textron's careers",
+      "company": "Textron's careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.textron.com/cartersville-ga/software-engineer/B64005EB3F61427F90103FF620AE3C89/job/",
+      "source": "Other",
+      "description": "Software Engineer . Cartersville, GA. Recruiting Company: Textron Specialized Vehicles; Job Level: Individual Contributor; Job Field: Information ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T16:52:52+00:00",
+      "fetched_at": "2026-12-22T21:06:37.685329+00:00"
+    },
+    {
+      "id": "a58893b26beb",
+      "title": "Senior Software Engineer , CHARLOTTE, North Carolina | Wells Fargo",
+      "company": "Wells Fargo",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.wellsfargojobs.com/en/jobs/r-592617/senior-software-engineer/",
+      "source": "Other",
+      "description": "As a Senior Software Engineer within Enterprise Functions Technology, you'll contribute to the modernization of enterprise talent management and ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T16:50:12+00:00",
+      "fetched_at": "2026-12-22T21:06:37.685479+00:00"
+    },
+    {
+      "id": "e56b3fce2985",
+      "title": "Senior Software Engineer \u2013 Mainframe / ACH Applications - Wells Fargo",
+      "company": "Wells Fargo",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.wellsfargojobs.com/en/jobs/r-593537/senior-software-engineer-mainframe-ach-applications/",
+      "source": "Other",
+      "description": "About This Role Wells Fargo is seeking a Senior Software Engineer to support mission-critical Automated Clearing House (ACH) applications running ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T16:50:07+00:00",
+      "fetched_at": "2026-12-22T21:06:37.731763+00:00"
+    },
+    {
+      "id": "2e6f27c48f59",
+      "title": "Senior Software Engineer , Deploy Platform - DoorDash",
+      "company": "DoorDash",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careersatdoordash.com/jobs/senior-software-engineer-deploy-platform/8506755",
+      "source": "Other",
+      "description": "Senior Software Engineer , Deploy Platform \u00b7 Design, build, operate and maintain tools, services, and infrastructure for building, testing and deploying ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T16:41:37+00:00",
+      "fetched_at": "2026-12-22T21:06:37.685652+00:00"
+    },
+    {
+      "id": "7b77c438987e",
+      "title": "Principal Data Engineer - Coherent Corp. US Careers",
+      "company": "Coherent Corp. US Careers",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016301",
+      "source": "Other",
+      "description": "Job Description. The Principal Data Engineer sets technical direction and delivers data platforms and products that help Coherent teams and customers ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T16:16:41+00:00",
+      "fetched_at": "2026-12-22T21:06:37.685808+00:00"
+    },
+    {
+      "id": "8e494e5db0a3",
+      "title": "AI Data Engineer | Careers - Dassault Syst\u00e8mes",
+      "company": "Careers - Dassault Syst\u00e8mes",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.3ds.com/careers/jobs/ai-data-engineer-551223",
+      "source": "Other",
+      "description": "AI Data Engineer AI Data EngineerUnlock your potential with Dassault Syst\u00e8mes, a global leader in Scientific Software Engineering, as a AI Data ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T16:03:42+00:00",
+      "fetched_at": "2026-12-22T21:06:37.685960+00:00"
+    },
+    {
+      "id": "3c8acb182e41",
+      "title": "DevOps Engineer (Remote Opportunity) - Mind Computing",
+      "company": "Mind Computing",
+      "role": "DevOps Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://mind-computing.breezy.hr/p/187b06ef33dc-devops-engineer-remote-opportunity/apply",
+      "source": "Breezy",
+      "description": "Mind Computing is seeking a fulltime, 100% remote DevOps Engineer to support a project with the Department of Veterans Affairs (VA).",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T15:46:18+00:00",
+      "fetched_at": "2026-12-22T21:06:37.686100+00:00"
+    },
+    {
+      "id": "8bd6c1195805",
+      "title": "Senior Software Engineer at Applied Materials in Rehovot - 104919926032",
+      "company": "Applied Materials in Rehovot",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.appliedmaterials.com/job/rehovot/senior-software-engineer/95/104919926032",
+      "source": "Other",
+      "description": "Senior Software Engineer . Apply. Job ID: R2636346. Date posted: 12/22/2026. Location: Rehovot, Central District. Category: Engineering. Who We Are.",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T15:36:58+00:00",
+      "fetched_at": "2026-12-22T21:06:37.686240+00:00"
+    },
+    {
+      "id": "3616e830e831",
+      "title": "Software Engineer I - Personal Insurance, #R-54117, Atlanta, GA, US - Travelers Careers",
+      "company": "Personal Insurance, #R-54117, Atlanta, GA, US - Travelers Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.travelers.com/job/24338599/software-engineer-i-personal-insurance-atlanta-ga/",
+      "source": "Other",
+      "description": "Discover Software Engineer I - Personal Insurance and other Technology jobs at Travelers in Atlanta, GA, US, and apply online today!",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T15:26:31+00:00",
+      "fetched_at": "2026-12-22T21:06:37.686460+00:00"
+    },
+    {
+      "id": "d4324dbf77b4",
+      "title": "Software Engineer in Bangalore | Bayer Careers",
+      "company": "Bayer Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.bayer.com/software-engineer/job/JR10004470",
+      "source": "Other",
+      "description": "Looking for a Software Engineer role in Bangalore? We are hiring now. View compensation, job qualifications, and daily responsibilities.",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T15:07:17+00:00",
+      "fetched_at": "2026-12-22T21:06:37.686576+00:00"
+    },
+    {
       "id": "b1a47084622e",
       "title": "Software Engineer @ January - Jobs",
       "company": "January",
@@ -49,6 +349,21 @@
       "date": "2026-12-22",
       "timestamp": "2026-12-22T14:54:43+00:00",
       "fetched_at": "2026-12-22T15:20:11.100150+00:00"
+    },
+    {
+      "id": "9700e9f8cc1d",
+      "title": "Software Engineer - Chantilly, Virginia, United States - 50163 - Jacobs",
+      "company": "Chantilly, Virginia, United States - 50163 - Jacobs",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.jacobs.com/en_US/careers/JobDetail/Software-Engineer/50163",
+      "source": "Other",
+      "description": "We are seeking a Software Engineer passionate about formulating new solutions, to join our on-site team in Northern Virginia. We live a team ...",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T14:54:03+00:00",
+      "fetched_at": "2026-12-22T21:06:37.686842+00:00"
     },
     {
       "id": "f5a342794235",
