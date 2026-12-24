@@ -1,24 +1,24 @@
 {
-  "last_updated": "2026-12-24T17:57:28.423679+00:00",
-  "total_jobs": 15390,
+  "last_updated": "2026-12-24T23:48:32.174367+00:00",
+  "total_jobs": 15409,
   "stats": {
-    "total_companies": 6623,
+    "total_companies": 6636,
     "total_roles": 189,
     "regions": {
-      "India": 10087,
-      "Philippines": 3325,
-      "Remote": 1919,
+      "India": 10101,
+      "Philippines": 3327,
+      "Remote": 1922,
       "Unknown": 135
     },
     "sources": {
-      "Other": 12048,
-      "Greenhouse": 750,
+      "Other": 12062,
+      "Greenhouse": 751,
       "Workday": 624,
       "LinkedIn": 593,
-      "Ashby": 535,
+      "Ashby": 537,
       "iCIMS": 186,
-      "Breezy": 147,
-      "Lever": 114,
+      "Breezy": 148,
+      "Lever": 115,
       "Workable": 112,
       "SmartRecruiters": 107,
       "Indeed": 92,
@@ -36,6 +36,261 @@
   },
   "jobs": [
     {
+      "id": "f981f708e5ae",
+      "title": "Senior Software Engineer , Internal Tools @ Astro Mechanica - Jobs",
+      "company": "Astro Mechanica",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/Astro-Mechanica/d1456273-03ed-4d2b-aa4d-cdbbedc9d49a",
+      "source": "Ashby",
+      "description": "Senior Software Engineer , Internal Tools. Location. San Francisco. Employment Type. Full time. Department. Software. Compensation. $175K \u2013 $250K.",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T21:18:03+00:00",
+      "fetched_at": "2026-12-24T23:48:31.732790+00:00"
+    },
+    {
+      "id": "a394f85a63e2",
+      "title": "Software Engineer II, Backend - Canada - Toast Careers",
+      "company": "Canada - Toast Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.toasttab.com/jobs/software-engineer-ii-backend-canada",
+      "source": "Other",
+      "description": "Software Engineer II, Backend ... Toast is driven by building the all-in-one restaurant platform that helps restaurants operate their business, increase ...",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T20:27:29+00:00",
+      "fetched_at": "2026-12-24T23:48:31.733445+00:00"
+    },
+    {
+      "id": "6a0f78e68724",
+      "title": "Data Engineer , Associate Job Details | CHS, Inc.",
+      "company": "CHS, Inc.",
+      "role": "Data Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer%2C-Associate-MN-55077-1721/1461159000/",
+      "source": "Other",
+      "description": "Data Engineer , Associate. Job ID: 25966. Location: Inver Grove Heights, MN, US, 55077-1721. Date posted: Dec 23, 2026. Employment Type: Salary.",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T20:09:48+00:00",
+      "fetched_at": "2026-12-24T23:48:32.116089+00:00"
+    },
+    {
+      "id": "a7b7d6b331fe",
+      "title": "Software Engineer @ Latacora - Jobs",
+      "company": "Latacora",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://jobs.ashbyhq.com/latacora/2d269c49-86f2-48cc-ad71-bf2e1ed110a5",
+      "source": "Ashby",
+      "description": "Software Engineer . Location. United States. Employment Type. Full time. Location Type. Remote. Department. Research and Development. Overview ...",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T19:45:45+00:00",
+      "fetched_at": "2026-12-24T23:48:31.733544+00:00"
+    },
+    {
+      "id": "4c9341cc8c80",
+      "title": "Job Application for Senior Software Engineer - iOS at Gallup - Greenhouse",
+      "company": "Gallup",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://job-boards.greenhouse.io/gallup/jobs/4552385009",
+      "source": "Greenhouse",
+      "description": "As a Senior Software Engineer , you will build high-quality applications and services throughout the complete software development lifecycle, including ...",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T19:17:01+00:00",
+      "fetched_at": "2026-12-24T23:48:31.733616+00:00"
+    },
+    {
+      "id": "07f6dd771559",
+      "title": "Entry-Level Full-Stack Software Engineer - Openings at PlanetiQ",
+      "company": "Planetiq",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://planetiq.breezy.hr/p/5df2cc644ea5-entry-level-full-stack-software-engineer",
+      "source": "Breezy",
+      "description": "Entry-Level Full-Stack Software EngineerJob OverviewWe are seeking an enthusiastic Software Engineer to join our team. You will assist with coding ...",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T19:12:37+00:00",
+      "fetched_at": "2026-12-24T23:48:31.733708+00:00"
+    },
+    {
+      "id": "5b36b98ef29a",
+      "title": "AI Accelerator, Sr. Principal Software Engineer - Kernel Library in Remote, CA, United States",
+      "company": "Kernel Library in Remote, CA, United States",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.amperecomputing.com/jobs/18604370-ai-accelerator-sr-principal-software-engineer-kernel-library",
+      "source": "Other",
+      "description": "Join us at Ampere and work alongside a passionate and growing team - we'd love to have you apply! About the role: As a Software Engineer on Ampere's ...",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T19:05:08+00:00",
+      "fetched_at": "2026-12-24T23:48:31.733916+00:00"
+    },
+    {
+      "id": "e03cd3664d8e",
+      "title": "Sr. Robotics Software Engineer , Fauna - Job ID: 10637039 | AtoZ Amazon",
+      "company": "Job ID: 10637039 | AtoZ Amazon",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.amazon.jobs/en/jobs/10637039/sr-robotics-software-engineer-fauna",
+      "source": "Other",
+      "description": "We are seeking an experienced Senior Software Engineer to join our dynamic team. In this role, you will drive technical strategy and architecture ...",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T19:03:39+00:00",
+      "fetched_at": "2026-12-24T23:48:31.734045+00:00"
+    },
+    {
+      "id": "9d991b036b26",
+      "title": "Lead Java Software Engineer , CITY OF LONDON, United Kingdom | Wells Fargo",
+      "company": "Wells Fargo",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.wellsfargojobs.com/en/jobs/r-594742/lead-java-software-engineer/",
+      "source": "Other",
+      "description": "Lead Specialty Software Engineer About This Role Wells Fargo is seeking a Lead Specialty Software Engineer within the Commercial, ...",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T18:46:40+00:00",
+      "fetched_at": "2026-12-24T23:48:31.734161+00:00"
+    },
+    {
+      "id": "49d8f5a975ba",
+      "title": "Aledade PBC - Senior Software Engineer I- Backend/Data - Lever",
+      "company": "Aledade",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://jobs.lever.co/aledade/353a0ece-d7b7-4f90-b487-dd1006f6488a/apply",
+      "source": "Lever",
+      "description": "Senior Software Engineer I- Backend/Data. Remote, United States. Technology \u2013 Data & Infrastructure /. Full Time /. Remote. Submit your application.",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T18:43:38+00:00",
+      "fetched_at": "2026-12-24T23:48:31.734236+00:00"
+    },
+    {
+      "id": "46d744e1ce51",
+      "title": "Software Engineer - ECC Technology in Hyderabad, Telang\u0101na, India - Southwest Careers",
+      "company": "ECC Technology in Hyderabad, Telang\u0101na, India - Southwest Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.southwestair.com/in/en/job/R-2026-75676/Software-Engineer-ECC-Technology",
+      "source": "Other",
+      "description": "Apply for Software Engineer - ECC Technology job with Southwest in Hyderabad, Telang\u0101na, India. Technology at Southwest.",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T18:36:52+00:00",
+      "fetched_at": "2026-12-24T23:48:31.734392+00:00"
+    },
+    {
+      "id": "25df6d0537db",
+      "title": "Data Engineer III - San Dimas, CA - - 9017 - Login - In-N-Out Burger",
+      "company": "San Dimas, CA - - 9017 - Login - In-N-Out Burger",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://talent.innout.com/en_US/careers/JobDetail/Data-Engineer-III-San-Dimas-CA/9017",
+      "source": "Other",
+      "description": "In-N-Out Burger's IT Infrastructure Department has an excellent opportunity for a Data Engineer III located in San Dimas, CA. In this role, you'll ...",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T18:28:42+00:00",
+      "fetched_at": "2026-12-24T23:48:31.734594+00:00"
+    },
+    {
+      "id": "6cba51448e01",
+      "title": "Sr AI Engineer I - American Express Careers",
+      "company": "American Express Careers",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.americanexpress.com/en/sites/CX_1/job/26018004",
+      "source": "Other",
+      "description": "As a Senior AI Engineer \u2013 Agentic AI, you will be a core builder responsible for turning complex, ambiguous problems into production-grade agentic ...",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T18:20:55+00:00",
+      "fetched_at": "2026-12-24T23:48:31.734706+00:00"
+    },
+    {
+      "id": "1f0fe4bd6699",
+      "title": "Software Engineer - Vice President \u00bb New York | MSCI Careers",
+      "company": "Vice President \u00bb New York | MSCI Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.msci.com/job/technology/new-york/software-engineer-vice-president/2026-6077",
+      "source": "Other",
+      "description": "Software Engineer - Vice President \u00b7 Recruitment Platform Outage \u00b7 Your Team Responsibilities \u00b7 Your Key Responsibilities \u00b7 Your skills and experience ...",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T18:09:09+00:00",
+      "fetched_at": "2026-12-24T23:48:32.117386+00:00"
+    },
+    {
+      "id": "97cc836c8c52",
+      "title": "Staff Data Engineer - Enterprise Data & AI - - 66303 - Lululemon Careers",
+      "company": "Enterprise Data & AI - - 66303 - Lululemon Careers",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.lululemon.com/en_US/careers/JobDetail/Staff-Data-Engineer-Enterprise-Data-AI/66303",
+      "source": "Other",
+      "description": "As a Staff Data Engineer , you will design and deliver enterprise data solutions across multiple teams, establish engineering standards and reusable ...",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T17:49:15+00:00",
+      "fetched_at": "2026-12-24T23:48:31.734877+00:00"
+    },
+    {
+      "id": "232275b65a5c",
+      "title": "Senior Software Engineer (Quality) - Consumer Intelligence & Engagement - PUMA",
+      "company": "Consumer Intelligence & Engagement - PUMA",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://about.puma.com/en/jobs/senior-software-engineer-quality-consumer-intelligence-engagement-r45027",
+      "source": "Other",
+      "description": "Senior Software Engineer (Quality) - Consumer Intelligence & Engagement ... Cloud Platform Engineer . E-business / Digital \u00b7 Pune, India. Software ...",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T17:03:03+00:00",
+      "fetched_at": "2026-12-24T23:48:31.735188+00:00"
+    },
+    {
+      "id": "c32a7bbf2629",
+      "title": "Data Engineer - University of New England Career Opportunities",
+      "company": "University of New England Career Opportunities",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://une.peopleadmin.com/postings/27780",
+      "source": "Other",
+      "description": "The Data Engineer then designs, builds, and maintains the data pipelines, integrations, and platform components needed to support institutional ...",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T16:28:06+00:00",
+      "fetched_at": "2026-12-24T23:48:31.735287+00:00"
+    },
+    {
       "id": "fd3203918185",
       "title": "Software Engineer , Mobile App | Apply on Job - Opportunities",
       "company": "Apply on Job - Opportunities",
@@ -51,6 +306,21 @@
       "fetched_at": "2026-12-24T17:57:28.223869+00:00"
     },
     {
+      "id": "9f03dd44b294",
+      "title": "Machine Learning Engineer (AI Platform & Services) - Hilti Careers",
+      "company": "Hilti Careers",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.hilti.group/en/jobs/23678-en/machine-learning-engineer-ai-platform-services/",
+      "source": "Other",
+      "description": "As a Machine Learning Engineer at Hilti, you will be part of our global AI Platform & Services team, building and operating scalable AI solutions ...",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T16:12:01+00:00",
+      "fetched_at": "2026-12-24T23:48:31.735566+00:00"
+    },
+    {
       "id": "757a85091f55",
       "title": "Software Engineer \u2013 API Design, Onboarding & Technical Support - UBS",
       "company": "UBS",
@@ -64,6 +334,21 @@
       "date": "2026-12-24",
       "timestamp": "2026-12-24T15:46:41+00:00",
       "fetched_at": "2026-12-24T17:57:28.224171+00:00"
+    },
+    {
+      "id": "b33c3cdea813",
+      "title": "Senior Software Engineer - Data License Analytics, Pune - 46714 - Bloomberg",
+      "company": "Data License Analytics, Pune - 46714 - Bloomberg",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://bloomberg.avature.net/careers/JobDetail/Senior-Software-Engineer-Data-License-Analytics-Pune/46714",
+      "source": "Other",
+      "description": "Senior Software Engineer - Data License Analytics, Pune. Location. Pune. Business Area. Engineering and CTO. Ref #. 10055602. Description & ...",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T15:29:06+00:00",
+      "fetched_at": "2026-12-24T23:48:31.735961+00:00"
     },
     {
       "id": "75e2a1618ac7",
