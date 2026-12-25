@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-12-25T11:09:52.058294+00:00",
-  "total_jobs": 15426,
+  "last_updated": "2026-12-25T17:58:01.386652+00:00",
+  "total_jobs": 15442,
   "stats": {
-    "total_companies": 6644,
+    "total_companies": 6651,
     "total_roles": 189,
     "regions": {
-      "India": 10116,
-      "Philippines": 3328,
+      "India": 10129,
+      "Philippines": 3331,
       "Remote": 1923,
       "Unknown": 135
     },
     "sources": {
-      "Other": 12077,
+      "Other": 12090,
       "Greenhouse": 752,
       "Workday": 625,
       "LinkedIn": 593,
-      "Ashby": 537,
+      "Ashby": 538,
       "iCIMS": 186,
       "Breezy": 148,
       "Lever": 115,
       "Workable": 112,
       "SmartRecruiters": 107,
-      "Indeed": 92,
+      "Indeed": 94,
       "Recruitee": 20,
       "WeWorkRemotely": 20,
       "Jobvite": 14,
@@ -35,6 +35,156 @@
     }
   },
   "jobs": [
+    {
+      "id": "1cfa1ec2993f",
+      "title": "Lead Specialty Software Engineer , CITY OF LONDON, United Kingdom | Wells Fargo",
+      "company": "Wells Fargo",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.wellsfargojobs.com/en/jobs/r-592315/lead-specialty-software-engineer/",
+      "source": "Other",
+      "description": "About This Role Wells Fargo is seeking a Full Stack Lead Software Engineer to lead the transformation of critical Capital Markets platforms ...",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T16:11:31+00:00",
+      "fetched_at": "2026-12-25T17:58:01.204253+00:00"
+    },
+    {
+      "id": "34f440fe332b",
+      "title": "Senior Software Engineer (fullstack, with back-end focus) (f/h/n) - Hublo - CDI \u00e0 Paris",
+      "company": "end focus) (f/h/n) - Hublo - CDI \u00e0 Paris",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.welcometothejungle.com/fr/companies/hublo/jobs/senior-software-engineer-fullstack-with-back-end-focus-f-h-n_paris_HUBLO_yPz3wd8",
+      "source": "Other",
+      "description": "Hublo recrute un(e) Senior Software Engineer (fullstack, with back-end focus) (f/h/n) \u00e0 Paris !",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T16:06:27+00:00",
+      "fetched_at": "2026-12-25T17:58:01.315013+00:00"
+    },
+    {
+      "id": "02e8abafd1da",
+      "title": "AI Engineer : Build AI Agents for Restaurants | Kutlerri",
+      "company": "Kutlerri",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://kutlerri.ai/careers/ai-engineer",
+      "source": "Other",
+      "description": "Apply for AI Engineer \u00b7 First name \u00b7 Last name \u00b7 Email \u00b7 Where do you live? \u00b7 LinkedIn profile \u00b7 GitHub or portfolio ...",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T15:52:51+00:00",
+      "fetched_at": "2026-12-25T17:58:01.204436+00:00"
+    },
+    {
+      "id": "24e5dab86a4f",
+      "title": "Software Engineer - Atlanta, GA 30309 - Indeed.com",
+      "company": "Atlanta, GA 30309 - Indeed.com",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/viewjob?jk=9b54a9dc3611e87a&from=vjs&tk=1kamq1rhmhieh800&viewtype=embedded&xkcb=SoCo67M2aW8Io5SJ5B0LbzkdCdPP&continueUrl=%2Fjobs%3Fq%3Dsoftware%2Bengineer%26l%3Dgeorgia",
+      "source": "Indeed",
+      "description": "Developer vs. Programmer: What's the Difference? How To Become a Software Engineer (With Salary and FAQs) \u00b7 How To Write a Senior Software Engineer ...",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T14:36:10+00:00",
+      "fetched_at": "2026-12-25T17:58:01.204829+00:00"
+    },
+    {
+      "id": "51c5603d775d",
+      "title": "Senior Software Engineer , North Foundation @ Cohere - Jobs",
+      "company": "Cohere",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/cohere/6986213a-a2c4-4fc4-9679-6c444d37dce3",
+      "source": "Ashby",
+      "description": "Senior Software Engineer , North Foundation. Location. Berlin; Europe; London; United Kingdom. Employment Type. Full time. Location Type. Hybrid ...",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T14:33:55+00:00",
+      "fetched_at": "2026-12-25T17:58:01.204944+00:00"
+    },
+    {
+      "id": "5a0d0c9bf501",
+      "title": "( Senior) Software Engineer - STACKIT Control Plane Core Platform (m/f/d) - Schwarz Digits",
+      "company": "STACKIT Control Plane Core Platform (m/f/d) - Schwarz Digits",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://schwarz-digits.de/en/jobsearch/hr/senior-software-engineer-stackit-control-plane-core-platform-m-f-d-GT5645",
+      "source": "Other",
+      "description": "... ( Senior) Software Engineer - STACKIT Control Plane Core Platform ( ... (Senior) Full Stack Engineer - Focus Backend - STACKIT Scaling ...",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T13:29:28+00:00",
+      "fetched_at": "2026-12-25T17:58:01.205244+00:00"
+    },
+    {
+      "id": "5b72a782a009",
+      "title": "Senior Software Engineer (fullstack, with front-end focus) (f/h/n) - Hublo - CDI \u00e0 Paris",
+      "company": "end focus) (f/h/n) - Hublo - CDI \u00e0 Paris",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.welcometothejungle.com/fr/companies/hublo/jobs/senior-software-engineer-fullstack-with-front-end-focus-f-h-n_paris_HUBLO_aykbPgY",
+      "source": "Other",
+      "description": "Hublo recrute un(e) Senior Software Engineer (fullstack, with front-end focus) (f/h/n) \u00e0 Paris !",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T12:05:46+00:00",
+      "fetched_at": "2026-12-25T17:58:01.205597+00:00"
+    },
+    {
+      "id": "df1f66dc6cf0",
+      "title": "Platform and Data Engineer , Senior - - 135008 - Booz | Allen | Hamilton \u00ae",
+      "company": "- 135008 - Booz | Allen | Hamilton \u00ae",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.boozallen.com/jobs/JobDetail/Honolulu-Platform-and-Data-Engineer-Senior-R0255912/135008",
+      "source": "Other",
+      "description": "Platform and Data Engineer , Senior. The Opportunity: Ever-expanding technology like IoT, machine learning, and artificial intelligence means that ...",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T11:34:27+00:00",
+      "fetched_at": "2026-12-25T17:58:01.205990+00:00"
+    },
+    {
+      "id": "d30d8563a0f0",
+      "title": "Senior Software Engineer | New York, NY, USA - eFinancialCareers",
+      "company": "New York, NY, USA - eFinancialCareers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.efinancialcareers.com/jobs-United_States-NY-New_York-Senior_Software_Engineer.id25114680",
+      "source": "Other",
+      "description": "See job details and apply here for this senior software engineer job in New York, NY, USA with Chatham Financial on eFinancialCareers US.",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T10:57:45+00:00",
+      "fetched_at": "2026-12-25T17:58:01.206229+00:00"
+    },
+    {
+      "id": "a33382977f89",
+      "title": "Senior Software Engineer | Dallas, TX, USA - eFinancialCareers",
+      "company": "Dallas, TX, USA - eFinancialCareers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.efinancialcareers.com/jobs-United_States-TX-Dallas-Senior_Software_Engineer.id25114390",
+      "source": "Other",
+      "description": "As a Senior Software Engineer , you will design and build scalable ... AI Platform Engineer . Scotiabank. Dallas, United States. Scotiabank. Senior ...",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T10:57:45+00:00",
+      "fetched_at": "2026-12-25T17:58:01.206483+00:00"
+    },
     {
       "id": "a3c9a29f8c1e",
       "title": "Job ID:26042899 - DevOps Engineer - GBS IND - Multiple Locations",
@@ -66,6 +216,66 @@
       "fetched_at": "2026-12-25T11:09:51.879549+00:00"
     },
     {
+      "id": "515dff8ded51",
+      "title": "Software Engineer II (Backend) - Consumer Intelligence & Engagement - PUMA",
+      "company": "Consumer Intelligence & Engagement - PUMA",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://about.puma.com/en/jobs/software-engineer-ii-backend-consumer-intelligence-engagement-r44980",
+      "source": "Other",
+      "description": "Senior Software Engineer (ML Full Stack) - Consumer Intelligence & Engagement- Consumer Intelligence & Engagement. E-business / Digital \u00b7 Pune, India.",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T08:54:27+00:00",
+      "fetched_at": "2026-12-25T17:58:01.207086+00:00"
+    },
+    {
+      "id": "3ce276bf9441",
+      "title": "Senior Software Engineer in Test - Infrastructure and Architecture - MathWorks Jobs",
+      "company": "Senior Software Engineer in Test",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://in.mathworks.com/company/jobs/opportunities/37314-senior-software-engineer-in-test-infrastructure-and-architecture",
+      "source": "Other",
+      "description": "As a Senior Software Engineer in Test on the Infrastructure and Architecture team, you will be responsible for ensuring the quality of CI/CD plugins, ...",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T08:50:39+00:00",
+      "fetched_at": "2026-12-25T17:58:01.207334+00:00"
+    },
+    {
+      "id": "ec14403f5d46",
+      "title": "Physical AI Engineer , Irving, Texas, United States of America | Caterpillar Careers",
+      "company": "Caterpillar Careers",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.caterpillar.com/en/jobs/r0000410487/physical-ai-engineer/",
+      "source": "Other",
+      "description": "The Physical AI Engineer will develop high-fidelity physics-based machine models and AI-enabled simulation workflows to support the advancement of ...",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T08:02:57+00:00",
+      "fetched_at": "2026-12-25T17:58:01.207506+00:00"
+    },
+    {
+      "id": "e5bd55e4267b",
+      "title": "Senior Software Engineer | Edwards Lifesciences",
+      "company": "Edwards Lifesciences",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.edwards.com/au/job/49598/senior-software-engineer",
+      "source": "Other",
+      "description": "Senior Software Engineer . Type. Full time. Category. Engineering. Location. Israel-Caesarea Granit. Job reference. Req-49598. Posted for. 4 days ago.",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T07:27:53+00:00",
+      "fetched_at": "2026-12-25T17:58:01.316982+00:00"
+    },
+    {
       "id": "b3dce47664f7",
       "title": "Data Platform Engineer - Johnson Controls Careers",
       "company": "Johnson Controls Careers",
@@ -79,6 +289,21 @@
       "date": "2026-12-25",
       "timestamp": "2026-12-25T06:58:33+00:00",
       "fetched_at": "2026-12-25T11:09:51.879729+00:00"
+    },
+    {
+      "id": "459db4177caf",
+      "title": "Now Hiring: 800 Full Stack Engineer Jobs in Fort Lee, NJ | Indeed",
+      "company": "Indeed",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/q-full-stack-engineer-l-fort-lee,-nj-jobs.html",
+      "source": "Indeed",
+      "description": "Production Support Lead - AWS Data Engineer \u00b7 DevOps Engineer \u00b7 DevOps Engineer - AI Trainer \u00b7 Production Engineer \u00b7 Game Software Engineer - AI Trainer.",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T06:38:38+00:00",
+      "fetched_at": "2026-12-25T17:58:01.207904+00:00"
     },
     {
       "id": "7afecbd5f52d",
@@ -139,6 +364,21 @@
       "date": "2026-12-25",
       "timestamp": "2026-12-25T04:54:55+00:00",
       "fetched_at": "2026-12-25T11:09:51.880123+00:00"
+    },
+    {
+      "id": "dd29aebb13d0",
+      "title": "Senior Software Engineer | CACI International Jobs",
+      "company": "CACI International Jobs",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.caci.jobs/aberdeen-proving-ground-md/senior-software-engineer/EA28CC17F668408CB6DE499F4086FD2A/job/",
+      "source": "Other",
+      "description": "Job Title: Senior Software Engineer . Job Category: Engineering. Time Type: Full time. Minimum Clearance Required to Start: TS/SCI with Polygraph.",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T04:49:28+00:00",
+      "fetched_at": "2026-12-25T17:58:01.318095+00:00"
     },
     {
       "id": "d8018b664fa5",
