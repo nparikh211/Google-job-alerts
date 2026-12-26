@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-12-26T16:59:43.048405+00:00",
-  "total_jobs": 15502,
+  "last_updated": "2026-12-26T23:09:11.255451+00:00",
+  "total_jobs": 15518,
   "stats": {
-    "total_companies": 6688,
+    "total_companies": 6701,
     "total_roles": 189,
     "regions": {
-      "India": 10177,
-      "Philippines": 3341,
-      "Remote": 1926,
+      "India": 10191,
+      "Philippines": 3342,
+      "Remote": 1927,
       "Unknown": 135
     },
     "sources": {
-      "Other": 12138,
-      "Greenhouse": 755,
-      "Workday": 625,
-      "LinkedIn": 595,
+      "Other": 12149,
+      "Greenhouse": 756,
+      "Workday": 626,
+      "LinkedIn": 596,
       "Ashby": 539,
       "iCIMS": 186,
       "Breezy": 148,
       "Lever": 116,
       "Workable": 112,
       "SmartRecruiters": 108,
-      "Indeed": 97,
+      "Indeed": 99,
       "Recruitee": 20,
       "WeWorkRemotely": 20,
       "Jobvite": 14,
@@ -36,6 +36,186 @@
     }
   },
   "jobs": [
+    {
+      "id": "47c8886a0b0c",
+      "title": "Senior AI Engineer - Careers at Workday",
+      "company": "Workday",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Senior-AI-Engineer_JR-0112751",
+      "source": "Workday",
+      "description": "Senior AI Engineer \u00b7 8+ years of professional software engineering experience, including 1+ year shipping LLM-based agents or AI features to production ...",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T21:13:41+00:00",
+      "fetched_at": "2026-12-26T23:09:10.984713+00:00"
+    },
+    {
+      "id": "d4761d1a25d1",
+      "title": "Senior Software Engineer - ThrivePass - Teamtailor",
+      "company": "ThrivePass - Teamtailor",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://thrivepass.na.teamtailor.com/jobs/765393-senior-software-engineer",
+      "source": "Other",
+      "description": "Senior Software Engineer . Senior Full Stack Engineer in New Delhi (Hybrid). Lead design, own end-to-end delivery, mentor peers, and build secure ...",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T21:11:17+00:00",
+      "fetched_at": "2026-12-26T23:09:10.985389+00:00"
+    },
+    {
+      "id": "50552fe35ebe",
+      "title": "AI Software Engineer II - Midland, MI 48642 - Indeed.com",
+      "company": "Midland, MI 48642 - Indeed.com",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/viewjob?jk=317002d43aaf277a&from=vjs&tk=1kaq1cnpdgqlp800&viewtype=embedded&xkcb=SoBs67M2aaK9JvSJ5h0EbzkdCdPP&continueUrl=%2Fjobs%3Fq%3Dcyber%2Bsecurity%26l%3Dmidland%252C%2Bmi",
+      "source": "Indeed",
+      "description": "Similar jobs nearby. Senior Software Engineer jobs in Ann Arbor, MI \u00b7 Senior Software Engineer jobs in Anna, OH \u00b7 Senior Software Engineer jobs in ...",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T20:42:14+00:00",
+      "fetched_at": "2026-12-26T23:09:10.985615+00:00"
+    },
+    {
+      "id": "144deece5944",
+      "title": "Principal Software Engineer (SWE-4) Jobs and Careers at Leidos in Fort George Meade",
+      "company": "Leidos in Fort George Meade",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.leidos.com/job/fort-george-meade/principal-software-engineer-swe-4/46819/102906133472",
+      "source": "Other",
+      "description": "Enjoy a career with Leidos, a tech leader serving smarter innovations. Learn about the Principal Software Engineer (SWE-4) job in Fort George ...",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T20:41:16+00:00",
+      "fetched_at": "2026-12-26T23:09:10.985713+00:00"
+    },
+    {
+      "id": "d77de5c4d224",
+      "title": "Principal Software Engineer Level 4 in Fort Meade, MD | GS Consulting LLC",
+      "company": "GS Consulting LLC",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://gsconsultingllc.com/careers/principal-software-engineer-level-4-fort-meade",
+      "source": "Other",
+      "description": "Principal Software Engineer Level 4 job in Fort Meade, MD. $195000 to $240000 a year. Active TS/SCI required. Apply with GS Consulting.",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T20:03:24+00:00",
+      "fetched_at": "2026-12-26T23:09:10.985812+00:00"
+    },
+    {
+      "id": "1b92f59d01b6",
+      "title": "Senior Software Engineer at \u200eConnectWise | Working Nomads",
+      "company": "\u200eConnectWise",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.workingnomads.com/jobs/senior-software-engineer-connectwise-2125888",
+      "source": "Other",
+      "description": "Apply for Senior Software Engineer at \u200eConnectWise and start your telecommuting career. Work from home or remote places around the world.",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T19:54:51+00:00",
+      "fetched_at": "2026-12-26T23:09:10.985919+00:00"
+    },
+    {
+      "id": "10f933e3e108",
+      "title": "AI Engineer Job Opening in Katowice - Insight Into Academia",
+      "company": "Insight Into Academia",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.insightintoacademia.com/job/ai-engineer/87656182/",
+      "source": "Other",
+      "description": "And if that's you we would love to have you join us! Job Description Rockwell Automation is seeking an AI Engineer within the Integrated Supply Chain ...",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T18:55:03+00:00",
+      "fetched_at": "2026-12-26T23:09:10.986113+00:00"
+    },
+    {
+      "id": "accf65335cca",
+      "title": "Senior Fullstack Engineer , Backend Focus (m/f/d) | Jobs at Green Fusion",
+      "company": "Green Fusion",
+      "role": "Fullstack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://green-fusion.jobs.personio.com/job/2923386?language=en",
+      "source": "Other",
+      "description": "Senior Fullstack Engineer , Backend Focus (m/f/d). Berlin. Full-time. Permanent employee. Apply for this job. Your mission at Green Fusion. You join ...",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T18:26:16+00:00",
+      "fetched_at": "2026-12-26T23:09:10.986189+00:00"
+    },
+    {
+      "id": "3dc3599bbad4",
+      "title": "Software Engineer at Vertex Encrypt \u2014 India - Jobs - LinkedIn",
+      "company": "Vertex Encrypt \u2014 India",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://in.linkedin.com/jobs/view/software-engineer-at-vertex-encrypt-4504229337",
+      "source": "LinkedIn",
+      "description": "Senior Software Engineer (India). Spreetail. India 2 days ago. Senior ... Full Stack Engineer jobs \u00b7 Software Specialist jobs \u00b7 Unity Developer jobs ...",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T18:12:12+00:00",
+      "fetched_at": "2026-12-26T23:09:10.986286+00:00"
+    },
+    {
+      "id": "73c9b1a93e4e",
+      "title": "Software engineer , 1 year of experience: can you tell what I did in each job? : r/Resume",
+      "company": "I did in each job? : r/Resume",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.reddit.com/r/Resume/comments/1yu4fzy/software_engineer_1_year_of_experience_can_you/",
+      "source": "Other",
+      "description": "Software engineer , 1 year of experience: can you tell what I did in each job? I'm applying for entry-level systems software, embedded and data ...",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T17:52:10+00:00",
+      "fetched_at": "2026-12-26T23:09:10.986452+00:00"
+    },
+    {
+      "id": "615f13b3ad73",
+      "title": "Job Application for Senior Software Engineer , Agentic Apps at Robinhood - Greenhouse",
+      "company": "Robinhood",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://job-boards.greenhouse.io/robinhood/jobs/8507819?t=gh_src=&gh_jid=8507819",
+      "source": "Greenhouse",
+      "description": "Senior Software Engineer , Agentic Apps. Menlo Park, CA; New York, NY. Apply. Join us in building the future of finance. Our mission is to democratize ...",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T17:07:15+00:00",
+      "fetched_at": "2026-12-26T23:09:10.986506+00:00"
+    },
+    {
+      "id": "1d8dead03c75",
+      "title": "Senior Software Engineer - Core Platform - Streaming & Storage - eFinancialCareers",
+      "company": "Core Platform - Streaming & Storage - eFinancialCareers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.efinancialcareers.com/jobs-United_States-NY-New_York-Senior_Software_Engineer_-_Core_Platform_-_Streaming__Storage.id25118186",
+      "source": "Other",
+      "description": "See job details and apply here for this senior software engineer - core platform - streaming & storage job in New York, NY, USA with StubHub on ...",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T16:01:53+00:00",
+      "fetched_at": "2026-12-26T23:09:11.209163+00:00"
+    },
     {
       "id": "13448847759e",
       "title": "Graduate software engineer , US - Bending Spoons",
@@ -52,6 +232,36 @@
       "fetched_at": "2026-12-26T16:59:42.864998+00:00"
     },
     {
+      "id": "58ba2d15617a",
+      "title": "Data Engineer , Production Control, Megapack - Tesla",
+      "company": "Tesla",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.tesla.com/en_SA/careers/search/job/data-engineer-production-control-megapack-293231",
+      "source": "Other",
+      "description": "Data Engineer , Production Control, Megapack. Job Category, Manufacturing. Location, Brookshire, Texas. Req. ID, 293231. Job Type, Full ...",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T15:44:41+00:00",
+      "fetched_at": "2026-12-26T23:09:10.986672+00:00"
+    },
+    {
+      "id": "9d037c05d415",
+      "title": "Sr. Site Reliability Engineer , Enterprise Technology Services job with Apple Inc. | 85409903",
+      "company": "85409903",
+      "role": "Site Reliability Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.swe.org/job/85409903/sr-site-reliability-engineer-enterprise-technology-services/",
+      "source": "Other",
+      "description": "Site Reliability Engineer , Enterprise Technology Services. Go to ... Silicon Validation Software Engineer : CPU and Memory Hierarchy. Apple ...",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T15:26:18+00:00",
+      "fetched_at": "2026-12-26T23:09:10.986779+00:00"
+    },
+    {
       "id": "32f0bb046bb7",
       "title": "Seeking Advice: Preparing for Remote GenAI / Agentic AI Engineer Interviews - Reddit",
       "company": "Reddit",
@@ -65,6 +275,36 @@
       "date": "2026-12-26",
       "timestamp": "2026-12-26T15:12:21+00:00",
       "fetched_at": "2026-12-26T16:59:42.976888+00:00"
+    },
+    {
+      "id": "fcae86bf57df",
+      "title": "Software Engineer - Intern - VTU - Internyet",
+      "company": "Intern - VTU - Internyet",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://vtu.internyet.in/internships/180-software-engineer-intern",
+      "source": "Other",
+      "description": "Software Engineer Intern responsible for developing, testing, and maintaining software features under the guidance of senior engineers.",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T15:08:58+00:00",
+      "fetched_at": "2026-12-26T23:09:10.986962+00:00"
+    },
+    {
+      "id": "42ae1fdf7df3",
+      "title": "Senior Software Engineer - Monett, MO - Indeed.com",
+      "company": "Monett, MO - Indeed.com",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/viewjob?jk=7d1fa4e9ce1256fc&from=vjs&tk=1kapdek18goor801&viewtype=embedded&xkcb=SoBM67M2aZS1VVyJ5B0JbzkdCdPP&continueUrl=%2Fjobs%3Fq%3Dnet%2Bfull%2Bstack%2Bdeveloper",
+      "source": "Indeed",
+      "description": "Apply for the Senior Software Engineer job in Monett, MO! Learn more about the job description, salary, and job details to see if you qualify on ...",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T14:53:29+00:00",
+      "fetched_at": "2026-12-26T23:09:10.987088+00:00"
     },
     {
       "id": "675f4ed0f829",
