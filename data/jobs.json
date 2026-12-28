@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-27T23:20:38.164263+00:00",
-  "total_jobs": 15576,
+  "last_updated": "2026-12-28T03:29:09.335321+00:00",
+  "total_jobs": 15582,
   "stats": {
-    "total_companies": 6736,
+    "total_companies": 6737,
     "total_roles": 189,
     "regions": {
-      "India": 10223,
-      "Philippines": 3358,
-      "Remote": 1937,
+      "India": 10226,
+      "Philippines": 3359,
+      "Remote": 1939,
       "Unknown": 135
     },
     "sources": {
-      "Other": 12197,
+      "Other": 12202,
       "Greenhouse": 756,
       "Workday": 628,
       "LinkedIn": 597,
-      "Ashby": 542,
+      "Ashby": 543,
       "iCIMS": 186,
       "Breezy": 148,
       "Lever": 116,
@@ -32,10 +32,55 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-27"
+      "latest": "2026-12-28"
     }
   },
   "jobs": [
+    {
+      "id": "3279c4369c7e",
+      "title": "Singapore Full Stack Engineer at Entangl | Y Combinator",
+      "company": "Entangl",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.ycombinator.com/companies/entangl/jobs/FEnqNdJ-singapore-full-stack-engineer",
+      "source": "Other",
+      "description": "Senior Software Engineer , Mobile (Android). Airgoods \u00b7 Software ... AI Engineer . Conviction \u00b7 Founding Engineer.",
+      "date": "2026-12-28",
+      "timestamp": "2026-12-28T00:59:49+00:00",
+      "fetched_at": "2026-12-28T03:29:09.262616+00:00"
+    },
+    {
+      "id": "febcb9a147ae",
+      "title": "Senior Software Engineer at True Talent Solutions Partners - Hiring Cafe",
+      "company": "True Talent Solutions Partners",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://hiringcafe.com/job/senior-software-engineer-true-talent-solutions-partners-san-francisco-sccyfpmskcrkup3z",
+      "source": "Other",
+      "description": "Apply for Senior Software Engineer at True Talent Solutions Partners across multiple locations. Onsite, Full Time, $230k-$280k/yr.",
+      "date": "2026-12-27",
+      "timestamp": "2026-12-27T23:40:24+00:00",
+      "fetched_at": "2026-12-28T03:29:09.169005+00:00"
+    },
+    {
+      "id": "295962587657",
+      "title": "Site Reliability Engineer II @ Pinecone - Jobs",
+      "company": "Pinecone",
+      "role": "Site Reliability Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://jobs.ashbyhq.com/pinecone/2b5fb4bf-8f55-4ee9-b2ba-f916ec1411e3?utm_source=remoteai.io&utm_medium=job_board",
+      "source": "Ashby",
+      "description": "Site Reliability Engineer II. Location. Tel Aviv. Employment Type. Full time. Location Type. Hybrid. Department. R&D. OverviewApplication. About ...",
+      "date": "2026-12-27",
+      "timestamp": "2026-12-27T22:51:50+00:00",
+      "fetched_at": "2026-12-28T03:29:09.169328+00:00"
+    },
     {
       "id": "6a024f7fd7c7",
       "title": "AI Software Engineer (L5) - Machine Learning at Netflix | Working Nomads",
@@ -50,6 +95,36 @@
       "date": "2026-12-27",
       "timestamp": "2026-12-27T22:43:23+00:00",
       "fetched_at": "2026-12-27T23:20:38.016735+00:00"
+    },
+    {
+      "id": "ef5fc532efc4",
+      "title": "Software Engineer 5 - iOS at Netflix | Working Nomads",
+      "company": "Netflix",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.workingnomads.com/jobs/software-engineer-5-ios-netflix-2126740",
+      "source": "Other",
+      "description": "Posted 15 hours ago. ios software engineering engineer architecture swift \u00b7 Remote Senior Software Engineer salary ... Senior Software Engineer , ...",
+      "date": "2026-12-27",
+      "timestamp": "2026-12-27T22:43:19+00:00",
+      "fetched_at": "2026-12-28T03:29:09.263438+00:00"
+    },
+    {
+      "id": "e657ef496ebe",
+      "title": "Staff Backend Software Engineer , Government Products | New York, NY, USA - eFinancialCareers",
+      "company": "New York, NY, USA - eFinancialCareers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.efinancialcareers.com/jobs-United_States-NY-New_York-Staff_Backend_Software_Engineer_Government_Products.id25091005",
+      "source": "Other",
+      "description": "You will help shape systems that enable customers to plan for their financial future with confidence! As a Staff Backend Engineer , you will serve ...",
+      "date": "2026-12-27",
+      "timestamp": "2026-12-27T22:20:16+00:00",
+      "fetched_at": "2026-12-28T03:29:09.170265+00:00"
     },
     {
       "id": "f626a2edc937",
@@ -185,6 +260,21 @@
       "date": "2026-12-27",
       "timestamp": "2026-12-27T18:38:54+00:00",
       "fetched_at": "2026-12-27T23:20:38.018245+00:00"
+    },
+    {
+      "id": "98a078db3968",
+      "title": "Generative AI Engineer | BeaconFire - Handshake",
+      "company": "BeaconFire - Handshake",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://app.joinhandshake.com/public/jobs/12299799",
+      "source": "Other",
+      "description": "BeaconFire is looking for Generative AI Engineer in Jersey City, New Jersey, United States. See this and similar jobs on Handshake.",
+      "date": "2026-12-27",
+      "timestamp": "2026-12-27T18:29:07+00:00",
+      "fetched_at": "2026-12-28T03:29:09.172125+00:00"
     },
     {
       "id": "9f63292a5cf6",
