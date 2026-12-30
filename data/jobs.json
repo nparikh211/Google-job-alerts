@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-30T00:58:30.505923+00:00",
-  "total_jobs": 15691,
+  "last_updated": "2026-12-30T11:22:05.803784+00:00",
+  "total_jobs": 15710,
   "stats": {
-    "total_companies": 6789,
+    "total_companies": 6792,
     "total_roles": 190,
     "regions": {
-      "India": 10292,
-      "Philippines": 3386,
+      "India": 10307,
+      "Philippines": 3391,
       "Remote": 1957,
       "Unknown": 135
     },
     "sources": {
-      "Other": 12283,
+      "Other": 12300,
       "Greenhouse": 758,
       "Workday": 631,
       "LinkedIn": 598,
@@ -19,8 +19,8 @@
       "iCIMS": 186,
       "Breezy": 148,
       "Lever": 117,
-      "Indeed": 112,
-      "Workable": 112,
+      "Workable": 113,
+      "Indeed": 113,
       "SmartRecruiters": 111,
       "Recruitee": 20,
       "WeWorkRemotely": 20,
@@ -32,10 +32,236 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-29"
+      "latest": "2026-12-30"
     }
   },
   "jobs": [
+    {
+      "id": "014c95090ec5",
+      "title": "AI Engineer at Ford Motor Company",
+      "company": "Ford Motor Company",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.careers.ford.com/en/job/bengaluru/ai-engineer/48560/105236628240",
+      "source": "Other",
+      "description": "AI Engineer . Job ID: 75470 ... Explore roles tailored to your interests, based on your preferences and experience. Senior Software Engineer .",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T08:53:47+00:00",
+      "fetched_at": "2026-12-30T11:22:05.592480+00:00"
+    },
+    {
+      "id": "72fa21d6edc6",
+      "title": "Senior Software Engineer at Ford Motor Company",
+      "company": "Ford Motor Company",
+      "role": "Software Engineer",
+      "regions": [
+        "India",
+        "Philippines"
+      ],
+      "link": "https://www.careers.ford.com/en/job/chennai/senior-software-engineer/48560/105236629376",
+      "source": "Other",
+      "description": "As a Senior Software Engineer , you will design, develop, and maintain ... AI Engineer . Bengaluru, India. Field Service Engineer. Philippines.",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T08:53:47+00:00",
+      "fetched_at": "2026-12-30T11:22:05.592631+00:00"
+    },
+    {
+      "id": "86add7cef3a8",
+      "title": "Senior Software Engineer , Infrastructure, Cloud Bigtable \u2014 Google Careers",
+      "company": "Unknown Company",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.google.com/about/careers/applications/jobs/results/125251886381966022-senior-software-engineer/",
+      "source": "Other",
+      "description": "Senior Software Engineer , Infrastructure, Cloud Bigtable. share. Share Senior Software Engineer , Infrastructure, Cloud Bigtable. linkCopy link; email ...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T08:44:45+00:00",
+      "fetched_at": "2026-12-30T11:22:05.592850+00:00"
+    },
+    {
+      "id": "f536a9673f3b",
+      "title": "Software Engineer I - Weekday AI - Jobs by Workable",
+      "company": "Weekday 1",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://apply.workable.com/weekday-1/j/110291CA36/",
+      "source": "Workable",
+      "description": "... looking for a motivated and technically curious Software Engineer I to join our engineering team in India. This opportunity i...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T08:38:31+00:00",
+      "fetched_at": "2026-12-30T11:22:05.592961+00:00"
+    },
+    {
+      "id": "42265c8ecbde",
+      "title": "Senior Software Engineer - DevOps - Pune, India - Careers at Rapid7",
+      "company": "Rapid7",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.rapid7.com/jobs/senior-software-engineer-devops-pune-india-26837f33-1403-4c61-902c-be860f665d3a",
+      "source": "Other",
+      "description": "Senior Software Engineer - DevOps. R12340. Pune, India. Rapid7 is a publicly traded cybersecurity company headquartered in Boston, MA, with 17 ...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T05:09:34+00:00",
+      "fetched_at": "2026-12-30T11:22:05.593463+00:00"
+    },
+    {
+      "id": "8242dcc2b5c4",
+      "title": "Lead Software Engineer - Riyadh | Malaa Careers",
+      "company": "Riyadh | Malaa Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://malaa.pinpointhq.com/postings/c896ac83-df47-41c1-9d33-994e240f845e",
+      "source": "Other",
+      "description": "Lead Software Engineer . About the Role Lead Engineers at Malaa shape the technical direction of the systems they own. You'll work on foundational ...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T04:29:00+00:00",
+      "fetched_at": "2026-12-30T11:22:05.593644+00:00"
+    },
+    {
+      "id": "5dd8bb77986e",
+      "title": "Now Hiring: 50 Full Stack Engineer Jobs in Coconut Creek, FL | Indeed",
+      "company": "Indeed",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.indeed.com/q-full-stack-engineer-l-coconut-creek,-fl-jobs.html",
+      "source": "Indeed",
+      "description": "Devops Engineer III. Easily apply. Seminole Hard Rock Support Services ... Senior Software Engineer . Caterpillar. Miramar, FL 33025. $116,605 ...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T03:24:28+00:00",
+      "fetched_at": "2026-12-30T11:22:05.733881+00:00"
+    },
+    {
+      "id": "b858833c1bab",
+      "title": "Senior Software Engineer at UnitedHealth Group",
+      "company": "UnitedHealth Group",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-software-engineer/34088/105228690448",
+      "source": "Other",
+      "description": "Senior Software Engineer ; Requisition number: 2403807 ; Job category: Technology ; Primary location: Eden Prairie, Minnesota ; Date posted: 12/29/2026 ...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T02:38:19+00:00",
+      "fetched_at": "2026-12-30T11:22:05.593793+00:00"
+    },
+    {
+      "id": "c03077c183ac",
+      "title": "Principal AI Engineer | Job Details - Cornerstone OnDemand",
+      "company": "Job Details - Cornerstone OnDemand",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/12025?c=cornerstone",
+      "source": "Other",
+      "description": "Principal AI Engineer . Hyderabad, India. req12025. Apply Now. Share. Save Job. Back to Search. Apply Now. Share. Save Job ...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T02:09:08+00:00",
+      "fetched_at": "2026-12-30T11:22:05.593963+00:00"
+    },
+    {
+      "id": "f8e62dec42d3",
+      "title": "Platform Engineer in Irving - 7-Eleven Careers",
+      "company": "7-Eleven Careers",
+      "role": "Platform Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.7-eleven.com/platform-engineer/job/R26_6523",
+      "source": "Other",
+      "description": "Apply for the Platform Engineer role in Irving at 7-Eleven. Review job details, responsibilities and qualifications to start your career.",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T02:01:08+00:00",
+      "fetched_at": "2026-12-30T11:22:05.594098+00:00"
+    },
+    {
+      "id": "ac5f8b506422",
+      "title": "Asset & Wealth Management- Cloud Engineer - Software Engineer -Associate-Dallas - gs",
+      "company": "Asset & Wealth Management",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://higher.gs.com/roles/191876",
+      "source": "Other",
+      "description": "Cloud Engineer - Software Engineer - Associate. Who We Look For: Goldman Sachs Engineers are innovators and problem-solvers who thrive in ...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T01:41:55+00:00",
+      "fetched_at": "2026-12-30T11:22:05.594242+00:00"
+    },
+    {
+      "id": "5c5071aafa65",
+      "title": "Lyft Software Engineer - Puck",
+      "company": "Puck",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://app.careerpuck.com/job-board/lyft/job/9003091002?gh_jid=9003091002",
+      "source": "Other",
+      "description": "Software Engineer . San Francisco, CA. ID: 111447. Apply Hear clips from the team. Job ID: 111447. At Lyft, our purpose is to serve and connect. We aim ...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T01:32:31+00:00",
+      "fetched_at": "2026-12-30T11:22:05.594382+00:00"
+    },
+    {
+      "id": "6abdd603d85b",
+      "title": "Python DevOps Engineer II, Security Job | Esri Career Opportunity",
+      "company": "Esri Career Opportunity",
+      "role": "DevOps Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.esri.com/careers/5328146007?gh_jid=5328146007",
+      "source": "Other",
+      "description": "2+ years of experience working as a Software Engineer or DevOps Engineer ; Developing Python applications including C/C++ modules; Continuous ...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T00:25:22+00:00",
+      "fetched_at": "2026-12-30T11:22:05.734585+00:00"
+    },
+    {
+      "id": "d3d1218c548c",
+      "title": "2027 Summer Intern | AI Software Engineer (Chicago) - Rippling",
+      "company": "2027 Summer Intern",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1",
+      "source": "Other",
+      "description": "2027 Summer Intern | AI Software Engineer (Chicago) \u00b7 About Loop \u00b7 Loop is industrializing services through AI, starting with the global supply chain.",
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T23:25:42+00:00",
+      "fetched_at": "2026-12-30T11:22:05.594538+00:00"
+    },
+    {
+      "id": "8b550a090fd9",
+      "title": "Senior DevOps Engineer - Rippling",
+      "company": "Rippling",
+      "role": "DevOps Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://ats.rippling.com/moderncampus/jobs/dfd9cc78-817e-4762-8f5e-1a2671fd622a",
+      "source": "Other",
+      "description": "Purpose: As a Senior DevOps Engineer at Modern Campus, you will be primarily responsible for automating infrastructure configurations utilizing best ...",
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T23:21:13+00:00",
+      "fetched_at": "2026-12-30T11:22:05.594694+00:00"
+    },
     {
       "id": "59d022964f78",
       "title": "Elite Insurance Partners Careers - Junior Full Stack Engineer - Jobvite",
@@ -67,6 +293,51 @@
       "fetched_at": "2026-12-30T00:58:30.200326+00:00"
     },
     {
+      "id": "5f88f1a0c993",
+      "title": "Software Engineer Job Details | Oak Ridge National Laboratory",
+      "company": "Oak Ridge National Laboratory",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ornl.gov/job/Oak-Ridge-Software-Engineer-TN-37830/1461603600/",
+      "source": "Other",
+      "description": "Software Engineer \u00b7 Requisition Id 17641 \u00b7 Overview: \u00b7 The Information Management Systems (IMS) Group, within the Safeguards and Security Technology ...",
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T22:06:02+00:00",
+      "fetched_at": "2026-12-30T11:22:05.595096+00:00"
+    },
+    {
+      "id": "0a3fa9974cc1",
+      "title": "Lead Machine Learning Engineer , Snapchat (Subscription and Monetisation)",
+      "company": "Unknown Company",
+      "role": "Machine Learning Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.snap.com/job?id=R0047891",
+      "source": "Other",
+      "description": "... Machine Learning Engineer to join Snap and lead a new machine learning ... ML engineer and technical lead for this initiative, you'll have ...",
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T21:26:59+00:00",
+      "fetched_at": "2026-12-30T11:22:05.595254+00:00"
+    },
+    {
+      "id": "f1d8974c18a2",
+      "title": "AI Engineer , Internal Business Processes - Xelix",
+      "company": "Xelix",
+      "role": "AI Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.xelix.com/jobs/8918414-ai-engineer-internal-business-processes",
+      "source": "Other",
+      "description": "About the role. We are hiring an AI Engineer to build the tools that run Xelix. You will join our new BI / Data team and report to our ...",
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T21:05:00+00:00",
+      "fetched_at": "2026-12-30T11:22:05.735497+00:00"
+    },
+    {
       "id": "9198ad440f17",
       "title": "I am hiring full stack engineer 12-15LPA : r/RemoteDevelopersIndia - Reddit",
       "company": "I am hiring full stack engineer 12",
@@ -96,6 +367,21 @@
       "date": "2026-12-29",
       "timestamp": "2026-12-29T20:56:47+00:00",
       "fetched_at": "2026-12-30T00:58:30.200629+00:00"
+    },
+    {
+      "id": "0f11bf822504",
+      "title": "Intermediate Agentic AI Engineer (C11) - Citi Careers",
+      "company": "Citi Careers",
+      "role": "AI Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.citi.com/job/irving/intermediate-agentic-ai-engineer-c11/287/105218989472",
+      "source": "Other",
+      "description": "Learn more about applying for Intermediate Agentic AI Engineer (C11) at Citi. Learn more about potential responsibilities, qualifications and ...",
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T20:52:28+00:00",
+      "fetched_at": "2026-12-30T11:22:05.736006+00:00"
     },
     {
       "id": "89096d92ea4f",
