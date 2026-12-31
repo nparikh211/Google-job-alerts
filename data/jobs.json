@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-31T11:40:58.292265+00:00",
-  "total_jobs": 15761,
+  "last_updated": "2026-12-31T19:06:49.605607+00:00",
+  "total_jobs": 15784,
   "stats": {
-    "total_companies": 6816,
+    "total_companies": 6830,
     "total_roles": 190,
     "regions": {
-      "India": 10341,
-      "Philippines": 3404,
-      "Remote": 1961,
+      "India": 10353,
+      "Philippines": 3408,
+      "Remote": 1969,
       "Unknown": 135
     },
     "sources": {
-      "Other": 12341,
-      "Greenhouse": 760,
-      "Workday": 632,
-      "LinkedIn": 598,
-      "Ashby": 552,
+      "Other": 12358,
+      "Greenhouse": 762,
+      "Workday": 634,
+      "LinkedIn": 599,
+      "Ashby": 553,
       "iCIMS": 186,
       "Breezy": 149,
       "Lever": 118,
@@ -37,6 +37,307 @@
   },
   "jobs": [
     {
+      "id": "09995fbab85e",
+      "title": "Kanishk Singh - Sr AI Full Stack Engineer - FDE - LinkedIn",
+      "company": "Kanishk Singh",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.linkedin.com/posts/kanishksinghnj_hiring-johnsonandjohnson-jnj-activity-7544247948789014529-7-23",
+      "source": "LinkedIn",
+      "description": "... Full Stack Engineer | Forward Deployed Engineer (FDE) https ... Full Stack Engineer | Forward Deployed Engineer (FDE) https ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T17:35:42+00:00",
+      "fetched_at": "2026-12-31T19:06:49.296599+00:00"
+    },
+    {
+      "id": "a7ae4ab02bd3",
+      "title": "Data Engineer \u2013 Remote | Analytica Careers - Kula",
+      "company": "Analytica Careers - Kula",
+      "role": "Data Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://careers.kula.ai/analytica/71855-data-engineer",
+      "source": "Other",
+      "description": "Analytica is seeking a Data Engineer to serve as the crucial link between clinical and operational stakeholders and the technical development team ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T16:43:08+00:00",
+      "fetched_at": "2026-12-31T19:06:49.296916+00:00"
+    },
+    {
+      "id": "e18547f9fcb5",
+      "title": "Job Application for Fullstack Software Engineer at Cardata - Greenhouse",
+      "company": "Cardata",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://job-boards.greenhouse.io/cardata/jobs/4572985009",
+      "source": "Greenhouse",
+      "description": "Fullstack Software Engineer . Canada - Remote. Apply. Ready to ... We're searching for a Full-Stack Engineer to help build and evolve our Portal.",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T16:22:41+00:00",
+      "fetched_at": "2026-12-31T19:06:49.297004+00:00"
+    },
+    {
+      "id": "f60227b49e64",
+      "title": "Senior Full Stack Engineer - Verve for Advertisers (VFA) (contract) - Greenhouse",
+      "company": "Verve",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://job-boards.greenhouse.io/verve/jobs/8988183002",
+      "source": "Greenhouse",
+      "description": "Senior Full Stack Engineer - Verve for Advertisers (VFA) (contract). Worldwide - remote. Apply. Who We Are. Verve has created a more efficient and ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T15:47:49+00:00",
+      "fetched_at": "2026-12-31T19:06:49.544375+00:00"
+    },
+    {
+      "id": "58702682d3cf",
+      "title": "Data Engineer at Barclays",
+      "company": "Barclays",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://search.jobs.barclays/job/glasgow/data-engineer/13015/105263609600",
+      "source": "Other",
+      "description": "Shweta Desale, a Cloud and DevOps Engineer , says Barclays is a great place for engineers to develop ... Senior Software Engineer (Go / Golang).",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T15:23:50+00:00",
+      "fetched_at": "2026-12-31T19:06:49.297231+00:00"
+    },
+    {
+      "id": "f795b3ceb62c",
+      "title": "Senior Software Engineer (Full Stack & Backend) @ Cloaked - Jobs",
+      "company": "Cloaked",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/cloaked/b2d69258-7b81-4c4a-87fd-0ec93fde99ad",
+      "source": "Ashby",
+      "description": "Senior Software Engineer (Full Stack & Backend). Location. New York, NY. Employment Type. Full time. Location Type. Hybrid. Department. Engineering ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T14:37:56+00:00",
+      "fetched_at": "2026-12-31T19:06:49.297307+00:00"
+    },
+    {
+      "id": "d4e15cf28210",
+      "title": "Senior Software Engineer - Detection Engineering @ SentinelOne | Accel Job Board",
+      "company": "SentinelOne",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.accel.com/companies/sentinelone/jobs/104422755-senior-software-engineer-detection-engineering",
+      "source": "Other",
+      "description": "Senior Software Engineer - Detection Engineering. SentinelOne. Software Engineering. Prague, Czechia. Posted on Dec 31, 2026. Apply now. Our ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T13:45:36+00:00",
+      "fetched_at": "2026-12-31T19:06:49.297457+00:00"
+    },
+    {
+      "id": "2820b9dc1c68",
+      "title": "Senior Software Engineer at Cross River Bank - a16z Jobs - Andreessen Horowitz",
+      "company": "Cross River Bank",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.a16z.com/jobs/cross-river-bank/8247420003--senior-software-engineer",
+      "source": "Other",
+      "description": "Explore the Senior Software Engineer role at Cross River Bank. Barcelona, Spain View the job description and apply.",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T13:15:54+00:00",
+      "fetched_at": "2026-12-31T19:06:49.297570+00:00"
+    },
+    {
+      "id": "f399deffc648",
+      "title": "Data Engineer , AWS Product BI - Job ID: 10638243 | AtoZ Amazon",
+      "company": "Job ID: 10638243 | AtoZ Amazon",
+      "role": "Data Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.amazon.jobs/en/jobs/10638243/data-engineer-aws-product-bi",
+      "source": "Other",
+      "description": "Data Engineer , AWS Product BI. Seattle, WA, USA. Full time. Posted Dec ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T13:09:34+00:00",
+      "fetched_at": "2026-12-31T19:06:49.544730+00:00"
+    },
+    {
+      "id": "1107dee6d95c",
+      "title": "Sr Staff Backend Software Engineer (Cortex Cloud) - Accel Job Board",
+      "company": "Accel Job Board",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.accel.com/companies/cortex-by-palo-alto-networks-2-99ba59f7-d27f-48a7-b8e7-38df217bd6dc/jobs/104387660-sr-staff-backend-software-engineer-cortex-cloud",
+      "source": "Other",
+      "description": "Sr Staff Backend Software Engineer (Cortex Cloud). Tel Aviv-Yafo, Israel Product Engineering Ref ID: JR-026122. Apply. Current Employees, apply here.",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T12:23:22+00:00",
+      "fetched_at": "2026-12-31T19:06:49.544998+00:00"
+    },
+    {
+      "id": "c81f1275c9be",
+      "title": "Lead Agentic AI Engineer job in Plot 20 & 21, Sector 135, Building 9, Noida - Marsh Careers",
+      "company": "Marsh Careers",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.marsh.com/global/en/job/MAMCGLOBALR376064EXTERNALENGLOBAL/Lead-Agentic-AI-Engineer",
+      "source": "Other",
+      "description": "Leader Software Engineer . OanaArsin_Image. Disable Audio Description Meet Oana, Lead Software Engineer Transcript. Recommended. Get matched! Upload ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T12:10:52+00:00",
+      "fetched_at": "2026-12-31T19:06:49.297708+00:00"
+    },
+    {
+      "id": "afb3dc8b6c04",
+      "title": "Senior DevOps Engineer \u2013 Data (Python / Databricks) - Rabobank.jobs",
+      "company": "Rabobank.jobs",
+      "role": "DevOps Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://rabobank.jobs/en/job/senior-devops-engineer-data-python-databricks/JR_00149126/",
+      "source": "Other",
+      "description": "A job with impact? Become Senior DevOps Engineer \u2013 Data (Python / Databricks) at Rabobank in Utrecht. View this job and discover your ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T11:48:19+00:00",
+      "fetched_at": "2026-12-31T19:06:49.297882+00:00"
+    },
+    {
+      "id": "a17f6fa1b92a",
+      "title": "Software Engineer II - R1 RCM",
+      "company": "R1 RCM",
+      "role": "Software Engineer",
+      "regions": [
+        "India",
+        "Remote"
+      ],
+      "link": "https://www.r1rcm.com/careers/jobs/software-engineer-ii-2049",
+      "source": "Other",
+      "description": "Software Engineer II. Apply. Location Noida, India. Time Type Full time ... ML Engineer (R37). Remote, USA Full time \u00b7 ML Ops Engineer (R37). Remote ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T11:10:30+00:00",
+      "fetched_at": "2026-12-31T19:06:49.297984+00:00"
+    },
+    {
+      "id": "71958b6cef5b",
+      "title": "Software Engineer @Siemens Mobility Egypt - Job Detail | Careers Marketplace",
+      "company": "Job Detail | Careers Marketplace",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/534301",
+      "source": "Other",
+      "description": "Today, we are recruiting for a Software Engineer to join our Rolling Stock team in Egypt. This is an excellent career opportunity for professionals ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T10:51:24+00:00",
+      "fetched_at": "2026-12-31T19:06:49.545524+00:00"
+    },
+    {
+      "id": "b2c280276aca",
+      "title": "Software Engineer - Pearson | Built In",
+      "company": "Pearson | Built In",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://builtin.com/job/software-engineer/12805581",
+      "source": "Other",
+      "description": "Pearson is hiring for a Remote Software Engineer in United Kingdom. Find more details about the job and how to apply at Built In.",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T10:44:22+00:00",
+      "fetched_at": "2026-12-31T19:06:49.545606+00:00"
+    },
+    {
+      "id": "a64df81740ad",
+      "title": "Platform Engineer III (SAP) Job Details | Aflac, Incorporated",
+      "company": "Aflac, Incorporated",
+      "role": "Platform Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.aflac.com/job/Platform-Engineer-III-%28SAP%29-GA/1442379700/",
+      "source": "Other",
+      "description": "Platform Engineer III (SAP). The Company: Aflac Incorporated. The Location: GA, US. The Division: Digital Services. Job Id: 10059. Salary Range ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T10:23:35+00:00",
+      "fetched_at": "2026-12-31T19:06:49.545846+00:00"
+    },
+    {
+      "id": "d5d9bb55827c",
+      "title": "Software Engineer at Lyft - Memorisely",
+      "company": "Lyft",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.memorisely.com/jobs/gh-lyft-9003104002",
+      "source": "Other",
+      "description": "Senior Software Engineer , RiderLyft \u00b7 San Francisco, CA \u00b7 Data Engineer - Corporate Data, Analytics & AILyft \u00b7 Toronto, Canada. The most ambitious ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T09:55:42+00:00",
+      "fetched_at": "2026-12-31T19:06:49.298068+00:00"
+    },
+    {
+      "id": "0ee8934cef95",
+      "title": "Software Engineer , Platform Engineering at micro1 - Memorisely",
+      "company": "micro1",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.memorisely.com/jobs/hm-micro1--software-engineer-platform-engineering",
+      "source": "Other",
+      "description": "Job Title: Software Engineer , Platform Engineering. Job Type: Full-time. Location: Remote. The Role. We're looking for a Full-Stack Engineer who ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T09:55:42+00:00",
+      "fetched_at": "2026-12-31T19:06:49.298188+00:00"
+    },
+    {
+      "id": "75b9657e0965",
+      "title": "Data Engineer , Amazon Customer Service - Job ID: 10606994",
+      "company": "Job ID: 10606994",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.amazon.jobs/it/jobs/10606994/data-engineer-amazon-customer-service",
+      "source": "Other",
+      "description": "Data Engineer , Amazon Customer Service. Hyderabad, TS, IND. A tempo pieno. Pubblicato il giorno 17 nov 2026. ID: 10606994. Invia candidatura. Salva ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T09:43:09+00:00",
+      "fetched_at": "2026-12-31T19:06:49.298298+00:00"
+    },
+    {
+      "id": "4e4c2638d5f5",
+      "title": "Aerospace Sr. Software Engineer (Starfall) - SpaceX - Space Crew",
+      "company": "SpaceX - Space Crew",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://spacecrew.com/space-jobs/myb88vfw-spacex-aerospace-sr-software-engineer-starfall",
+      "source": "Other",
+      "description": "SpaceX is hiring a Aerospace Sr. Software Engineer (Starfall) in Hawthorne, CA, United States. Apply now and find thousands of space jobs on the ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T09:38:42+00:00",
+      "fetched_at": "2026-12-31T19:06:49.298449+00:00"
+    },
+    {
       "id": "c386abe4f8fa",
       "title": "Active Directory DevOps Engineer - Rabobank.jobs",
       "company": "Rabobank.jobs",
@@ -52,6 +353,21 @@
       "fetched_at": "2026-12-31T11:40:58.218970+00:00"
     },
     {
+      "id": "d5e7869e49b4",
+      "title": "Associate Scientific Software Engineer - Myworkdayjobs.com",
+      "company": "Thejacksonlaboratory",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/External_JAX/job/Associate-Scientific-Software-Engineer_JR006495",
+      "source": "Workday",
+      "description": "The Associate Scientific Software Engineer collaborates closely with scientists across JAX to develop advanced scientific software applications ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T07:57:34+00:00",
+      "fetched_at": "2026-12-31T19:06:49.298507+00:00"
+    },
+    {
       "id": "3cc3dff2f9f0",
       "title": "Lead, Software Engineer - Front-End - Top Secret Clearance at L3Harris Technologies",
       "company": "L3Harris Technologies",
@@ -65,6 +381,36 @@
       "date": "2026-12-31",
       "timestamp": "2026-12-31T07:22:09+00:00",
       "fetched_at": "2026-12-31T11:40:58.219262+00:00"
+    },
+    {
+      "id": "3e7602b3d34f",
+      "title": "Senior Software Engineer - Myworkdayjobs.com",
+      "company": "Seic",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---Chicago/Senior-Software-Engineer_R0039010/apply",
+      "source": "Workday",
+      "description": "... Senior Software Engineer on our product team to help build out our core data pipelines and our distributed computation engine. You'll take ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T06:54:01+00:00",
+      "fetched_at": "2026-12-31T19:06:49.298564+00:00"
+    },
+    {
+      "id": "97edb859e842",
+      "title": "Senior Software Engineer at Possible Finance - The Impact Job",
+      "company": "Possible Finance",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.theimpactjob.com/jobs/908170173-senior-software-engineer",
+      "source": "Other",
+      "description": "Senior Software Engineer . Possible Finance \u2022 Full-time \u2022 Remote (Seattle ... Senior Machine Learning Engineer \u00b7 Possible Finance \u2022 Full-time ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T06:46:07+00:00",
+      "fetched_at": "2026-12-31T19:06:49.298668+00:00"
     },
     {
       "id": "9c114d1757d4",
