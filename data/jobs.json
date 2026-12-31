@@ -1,30 +1,30 @@
 {
-  "last_updated": "2026-12-31T00:41:26.770024+00:00",
-  "total_jobs": 15738,
+  "last_updated": "2026-12-31T11:40:58.292265+00:00",
+  "total_jobs": 15761,
   "stats": {
-    "total_companies": 6807,
+    "total_companies": 6816,
     "total_roles": 190,
     "regions": {
-      "India": 10328,
-      "Philippines": 3394,
+      "India": 10341,
+      "Philippines": 3404,
       "Remote": 1961,
       "Unknown": 135
     },
     "sources": {
-      "Other": 12322,
+      "Other": 12341,
       "Greenhouse": 760,
       "Workday": 632,
       "LinkedIn": 598,
-      "Ashby": 551,
+      "Ashby": 552,
       "iCIMS": 186,
       "Breezy": 149,
-      "Lever": 117,
+      "Lever": 118,
+      "Indeed": 114,
       "Workable": 113,
-      "Indeed": 113,
       "SmartRecruiters": 111,
       "Recruitee": 20,
       "WeWorkRemotely": 20,
-      "Jobvite": 15,
+      "Jobvite": 16,
       "BrassRing": 12,
       "Taleo": 9,
       "ADP": 7,
@@ -32,10 +32,280 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-30"
+      "latest": "2026-12-31"
     }
   },
   "jobs": [
+    {
+      "id": "c386abe4f8fa",
+      "title": "Active Directory DevOps Engineer - Rabobank.jobs",
+      "company": "Rabobank.jobs",
+      "role": "DevOps Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://rabobank.jobs/en/job/active-directory-devops-engineer/JR_00149666/",
+      "source": "Other",
+      "description": "A job with impact? Become Active Directory DevOps Engineer at Rabobank in Utrecht. View this job and discover your possibilities at Rabobank.",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T08:50:47+00:00",
+      "fetched_at": "2026-12-31T11:40:58.218970+00:00"
+    },
+    {
+      "id": "3cc3dff2f9f0",
+      "title": "Lead, Software Engineer - Front-End - Top Secret Clearance at L3Harris Technologies",
+      "company": "L3Harris Technologies",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.l3harris.com/en/job/patrick-air-force-base/lead-software-engineer-front-end-top-secret-clearance/4832/105267106240",
+      "source": "Other",
+      "description": "Lead, Software Engineer - Front-End - Top Secret Clearance \u00b7 Deploy and maintain applications in AWS, ensuring scalability, security, resilience, and ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T07:22:09+00:00",
+      "fetched_at": "2026-12-31T11:40:58.219262+00:00"
+    },
+    {
+      "id": "9c114d1757d4",
+      "title": "Software Engineer \u2013 Applied AI (Python) - Gartner Careers",
+      "company": "Gartner Careers",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.gartner.com/jobs/job/108775-software-engineer-applied-ai-python/",
+      "source": "Other",
+      "description": "Software Engineer \u2013 Applied AI (Python). Irving, Texas / Stamford ... Gartner is looking for an AI Engineer to join our Applied AI team in ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T06:41:19+00:00",
+      "fetched_at": "2026-12-31T11:40:58.219469+00:00"
+    },
+    {
+      "id": "69bc3da36c43",
+      "title": "Software Engineer I, Hardware Test - 6647 @ Shield - Jobs",
+      "company": "Shield",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.ashbyhq.com/shield/f4f24ca8-3345-4078-bdfb-f4da4dbd30cc?locationId=1f89654e-9348-46a5-8069-73cb907d96ba",
+      "source": "Ashby",
+      "description": "... Software Engineer II to build software for automated production test stands that functionally test X-BAT avionics and aircraft electrical ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T06:35:59+00:00",
+      "fetched_at": "2026-12-31T11:40:58.219595+00:00"
+    },
+    {
+      "id": "eced34afd06e",
+      "title": "Full Stack Java/AWS Senior Lead Software Engineer - JPMorgan Chase",
+      "company": "JPMorgan Chase",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/210810995/?lastSelectedFacet=POSTING_DATES&selectedPostingDatesFacet=30",
+      "source": "Other",
+      "description": "Full Stack Java/AWS Senior Lead Software Engineer . New York, NY, United States. Apply Now. Job Information. Job Identification 210810995; Job Category ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T06:25:19+00:00",
+      "fetched_at": "2026-12-31T11:40:58.219821+00:00"
+    },
+    {
+      "id": "f2ccaa5d0bab",
+      "title": "Staff - Software Engineer - American Express Careers",
+      "company": "Staff",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.americanexpress.com/en/sites/CX_1/jobs/preview/26018522",
+      "source": "Other",
+      "description": "Staff - Software Engineer . Phoenix, AZ, United States (Hybrid). Apply Now. Job Description. Staff Engineer \u2013 Site Reliability Engineering. The Site ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T06:20:57+00:00",
+      "fetched_at": "2026-12-31T11:40:58.067756+00:00"
+    },
+    {
+      "id": "7878914bed3d",
+      "title": "Data Engineer - Athletics - TeamWork Online",
+      "company": "Athletics - TeamWork Online",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.teamworkonline.com/baseball-jobs/athletics-jobs/athletics-jobs/data-engineer-2205300",
+      "source": "Other",
+      "description": "Description: The Athletics are seeking an entry-level Data Engineer to help build and maintain the data systems that support Baseball Operations.",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:22+00:00",
+      "fetched_at": "2026-12-31T11:40:58.068160+00:00"
+    },
+    {
+      "id": "b96af5f0f287",
+      "title": "Bellota Labs - Senior Software Engineer \u2014 Training & Marketing - Lever",
+      "company": "Bellotalabs",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.lever.co/bellotalabs/26064b1b-19d1-4e05-94c3-5ab553264b31",
+      "source": "Lever",
+      "description": "We're looking for a Senior Software Engineer to join the team building the best online poker training site ClubWPT Gold. Our team delivers the ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T04:20:15+00:00",
+      "fetched_at": "2026-12-31T11:40:58.068305+00:00"
+    },
+    {
+      "id": "ed35dacf3104",
+      "title": "Senior Software Engineer (Full-Stack) - Truveta - Built In",
+      "company": "Stack) - Truveta - Built In",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://builtin.com/job/senior-software-engineer-full-stack/14035097",
+      "source": "Other",
+      "description": "Truveta is hiring for a Senior Software Engineer (Full-Stack) in Hyderabad, Telangana, IND ... As a Senior Full Stack Engineer , you will work on ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T04:19:00+00:00",
+      "fetched_at": "2026-12-31T11:40:58.068486+00:00"
+    },
+    {
+      "id": "c5fabb6e9e39",
+      "title": "Senior Software Engineer \u2013 Career Advising & Professional Development - MIT CAPD",
+      "company": "MIT CAPD",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://capd.mit.edu/jobs/brex-senior-software-engineer/",
+      "source": "Other",
+      "description": "Senior Software Engineer ... Design and build strong, resilient, and robust APIs, libraries, and tools to power Brex engineers and operations. Architect ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T03:55:25+00:00",
+      "fetched_at": "2026-12-31T11:40:58.220385+00:00"
+    },
+    {
+      "id": "f14d979e59d5",
+      "title": "Software Engineer \u2013 AI/ML in Bangalore, India | Product and Engineering at Cisco",
+      "company": "Cisco",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2033880EXTERNALENGLOBAL/Software-Engineer-AI-ML",
+      "source": "Other",
+      "description": "Your Impact. As a Software Engineer specialising in Artificial Intelligence and Machine Learning, you will play a key role in designing, developing ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T03:45:54+00:00",
+      "fetched_at": "2026-12-31T11:40:58.068696+00:00"
+    },
+    {
+      "id": "f70256348602",
+      "title": "Senior Software Engineer , Security and Privacy - Careers - Google",
+      "company": "Careers - Google",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.google.com/about/careers/applications/jobs/results/110122606383768262-senior-software-engineer",
+      "source": "Other",
+      "description": "Senior Software Engineer , Security and Privacy. share. Share Senior Software Engineer , Security and Privacy. linkCopy link; emailEmail a friend.",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T03:41:09+00:00",
+      "fetched_at": "2026-12-31T11:40:58.220758+00:00"
+    },
+    {
+      "id": "d436d25eda05",
+      "title": "Sr AI Engineer I - American Express Careers",
+      "company": "American Express Careers",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.americanexpress.com/en/sites/CX_1/job/26016539/?location=LONDON%25252525252525252C+LONDON%25252525252525252C+United+Kingdom&locationId=300000050634837&locationLevel=city&mode=location&radius=0&radiusUnit=KM&intlink=gb-amex-career-en-gb-london-explore-all-jobs",
+      "source": "Other",
+      "description": "Sr AI Engineer I. LONDON, LONDON, \u30a4\u30ae\u30ea\u30b9 (\u6df7\u5408). \u4eca\u3059\u3050\u5fdc\u52df. \u30b8\u30e7\u30d6\u6458\u8981. The Enterprise Technology Services organization partners with every part of ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T02:28:00+00:00",
+      "fetched_at": "2026-12-31T11:40:58.069160+00:00"
+    },
+    {
+      "id": "64840a7a2b93",
+      "title": "Software Engineer (Full-Stack) at UnitedHealth Group",
+      "company": "UnitedHealth Group",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.unitedhealthgroup.com/job/minnetonka/software-engineer-full-stack/34088/105265143248",
+      "source": "Other",
+      "description": "Software Engineer (Full-Stack) ; Requisition number: 2403574 ; Job category: Technology ; Primary location: Minnetonka, Minnesota ; Date posted: 12/30/ ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T01:12:05+00:00",
+      "fetched_at": "2026-12-31T11:40:58.069332+00:00"
+    },
+    {
+      "id": "2be673c0895a",
+      "title": "Backend Software Engineer , SI Data Infra - Tesla",
+      "company": "Tesla",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.tesla.com/en_PR/careers/search/job/backend-software-engineer-si-data-infra-290048",
+      "source": "Other",
+      "description": "Apply for the Backend Software Engineer , SI Data Infra position in Palo Alto, California.",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T00:27:20+00:00",
+      "fetched_at": "2026-12-31T11:40:58.069522+00:00"
+    },
+    {
+      "id": "a781297e7fd2",
+      "title": "SageCor Solutions Careers - Cloud Software Engineer 2 (FST - 159) - Jobvite",
+      "company": "Sagecor",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.jobvite.com/sagecor/job/ocJeBfwu",
+      "source": "Jobvite",
+      "description": "Cloud Software Engineer 2 (FST - 159) \u00b7 Hanover, Maryland \u00b7 Description \u00b7 Share \u00b7 Similar Jobs.",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T00:20:36+00:00",
+      "fetched_at": "2026-12-31T11:40:58.221164+00:00"
+    },
+    {
+      "id": "ad2663908825",
+      "title": "Site Reliability Engineer 2 - Oracle Careers",
+      "company": "Oracle Careers",
+      "role": "Site Reliability Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.oracle.com/en/sites/jobsearch/job/354911/?amp;utm_source=google&utm_medium=search+engine",
+      "source": "Other",
+      "description": "Experience as a DevOps Engineer or Site Reliability Engineer , with an OCI certification and practical experience managing OCI environments based on ...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T23:42:42+00:00",
+      "fetched_at": "2026-12-31T11:40:58.069841+00:00"
+    },
+    {
+      "id": "c523d06ca072",
+      "title": "Site Reliability Engineer 2 - Oracle Careers",
+      "company": "Oracle Careers",
+      "role": "Site Reliability Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.oracle.com/en/sites/jobsearch/job/354911/?utm_source=google",
+      "source": "Other",
+      "description": "Experience as a DevOps Engineer or Site Reliability Engineer , with an OCI certification and practical experience managing OCI environments based on ...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T22:49:11+00:00",
+      "fetched_at": "2026-12-31T11:40:58.221307+00:00"
+    },
     {
       "id": "f20e6184f734",
       "title": "AI Engineer - Paychex Client Site",
@@ -50,6 +320,21 @@
       "date": "2026-12-30",
       "timestamp": "2026-12-30T22:35:56+00:00",
       "fetched_at": "2026-12-31T00:41:26.618667+00:00"
+    },
+    {
+      "id": "7381e5ceecbf",
+      "title": "DevOps & Cloud Engineer in Warsaw, Masovian, Poland | Information Technology at Roche",
+      "company": "Roche",
+      "role": "Cloud Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.roche.com/global/en/job/202612-133378/DevOps-Cloud-Engineer",
+      "source": "Other",
+      "description": "... DevOps Engineer - RDT Digital Operations and Reliability. Available in 3 locations. Category Information Technology. IT Software Engineer - RDT ...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T22:11:30+00:00",
+      "fetched_at": "2026-12-31T11:40:58.070121+00:00"
     },
     {
       "id": "24a16ba5a65e",
@@ -67,6 +352,21 @@
       "fetched_at": "2026-12-31T00:41:26.618829+00:00"
     },
     {
+      "id": "42bc35812a7d",
+      "title": "Senior Software Engineer at General Orbit Company - Gusto",
+      "company": "General Orbit Company",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.gusto.com/postings/general-orbit-company-senior-software-engineer-28274d47-4cd7-4e97-9451-542f763d4033",
+      "source": "Other",
+      "description": "General Orbit is seeking a Senior Software Engineer to help turn complex magnetic estimation and navigation algorithms into robust production ...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T21:46:54+00:00",
+      "fetched_at": "2026-12-31T11:40:58.070570+00:00"
+    },
+    {
       "id": "311b791b1654",
       "title": "Forward Deployed AI Engineer at Kyron Medical, Inc. - Gusto",
       "company": "Kyron Medical, Inc.",
@@ -80,6 +380,21 @@
       "date": "2026-12-30",
       "timestamp": "2026-12-30T21:45:01+00:00",
       "fetched_at": "2026-12-31T00:41:26.619051+00:00"
+    },
+    {
+      "id": "7d9e002a58b5",
+      "title": "Modeling and Simulation Software Engineer Jobs and Careers at Leidos in Beavercreek",
+      "company": "Leidos in Beavercreek",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.leidos.com/en/job/beavercreek/modeling-and-simulation-software-engineer/46819/102906158256",
+      "source": "Other",
+      "description": "Enjoy a career with Leidos, a tech leader serving smarter innovations. Learn about the Modeling and Simulation Software Engineer job in ...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T21:35:45+00:00",
+      "fetched_at": "2026-12-31T11:40:58.222462+00:00"
     },
     {
       "id": "f719403d6adc",
@@ -112,6 +427,21 @@
       "fetched_at": "2026-12-31T00:41:26.619202+00:00"
     },
     {
+      "id": "859e4738914f",
+      "title": "Senior Data Engineer (Databricks) - Toronto, ON - Indeed.com",
+      "company": "Toronto, ON - Indeed.com",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://ca.indeed.com/viewjob?jk=aefd939a6f9e6b9f",
+      "source": "Indeed",
+      "description": "Senior Data Engineer (Databricks) ... Jobs with similar titles. Big Data Engineer Jobs In Toronto, ON jobs \u00b7 Data Platform Engineer Jobs In Toronto, ON ...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T21:14:05+00:00",
+      "fetched_at": "2026-12-31T11:40:58.071230+00:00"
+    },
+    {
       "id": "c9f9b77b8dd0",
       "title": "Lyft Software Engineer - Puck",
       "company": "Puck",
@@ -140,6 +470,21 @@
       "date": "2026-12-30",
       "timestamp": "2026-12-30T20:26:05+00:00",
       "fetched_at": "2026-12-31T00:41:26.708482+00:00"
+    },
+    {
+      "id": "9f5dc77e8d83",
+      "title": "Software Engineer III - Fullstack, AWS - JPMorgan Chase",
+      "company": "Fullstack, AWS - JPMorgan Chase",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811943/?es_p=6591991",
+      "source": "Other",
+      "description": "We have an exciting and rewarding opportunity for you to take your software engineering career to the next level. As a Software Engineer III at ...",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T19:49:01+00:00",
+      "fetched_at": "2026-12-31T11:40:58.071522+00:00"
     },
     {
       "id": "ef0ea2df3df8",
