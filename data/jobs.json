@@ -1,21 +1,21 @@
 {
-  "last_updated": "2027-01-01T11:54:45.771250+00:00",
-  "total_jobs": 15820,
+  "last_updated": "2027-01-01T19:06:38.146677+00:00",
+  "total_jobs": 15835,
   "stats": {
-    "total_companies": 6847,
+    "total_companies": 6854,
     "total_roles": 190,
     "regions": {
-      "India": 10382,
-      "Philippines": 3415,
+      "India": 10394,
+      "Philippines": 3418,
       "Remote": 1969,
       "Unknown": 135
     },
     "sources": {
-      "Other": 12389,
-      "Greenhouse": 762,
-      "Workday": 634,
+      "Other": 12401,
+      "Greenhouse": 763,
+      "Workday": 635,
       "LinkedIn": 599,
-      "Ashby": 556,
+      "Ashby": 557,
       "iCIMS": 186,
       "Breezy": 149,
       "Lever": 119,
@@ -37,6 +37,171 @@
   },
   "jobs": [
     {
+      "id": "d3dbd40c6f9f",
+      "title": "Senior Software Engineer at EliseAI - a16z Jobs - Andreessen Horowitz",
+      "company": "EliseAI",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.a16z.com/jobs/eliseai/623e129d-500d-4ec9-99ec-a4798d76621f--senior-software-engineer",
+      "source": "Other",
+      "description": "Explore the Senior Software Engineer role at EliseAI. New York City \u00b7 New York, NY, United States View the job description and apply.",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T18:25:21+00:00",
+      "fetched_at": "2027-01-01T19:06:38.017350+00:00"
+    },
+    {
+      "id": "742f7003f247",
+      "title": "Senior/Principal Software Engineer - Full Stack @ Endurance Energy - Jobs",
+      "company": "Endurance Energy",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/endurance-energy/f8b3d108-da6f-4a91-ab44-af941793ada2",
+      "source": "Ashby",
+      "description": "... Software Engineer at Endurance, you will build software to optimize and accelerate every aspect of the company. As we scale from our first hundred ...",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T18:13:35+00:00",
+      "fetched_at": "2027-01-01T19:06:38.017476+00:00"
+    },
+    {
+      "id": "6ccbdb291a03",
+      "title": "Full Stack Engineer (Mid-Level) | Careers at NoshBox",
+      "company": "NoshBox",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.noshboxapp.com/careers/full-stack-engineer",
+      "source": "Other",
+      "description": "Full Stack Engineer (Mid-Level) at NoshBox. NoshBox is a food marketplace and restaurant SaaS platform out to fix the broken economics of ...",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T17:45:37+00:00",
+      "fetched_at": "2027-01-01T19:06:38.017572+00:00"
+    },
+    {
+      "id": "ec9c6699e0ff",
+      "title": "Sr Lead Software Engineer - Python Engineering - Chase- Candidate Experience page Careers",
+      "company": "Sr Lead Software Engineer",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210784683/?keyword=software+engineer&latitude=39.98859&longitude=-83.04099&mode=zipcode&radius=25&radiusUnit=MI&workLocationCountryCode=US&zipcode=43212",
+      "source": "Other",
+      "description": "As a Senior Lead Software Engineer at JPMorganChase within the Chief Technology Office, you are an integral part of an agile team that works to ...",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T16:47:31+00:00",
+      "fetched_at": "2027-01-01T19:06:38.081720+00:00"
+    },
+    {
+      "id": "a223165ddff3",
+      "title": "Senior SLAM Software Engineer , RIVR - Job ID: 10570662 | AtoZ Amazon",
+      "company": "Job ID: 10570662 | AtoZ Amazon",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://www.amazon.jobs/de/jobs/10570662/senior-slam-software-engineer-rivr",
+      "source": "Other",
+      "description": "Senior SLAM Software Engineer , RIVR. Zurich, CHE. Vollzeit. Gepostet am 6 ... Senior Data Engineer Robotics Data Platform, RIVR. Job Senior Data ...",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T16:40:03+00:00",
+      "fetched_at": "2027-01-01T19:06:38.081849+00:00"
+    },
+    {
+      "id": "9e37e6f91902",
+      "title": "Apply - Expert Opportunity - Frontend Engineer ($150\u2013175/hr) - Begun",
+      "company": "Apply",
+      "role": "Frontend Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://app.begun.com/opportunities/expert-opportunity-frontend-engineer-150-175-hr/apply",
+      "source": "Other",
+      "description": "Apply for Frontend Engineer . Fill out the form below to apply. We'll review your application and get back to you. First name *. Last name *. Email ...",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T16:07:17+00:00",
+      "fetched_at": "2027-01-01T19:06:38.017867+00:00"
+    },
+    {
+      "id": "15c31e259c68",
+      "title": "LineVision, Inc. - Senior Software Engineer , MLOps - Paylocity",
+      "company": "LineVision, Inc.",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://recruiting.paylocity.com/recruiting/jobs/Details/4700741/LineVision-Inc/Senior-Software-Engineer-MLOps",
+      "source": "Other",
+      "description": "We are seeking a Senior Software Engineer , MLOps to join our sensor algorithm squad and take LineVision's computationally intensive data science and ...",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T15:45:11+00:00",
+      "fetched_at": "2027-01-01T19:06:38.018020+00:00"
+    },
+    {
+      "id": "b4b18f974ef3",
+      "title": "Job Application for AI Engineer at Newsweek - Greenhouse",
+      "company": "Newsweek",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://job-boards.greenhouse.io/newsweek/jobs/4739366006",
+      "source": "Greenhouse",
+      "description": "Headquartered in New York City, Newsweek also publishes international editions in EMEA and Asia. AI Engineer . Applied AI & Data Platforms | Newsweek.",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T14:48:16+00:00",
+      "fetched_at": "2027-01-01T19:06:38.018093+00:00"
+    },
+    {
+      "id": "5221d126ba03",
+      "title": "Senior Software Engineer job | jobs at DHL Group",
+      "company": "DHL Group",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.dhl.com/eu/nl/job/DPDHGLOBALAV394800NLEUEXTERNAL/Senior-Software-Engineer",
+      "source": "Other",
+      "description": "Apply for Senior Software Engineer job with DHL Group in Chennai, Tamil N\u0101du, India ... We are looking for an experienced Senior Data Engineer to join ...",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T14:20:38+00:00",
+      "fetched_at": "2027-01-01T19:06:38.018214+00:00"
+    },
+    {
+      "id": "d5b8dab3ea78",
+      "title": "Careers at Sony Interactive Entertainment I Staff Data Engineer",
+      "company": "Sony Interactive Entertainment I Staff Data Engineer",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.playstation.com/staff-data-engineer/job/6232151004",
+      "source": "Other",
+      "description": "Join Sony Interactive Entertainment in Dublin, D! Apply for the Staff Data Engineer role today and start your journey with us.",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T12:32:25+00:00",
+      "fetched_at": "2027-01-01T19:06:38.018387+00:00"
+    },
+    {
+      "id": "f8277edde3c3",
+      "title": "Software Engineer \u2013 Configuration Platforms - Job Detail | Careers Marketplace - Siemens",
+      "company": "Job Detail | Careers Marketplace - Siemens",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/529593",
+      "source": "Other",
+      "description": "Then it seems like you'd make a great addition to our vibrant international team. We are looking for: Senior Software Engineer \u2013 Configuration ...",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T11:47:51+00:00",
+      "fetched_at": "2027-01-01T19:06:38.082561+00:00"
+    },
+    {
       "id": "01cbb14c8193",
       "title": "Software Engineer in Test - Engineering Development Group - MathWorks Jobs",
       "company": "Software Engineer in Test",
@@ -50,6 +215,21 @@
       "date": "2027-01-01",
       "timestamp": "2027-01-01T10:18:10+00:00",
       "fetched_at": "2027-01-01T11:54:45.474526+00:00"
+    },
+    {
+      "id": "3083a3ceefa2",
+      "title": "Sr Lead Software Engineer - Full Stack - Myworkdayjobs.com",
+      "company": "Toyota",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://toyota.wd503.myworkdayjobs.com/es/TMNA/job/Sr-Lead-Software-Engineer---Full-Stack_10340301",
+      "source": "Workday",
+      "description": "AWS certifications (Solutions Architect, Developer Associate, or DevOps Engineer ) ... Full Stack Engineer . locations: Plano, Texas. time type: Tiempo ...",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T10:05:23+00:00",
+      "fetched_at": "2027-01-01T19:06:38.018777+00:00"
     },
     {
       "id": "0a525ff4e642",
@@ -67,6 +247,21 @@
       "fetched_at": "2027-01-01T11:54:45.474842+00:00"
     },
     {
+      "id": "0f3a19ea96f1",
+      "title": "Senior AI Engineer (All Genders) - Jobs at Schaeffler",
+      "company": "Schaeffler",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.schaeffler.com/job/Wroclaw-Senior-AI-Engineer-%28All-Genders%29-50-086/1468673133/?locale=en_US",
+      "source": "Other",
+      "description": "Wroclaw Senior AI Engineer (All Genders), 50-086.",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T09:32:30+00:00",
+      "fetched_at": "2027-01-01T19:06:38.019197+00:00"
+    },
+    {
       "id": "768e3e09b22b",
       "title": "Senior Software Engineer - Allseas",
       "company": "Allseas",
@@ -80,6 +275,36 @@
       "date": "2027-01-01",
       "timestamp": "2027-01-01T09:09:44+00:00",
       "fetched_at": "2027-01-01T11:54:45.474962+00:00"
+    },
+    {
+      "id": "9327d6451d90",
+      "title": "Data Engineer - Rippling",
+      "company": "Rippling",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://ats.rippling.com/ontrac-ai/jobs/1a5b602d-d690-425d-b079-f96eca238d86",
+      "source": "Other",
+      "description": "Data Engineer . Build What's Next at OnTrac AI. Data Engineer . About OnTrac AI. OnTrac AI is an advanced technology solutions firm. Our core focus is ...",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T08:22:48+00:00",
+      "fetched_at": "2027-01-01T19:06:38.019504+00:00"
+    },
+    {
+      "id": "73d7ec50bfe8",
+      "title": "Lead Agentic AI Engineer job in Plot 20 & 21, Sector 135, Building 9, Noida - Marsh Careers",
+      "company": "Marsh Careers",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.marsh.com/global/en/job/R_376064/Lead-Agentic-AI-Engineer",
+      "source": "Other",
+      "description": "Meet Oana Leader Software Engineer . OanaArsin_Image. Disable Audio ... We are looking for a Lead Agentic AI Engineer to drive transformational, high- ...",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T08:13:58+00:00",
+      "fetched_at": "2027-01-01T19:06:38.019608+00:00"
     },
     {
       "id": "2e40f0038690",
