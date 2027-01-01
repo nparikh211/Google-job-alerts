@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-31T19:06:49.605607+00:00",
-  "total_jobs": 15784,
+  "last_updated": "2027-01-01T00:58:39.880298+00:00",
+  "total_jobs": 15800,
   "stats": {
-    "total_companies": 6830,
+    "total_companies": 6837,
     "total_roles": 190,
     "regions": {
-      "India": 10353,
-      "Philippines": 3408,
+      "India": 10364,
+      "Philippines": 3413,
       "Remote": 1969,
       "Unknown": 135
     },
     "sources": {
-      "Other": 12358,
+      "Other": 12371,
       "Greenhouse": 762,
       "Workday": 634,
       "LinkedIn": 599,
-      "Ashby": 553,
+      "Ashby": 555,
       "iCIMS": 186,
       "Breezy": 149,
       "Lever": 118,
@@ -28,14 +28,104 @@
       "BrassRing": 12,
       "Taleo": 9,
       "ADP": 7,
-      "Wellfound": 3
+      "Wellfound": 4
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2026-12-31"
+      "latest": "2027-01-01"
     }
   },
   "jobs": [
+    {
+      "id": "9b33f05347ed",
+      "title": "Cloud Engineer | Careers at Parsons",
+      "company": "Parsons",
+      "role": "Cloud Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.parsons.com/jobs/cloud-engineer-baltimore-r-189930-jobs--engineering--",
+      "source": "Other",
+      "description": "Join Parsons as a Cloud Engineer and contribute to innovative projects in US - MD (Field Location). Explore how your skills can drive solutions in ...",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T00:21:35+00:00",
+      "fetched_at": "2027-01-01T00:58:39.826877+00:00"
+    },
+    {
+      "id": "b64e8518788c",
+      "title": "Software Engineer II - Java @ MeridianLink - Jobs",
+      "company": "Meridianlink",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/meridianlink/45fc3e3a-475c-49d9-ab81-6468b8231eff",
+      "source": "Ashby",
+      "description": "The Software Engineer II - Java supports Task Automation Platform. Task Automation Platform lets our customers automate their lending workflows ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T21:31:56+00:00",
+      "fetched_at": "2027-01-01T00:58:39.696105+00:00"
+    },
+    {
+      "id": "a245b94acec8",
+      "title": "Sr. Front-End / Full Stack Engineer (React, TypeScript & Java/Spring Boot) - eFinancialCareers",
+      "company": "Sr. Front",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Sr_Front-End__Full_Stack_Engineer_React_TypeScript__JavaSpring_Boot.id25125831",
+      "source": "Other",
+      "description": "Front-End/ Fullstack Engineer do at Clover? In this role, you will ... Senior Software Engineer . Fiserv, Inc. Sunnyvale, United States. 21 days ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T21:17:53+00:00",
+      "fetched_at": "2027-01-01T00:58:39.696474+00:00"
+    },
+    {
+      "id": "ea690a3daad2",
+      "title": "SRE- Cloud Engineer II - Oracle Careers",
+      "company": "SRE",
+      "role": "Cloud Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.oracle.com/en/sites/jobsearch/job/347152/?amp%25252525253Butm_source=googleutm_medium&utm_source=google",
+      "source": "Other",
+      "description": "SRE- Cloud Engineer II. ZAPOPAN, JALISCO, Mexico. Job Identification ... Site Reliability Engineer part of Oracle Analytics Service Excellence ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T18:59:52+00:00",
+      "fetched_at": "2027-01-01T00:58:39.696791+00:00"
+    },
+    {
+      "id": "2c4dc0d750e6",
+      "title": "Senior Data Engineer - Corporate Tools",
+      "company": "Corporate Tools",
+      "role": "Data Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.corporatetools.com/job-postings/engineering-operations/senior-data-engineer/",
+      "source": "Other",
+      "description": "Senior Data Engineer . Overview. Corporate Tools is hiring a ... You are a software engineer that happens to love data, but you still want to code!",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T18:37:14+00:00",
+      "fetched_at": "2027-01-01T00:58:39.696942+00:00"
+    },
+    {
+      "id": "3cd180a5e46e",
+      "title": "Lead Software Engineer - Tyler Technologies",
+      "company": "Tyler Technologies",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.tylertech.com/careers/job-listings/lead-software-engineer-26-ovjgbfwp-01",
+      "source": "Other",
+      "description": "As a Senior Software Engineer , you are responsible for leading development, maintenance and enhancement of business applications. Guide project...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T18:03:39+00:00",
+      "fetched_at": "2027-01-01T00:58:39.697095+00:00"
+    },
     {
       "id": "09995fbab85e",
       "title": "Kanishk Singh - Sr AI Full Stack Engineer - FDE - LinkedIn",
@@ -50,6 +140,36 @@
       "date": "2026-12-31",
       "timestamp": "2026-12-31T17:35:42+00:00",
       "fetched_at": "2026-12-31T19:06:49.296599+00:00"
+    },
+    {
+      "id": "9186746a0e2b",
+      "title": "811542 Software Engineer $235,000.00 Jobs - ClearanceJobs",
+      "company": "ClearanceJobs",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.clearancejobs.com/jobs/9409221/811542-software-engineer-23500000",
+      "source": "Other",
+      "description": "811542 Software Engineer $235000.00 requiring an active security clearance. Find other B4Corp defense and intelligence career opportunities on ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T17:10:22+00:00",
+      "fetched_at": "2027-01-01T00:58:39.697487+00:00"
+    },
+    {
+      "id": "f4b1db1a2d78",
+      "title": "Principal Software Engineer (App-ID Research and Engineering) at Palo Alto Networks",
+      "company": "Palo Alto Networks",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-app-id-research-and-engineering/47263/104750499488?utm_source=Accel+job+board&utm_medium=getro.com&gh_src=Accel+job+board",
+      "source": "Other",
+      "description": "Principal Software Engineer (App-ID Research and Engineering). Santa Clara, California, United States of America Product Engineering Ref ID: JR-025492.",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T16:48:02+00:00",
+      "fetched_at": "2027-01-01T00:58:39.697737+00:00"
     },
     {
       "id": "a7ae4ab02bd3",
@@ -67,6 +187,21 @@
       "fetched_at": "2026-12-31T19:06:49.296916+00:00"
     },
     {
+      "id": "398fa86678e6",
+      "title": "Software Engineer , AI Applications @ Advantive - Jobright",
+      "company": "Advantive",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobright.ai/jobs/info/6b3572784aff1da020ca53a3",
+      "source": "Other",
+      "description": "Advantive is hiring a Software Engineer , AI Applications to build and improve AI agents and integrations across the software lifecycle.",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T16:32:51+00:00",
+      "fetched_at": "2027-01-01T00:58:39.827880+00:00"
+    },
+    {
       "id": "e18547f9fcb5",
       "title": "Job Application for Fullstack Software Engineer at Cardata - Greenhouse",
       "company": "Cardata",
@@ -80,6 +215,36 @@
       "date": "2026-12-31",
       "timestamp": "2026-12-31T16:22:41+00:00",
       "fetched_at": "2026-12-31T19:06:49.297004+00:00"
+    },
+    {
+      "id": "23bc90c70003",
+      "title": "Staff Software Engineer (Full Stack & Backend) at Cloaked \u2022 New York City | Wellfound",
+      "company": "Cloaked \u2022 New York City",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://wellfound.com/jobs/5463706-staff-software-engineer-full-stack-backend",
+      "source": "Wellfound",
+      "description": "Senior Software Engineer - Backend/Infra [NYC or SF]. $220k \u2013 $260k ... Full Stack Engineer . $125k \u2013 $185k. Apply. Explore other opportunities ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T16:16:12+00:00",
+      "fetched_at": "2027-01-01T00:58:39.828042+00:00"
+    },
+    {
+      "id": "f034bd880dbf",
+      "title": "Advanced Software Engineer - Bloomington, MN, US - General Dynamics Mission Systems",
+      "company": "Bloomington, MN, US - General Dynamics Mission Systems",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://gdmissionsystems.com/careers/advanced-software-engineer-bloomington-mn-us-2026-75314-opportunity",
+      "source": "Other",
+      "description": "As an Advanced Software Engineer for Airborne Systems, you'll be a member of a cross functional team responsible for airborne computers that ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T15:48:34+00:00",
+      "fetched_at": "2027-01-01T00:58:39.698414+00:00"
     },
     {
       "id": "f60227b49e64",
@@ -97,6 +262,21 @@
       "fetched_at": "2026-12-31T19:06:49.544375+00:00"
     },
     {
+      "id": "1451210e9493",
+      "title": "DevOps Engineer - Rabobank.jobs",
+      "company": "Rabobank.jobs",
+      "role": "DevOps Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://rabobank.jobs/en/job/devops-engineer/JR_00149676/",
+      "source": "Other",
+      "description": "A job with impact? Become DevOps Engineer at Rabobank in Utrecht. View this job and discover your possibilities at Rabobank.",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T15:38:04+00:00",
+      "fetched_at": "2027-01-01T00:58:39.828235+00:00"
+    },
+    {
       "id": "58702682d3cf",
       "title": "Data Engineer at Barclays",
       "company": "Barclays",
@@ -112,6 +292,36 @@
       "fetched_at": "2026-12-31T19:06:49.297231+00:00"
     },
     {
+      "id": "425d4fec3240",
+      "title": "Full-Stack Java React Software Engineer III - Chase- Candidate Experience page Careers",
+      "company": "Full",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210787819/?amp;utm_source=google&lastSelectedFacet=CATEGORIES&selectedCategoriesFacet=300000086152753&utm_medium=search+engine",
+      "source": "Other",
+      "description": "As a Software Engineer III at JPMorgan Chase within Corporate Sector in Governance and Controls Technology (GCT), you will design and deliver ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T15:15:59+00:00",
+      "fetched_at": "2027-01-01T00:58:39.828415+00:00"
+    },
+    {
+      "id": "56a78e13275f",
+      "title": "Full-Stack Java React Software Engineer III - Alumni Career Site Careers - JPMorgan Chase",
+      "company": "Full",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/210787819/?ref=jobbys.vercel.app&utm_source=jobbys.vercel.app",
+      "source": "Other",
+      "description": "As a Software Engineer III at JPMorgan Chase within Corporate Sector in Governance and Controls Technology (GCT), you will design and deliver ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T15:15:54+00:00",
+      "fetched_at": "2027-01-01T00:58:39.698722+00:00"
+    },
+    {
       "id": "f795b3ceb62c",
       "title": "Senior Software Engineer (Full Stack & Backend) @ Cloaked - Jobs",
       "company": "Cloaked",
@@ -125,6 +335,36 @@
       "date": "2026-12-31",
       "timestamp": "2026-12-31T14:37:56+00:00",
       "fetched_at": "2026-12-31T19:06:49.297307+00:00"
+    },
+    {
+      "id": "83066d67e567",
+      "title": "Senior Software Engineer - DAWAR CONSULTING INC - Built In",
+      "company": "DAWAR CONSULTING INC - Built In",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://builtin.com/job/senior-software-engineer/11816728",
+      "source": "Other",
+      "description": "DAWAR CONSULTING INC is hiring for a Senior Software Engineer in South San Francisco, CA, USA ... The ideal candidate is a hands-on full-stack engineer ...",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T14:17:27+00:00",
+      "fetched_at": "2027-01-01T00:58:39.698970+00:00"
+    },
+    {
+      "id": "564340dd9d11",
+      "title": "Internal Platform Engineer @ Bland - Jobs",
+      "company": "Bland",
+      "role": "Platform Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.ashbyhq.com/bland/1dccae4d-33aa-48d4-af15-eb29829c11b9",
+      "source": "Ashby",
+      "description": "Internal Platform Engineer . Location. San Francisco. Employment Type. Full time. Department. Engineering. Compensation. $90K \u2013 $120K \u2022 Offers Equity.",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T14:16:25+00:00",
+      "fetched_at": "2027-01-01T00:58:39.699066+00:00"
     },
     {
       "id": "d4e15cf28210",
