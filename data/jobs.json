@@ -1,30 +1,30 @@
 {
-  "last_updated": "2027-01-02T00:56:52.673826+00:00",
-  "total_jobs": 15848,
+  "last_updated": "2027-01-02T10:55:15.095327+00:00",
+  "total_jobs": 15869,
   "stats": {
-    "total_companies": 6862,
+    "total_companies": 6872,
     "total_roles": 190,
     "regions": {
-      "India": 10400,
-      "Philippines": 3424,
-      "Remote": 1970,
+      "India": 10415,
+      "Philippines": 3428,
+      "Remote": 1972,
       "Unknown": 135
     },
     "sources": {
-      "Other": 12412,
+      "Other": 12427,
       "Greenhouse": 764,
-      "Workday": 635,
+      "Workday": 636,
       "LinkedIn": 599,
-      "Ashby": 557,
+      "Ashby": 558,
       "iCIMS": 186,
       "Breezy": 149,
       "Lever": 119,
-      "Indeed": 115,
+      "Indeed": 118,
       "Workable": 113,
       "SmartRecruiters": 111,
       "Recruitee": 20,
       "WeWorkRemotely": 20,
-      "Jobvite": 16,
+      "Jobvite": 17,
       "BrassRing": 12,
       "Taleo": 9,
       "ADP": 7,
@@ -32,10 +32,295 @@
     },
     "date_range": {
       "earliest": "2026-04-14",
-      "latest": "2027-01-01"
+      "latest": "2027-01-02"
     }
   },
   "jobs": [
+    {
+      "id": "7308dcc534ee",
+      "title": "Charta Health Senior Software Engineer Interview Experience: Two Virtual Coding Rounds ...",
+      "company": "Unknown Company",
+      "role": "Software Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://prachub.com/interview-experiences/charta-senior-software-engineer-interview-experience-two-virtual-coding-rounds-and-20-minutes-for-system-design",
+      "source": "Other",
+      "description": "Charta Health Senior Software Engineer Interview Experience: Two Virtual Coding Rounds and 20 Minutes for System Design \u00b7 Practice the questions from ...",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T07:57:36+00:00",
+      "fetched_at": "2027-01-02T10:55:15.039156+00:00"
+    },
+    {
+      "id": "8e5ab63a73d1",
+      "title": "Data Engineer (Autonomous Systems) job with Ellison Institute of Technology | 681754",
+      "company": "681754",
+      "role": "Data Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.sciencecareers.org/job/681754/data-engineer-autonomous-systems-/",
+      "source": "Other",
+      "description": "Data Engineer (Autonomous Systems) job in ... You don't need to be a machine learning engineer , but you should know what makes a dataset good.",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T07:21:55+00:00",
+      "fetched_at": "2027-01-02T10:55:15.039283+00:00"
+    },
+    {
+      "id": "9b934ebf145d",
+      "title": "Cloud Engineer , Azure - Indianapolis, IN 46204 - Indeed.com",
+      "company": "Indianapolis, IN 46204 - Indeed.com",
+      "role": "Cloud Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/viewjob?jk=b14b31a2ef8a82d8&from=vjs&tk=1kbajnk9pge5s801&viewtype=embedded&xkcb=SoDe67M2aqvRVIxS9B0YbzkdCdPP&continueUrl=%2Fjobs%3Fq%3Ddevops%2Bengineer%26l%3Dindiana",
+      "source": "Indeed",
+      "description": "Apply for the Cloud Engineer , Azure job in Indianapolis, IN! Learn more about the job description, salary, and job details to see if you qualify ...",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T07:10:14+00:00",
+      "fetched_at": "2027-01-02T10:55:15.039547+00:00"
+    },
+    {
+      "id": "24e78d4469ae",
+      "title": "Staff Platform Engineer @ Lucid Computing - Jobs",
+      "company": "Lucidcomputing",
+      "role": "Platform Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://jobs.ashbyhq.com/lucidcomputing/e3f60e9e-14f9-4ba9-866a-22efb439ec92",
+      "source": "Ashby",
+      "description": "Staff Platform Engineer . Location. San Francisco. Employment Type. Full time. Location Type. Hybrid. Department. Infrastructure. Compensation. $200K \u2013 ...",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T06:59:25+00:00",
+      "fetched_at": "2027-01-02T10:55:15.039625+00:00"
+    },
+    {
+      "id": "b7342fb496f4",
+      "title": "Senior AI Engineer Job Details | McCormick & Company",
+      "company": "McCormick & Company",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.mccormick.com/job/GURGAON-Senior-AI-Engineer-122001/1460228800/",
+      "source": "Other",
+      "description": "Senior AI Engineer . GURGAON, IN, 122001. At McCormick, we bring our passion for flavor to work each day. We encourage growth, respect everyone's ...",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T06:46:25+00:00",
+      "fetched_at": "2027-01-02T10:55:15.039735+00:00"
+    },
+    {
+      "id": "e97aeff0aa0f",
+      "title": "Senior Gen AI Engineer job in The Frame, 74-75 Baggot Street, Dublin, D02 XD99, Ireland",
+      "company": "75 Baggot Street, Dublin, D02 XD99, Ireland",
+      "role": "AI Engineer",
+      "regions": [
+        "Philippines"
+      ],
+      "link": "https://careers.marsh.com/eu/en/job/R_354159/Senior-Gen-AI-Engineer",
+      "source": "Other",
+      "description": "Apply for Senior Gen AI Engineer job with Marsh in The Frame, 74 ... This is a hands-on role for an experienced software engineer who enjoys ...",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T04:59:02+00:00",
+      "fetched_at": "2027-01-02T10:55:15.039832+00:00"
+    },
+    {
+      "id": "34727d98a169",
+      "title": "Now Hiring: 100 Full Stack Engineer Jobs in McCandless, PA | Indeed",
+      "company": "Indeed",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/q-full-stack-engineer-l-mccandless,-pa-jobs.html",
+      "source": "Indeed",
+      "description": "Senior Software Engineer - Full Stack Java and Angular - Local to Pittsburgh, PA ... Cloud Platform Engineer - AI Trainer. Easily apply.",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T04:40:08+00:00",
+      "fetched_at": "2027-01-02T10:55:14.955638+00:00"
+    },
+    {
+      "id": "c0fd734421e3",
+      "title": "Senior Software Engineer (Security) at Wikimedia Foundation - The Impact Job",
+      "company": "Wikimedia Foundation",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.theimpactjob.com/jobs/911425680-senior-software-engineer-security",
+      "source": "Other",
+      "description": "The Wikimedia Foundation is looking for a Senior Software Engineer to join the Product Safety and Integrity team (PSI) and build new security features ...",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T04:24:51+00:00",
+      "fetched_at": "2027-01-02T10:55:14.955798+00:00"
+    },
+    {
+      "id": "52a5afad87fd",
+      "title": "Senior Full Stack Engineer \u2013 Career Advising & Professional Development - MIT CAPD",
+      "company": "MIT CAPD",
+      "role": "Full Stack Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://capd.mit.edu/jobs/v2soft-senior-full-stack-engineer/",
+      "source": "Other",
+      "description": "About the roleWe're looking for a Senior Full Stack Engineer to design, build and support modern applications on a fast moving delivery team.",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T03:36:26+00:00",
+      "fetched_at": "2027-01-02T10:55:14.955931+00:00"
+    },
+    {
+      "id": "981184840da8",
+      "title": "Senior Software Engineer at VIDAVO - LaraJobs",
+      "company": "VIDAVO",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://larajobs.com/jobs/vidavo-senior-software-engineer-11567",
+      "source": "Other",
+      "description": "Senior Software Engineer at VIDAVO. Read the job description and apply on www.linkedin.com.",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T03:29:37+00:00",
+      "fetched_at": "2027-01-02T10:55:14.956052+00:00"
+    },
+    {
+      "id": "32a2ea0441ed",
+      "title": "Senior Software Engineer , Red Team Chaos Engineering @ Microsoft | Out for Undergrad Job Board",
+      "company": "Microsoft",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.outforundergrad.org/companies/microsoft-2/jobs/104497736-senior-software-engineer-red-team-chaos-engineering",
+      "source": "Other",
+      "description": "This role combines adversarial thinking, reliability engineering, and operational discipline. As a Senior Software Engineer , Red Team Chaos ...",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T03:13:32+00:00",
+      "fetched_at": "2027-01-02T10:55:14.956216+00:00"
+    },
+    {
+      "id": "6ff40c311098",
+      "title": "Software Engineer - Fullstack - Myworkdayjobs.com",
+      "company": "Paypal",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer---Fullstack_R0139728/apply/applyManually?Codes=W-LINKEDIN",
+      "source": "Workday",
+      "description": "... full stack engineer in the Payouts team, you will work closely with ... Software Engineer - Fullstack. current step 1 of 6. step 2 of 6. step 3 ...",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T02:51:21+00:00",
+      "fetched_at": "2027-01-02T10:55:15.040449+00:00"
+    },
+    {
+      "id": "a9561b46d380",
+      "title": "Software Engineer (Experienced or Senior) - Careers In Government",
+      "company": "Careers In Government",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.careersingovernment.com/job/4936006/software-engineer-experienced-or-senior/",
+      "source": "Other",
+      "description": "Find your future with us. The Boeing Company has an exciting opportunity for a Software Engineer to support the Space Mission Systems (SMS) Rapid ...",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T02:44:39+00:00",
+      "fetched_at": "2027-01-02T10:55:14.956347+00:00"
+    },
+    {
+      "id": "caaa712199e6",
+      "title": "Software Engineer Job Details | HSBC Global Services Limited",
+      "company": "HSBC Global Services Limited",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://apply.careers.hsbc.com/job/Krakow-Software-Engineer-MA%C5%81O-30-347/1374188257/",
+      "source": "Other",
+      "description": "Employee Login. Apply now \u00bb. Software Engineer . Location: Krakow, MA\u0141OPOLSKIE, PL, 30-347. Brand: HSBC. Area of Interest: Role Workstyle: Date: 2 Jan ...",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T02:11:40+00:00",
+      "fetched_at": "2027-01-02T10:55:14.956573+00:00"
+    },
+    {
+      "id": "f607e3427403",
+      "title": "[6 YoE, Software Engineer , Software Engineer , anywhere] : r/resumes - Reddit",
+      "company": "Reddit",
+      "role": "Software Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://www.reddit.com/r/resumes/comments/1yz2l94/6_yoe_software_engineer_software_engineer_anywhere/",
+      "source": "Other",
+      "description": "[3 YoE, Software Engineer , Senior Software engineer , New york] \u00b7 r ... [ 6years, Senior Data Engineer , Senior Data Engineer , USA] \u00b7 r/resumes ...",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T02:05:51+00:00",
+      "fetched_at": "2027-01-02T10:55:14.956737+00:00"
+    },
+    {
+      "id": "92121279536c",
+      "title": "Senior IDP & AI Engineer | City of New York Jobs",
+      "company": "City of New York Jobs",
+      "role": "AI Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://cityjobs.nyc.gov/job/senior-idp-and-ai-engineer-in-manhattan-jid-50816",
+      "source": "Other",
+      "description": "The Network Operations unit is seeking a Senior Intelligent Document Processing (IDP) & AI Engineer with 4+ years of professional software ...",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T00:50:32+00:00",
+      "fetched_at": "2027-01-02T10:55:14.956870+00:00"
+    },
+    {
+      "id": "d37dd579389f",
+      "title": "Cyber B.A.T. Inc Careers - Software Engineer , DT-02-0084",
+      "company": "Cyberbatinc",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://jobs.jobvite.com/cyberbatinc/job/oOSeBfwf",
+      "source": "Jobvite",
+      "description": "Software Engineer , DT-02-0084. Maryland, Maryland. Apply. Description ... Senior Software Engineer , IS-02/03-0046 \u00b7 Software Engineer , DT-01-0086.",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T23:21:53+00:00",
+      "fetched_at": "2027-01-02T10:55:14.956944+00:00"
+    },
+    {
+      "id": "fdc70608b3cf",
+      "title": "Full Stack Software Engineer , AWS Data Center Engineering - Job ID",
+      "company": "Job ID",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.amazon.jobs/en/jobs/10634491/full-stack-software-engineer-aws-data-center-engineering",
+      "source": "Other",
+      "description": "Full Stack Software Engineer , AWS Data Center Engineering. Seattle, WA, USA. Full time. Posted Dec 21, 2026. ID: 10634491. Apply now. Save job Full ...",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T23:05:29+00:00",
+      "fetched_at": "2027-01-02T10:55:14.957095+00:00"
+    },
+    {
+      "id": "0fcbf1d2c4d5",
+      "title": "Lumiform (Remote): Senior DevOps Engineer (remote, full-time) - Join",
+      "company": "time) - Join",
+      "role": "DevOps Engineer",
+      "regions": [
+        "Remote"
+      ],
+      "link": "https://join.com/companies/lumiform/17086655-senior-devops-engineer-remote-full-time",
+      "source": "Other",
+      "description": "Lumiform has a remote job opening for Senior DevOps Engineer (remote, full-time) (published: 09.12.2026). Apply now or check the other available ...",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T22:55:22+00:00",
+      "fetched_at": "2027-01-02T10:55:15.040811+00:00"
+    },
     {
       "id": "a4e2bd56d905",
       "title": "Remote Software Engineer Jobs: Reviewing Code AI Wrote - OpenTrain AI",
@@ -50,6 +335,21 @@
       "date": "2027-01-01",
       "timestamp": "2027-01-01T22:38:38+00:00",
       "fetched_at": "2027-01-02T00:56:52.401766+00:00"
+    },
+    {
+      "id": "52aaa8a8811f",
+      "title": "Now Hiring: 50 Senior Software Engineer Jobs in Newport, MI | Indeed",
+      "company": "Indeed",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://www.indeed.com/q-senior-software-engineer-l-newport,-mi-jobs.html",
+      "source": "Indeed",
+      "description": "Senior DevOps Engineer . Easily apply. A2-Ai LLC. Ann Arbor, MI 48104. $120,000 - $190,000 a year. Full-time \u00b7 Senior Software Engineer , Data. Credit ...",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T22:22:18+00:00",
+      "fetched_at": "2027-01-02T10:55:14.957308+00:00"
     },
     {
       "id": "dd83a4bb3829",
@@ -80,6 +380,21 @@
       "date": "2027-01-01",
       "timestamp": "2027-01-01T21:41:24+00:00",
       "fetched_at": "2027-01-02T00:56:52.402412+00:00"
+    },
+    {
+      "id": "08c0c1803df7",
+      "title": "Software Engineer Senior-Test - - 23918 - Mettler Toledo",
+      "company": "Test - - 23918 - Mettler Toledo",
+      "role": "Software Engineer",
+      "regions": [
+        "India"
+      ],
+      "link": "https://careers.mt.com/en_US/careers/JobDetail/1/23918?utm_source=vuejobs.com&ref=vuejobs.com",
+      "source": "Other",
+      "description": "Software Engineer Senior-Test \u00b7 Hands on experience with Squish and UI automation for QT/QML. \u00b7 Knowledge on Linux. \u00b7 Knowledge on C++, QT/QML modules ...",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T21:17:54+00:00",
+      "fetched_at": "2027-01-02T10:55:14.957637+00:00"
     },
     {
       "id": "bf032244e2b6",
